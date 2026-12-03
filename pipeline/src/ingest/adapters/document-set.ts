@@ -225,7 +225,9 @@ export async function writeDocumentCandidate<TFacts>(input: {
       }
       markdown = path.relative(input.repoRoot, datedMarkdownPath);
     } catch (error) { if (!(error instanceof Error && 'code' in error && error.code === 'ENOENT')) throw error; }
-    return { changed: false, ...base, reviewPath: null, reviewMarkdownPath: markdown };
+    if (markdown) return { changed: false, ...base, reviewPath: null, reviewMarkdownPath: markdown };
+    // Retention can remove a review while keeping its semantic baseline. Recreate
+    // the review from the current observation so it can be validated again.
   }
   const candidate: CandidateEnvelope<TFacts> = {
     provider_id: input.providerId,

@@ -13,11 +13,14 @@ if (!provider || !/^[a-z0-9-]+$/.test(provider) || !repository || !runnerTemp) {
 const stateRef = 'refs/remotes/origin/provider-ingest-state';
 const prRef = 'refs/remotes/origin/automation/provider-ingest';
 if (remoteBranchExists('provider-ingest-state')) fetchBranch('provider-ingest-state', stateRef);
-if (remoteBranchExists('automation/provider-ingest')) fetchBranch('automation/provider-ingest', prRef);
+const hasReviewBranch = remoteBranchExists('automation/provider-ingest');
+if (hasReviewBranch) fetchBranch('automation/provider-ingest', prRef);
 
 const baseStateTree = treeHash(stateRef, `data/candidates/${provider}`);
 const baseLifecycleTree = treeHash(stateRef, `data/ingestion-lifecycle/${provider}`);
-const baseViewerBlob = blobHash(prRef, `data/candidates/${provider}/viewer.md`);
+const reviewHead = hasReviewBranch ? runGit(['rev-parse', prRef]) : null;
+const viewerRef = !reviewHead || reviewHead === process.env.INGEST_MERGED_HEAD ? 'HEAD' : prRef;
+const baseViewerBlob = blobHash(viewerRef, `data/candidates/${provider}/viewer.md`);
 const baseMainStateTree = treeHash('HEAD', `data/candidates/${provider}`);
 const baseMainLifecycleTree = treeHash('HEAD', `data/ingestion-lifecycle/${provider}`);
 const candidateDir = path.join('data/candidates', provider);
@@ -28,7 +31,7 @@ await copyBranchFiles(stateRef, candidateDir, [
   new RegExp(`^${escapeRegex(candidateDir)}/(?:ir/)?decisions/[a-f0-9]{64}\\.json$`),
 ]);
 await copyBranchFiles(stateRef, lifecycleDir, [new RegExp(`^${escapeRegex(lifecycleDir)}/(?:ir/)?[a-f0-9]{64}\\.jsonl$`)]);
-if (baseViewerBlob) await copyBlob(prRef, `data/candidates/${provider}/viewer.md`);
+if (baseViewerBlob) await copyBlob(viewerRef, `data/candidates/${provider}/viewer.md`);
 
 const baseline = {
   provider_id: provider,

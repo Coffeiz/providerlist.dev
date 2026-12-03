@@ -19,6 +19,7 @@ export async function applyLatestProviderIRCandidate(options: {
   readonly repoRoot: string;
   readonly providerId: string;
   readonly candidateScope?: 'ir' | 'ir-global';
+  readonly candidateRepoRoot?: string;
 }): Promise<ApplyProviderIRResult | null> {
   const candidateScope = options.candidateScope ?? 'ir';
   const preview = await previewLatestProviderIRCandidate({ ...options, candidateScope });

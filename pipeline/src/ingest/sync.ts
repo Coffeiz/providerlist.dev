@@ -233,7 +233,7 @@ async function validateCandidateScope(
 ): Promise<CandidateScopeValidation> {
   const scope = candidateScope ? `${candidateScope}/` : '';
   const fingerprintHex = candidate.fingerprint.match(/^sha256:([a-f0-9]{64})$/)?.[1];
-  const reviewPath = candidate.reviewPath ?? (fingerprintHex ? `data/candidates/${providerId}/${scope}reviews/${fingerprintHex}.json` : null);
+  const reviewPath = candidate.reviewPath ?? (fingerprintHex && (reportRequired || candidate.reviewMarkdownPath) ? `data/candidates/${providerId}/${scope}reviews/${fingerprintHex}.json` : null);
   const validMarkdownPath = isOwnedReviewMarkdownPath(providerId, candidate.reviewMarkdownPath, candidateScope);
   const pathsMatch = Boolean(reviewPath && validMarkdownPath && path.dirname(reviewPath) === path.dirname(candidate.reviewMarkdownPath!) && path.basename(reviewPath) === `${fingerprintHex}.json`);
   const missingReview = reportRequired && (!reviewPath || !validMarkdownPath || (candidate.reviewPath !== null && !pathsMatch))
@@ -284,7 +284,7 @@ async function captureOne(repoRoot: string, providerId: (typeof MANUAL_PROVIDER_
     const irCandidate = output.irCandidate;
     const requestedStatus = output.status;
     const irReportRequired = Boolean(irCandidate && (irCandidate.changed || irCandidate.status === 'needs_review' || irCandidate.status === 'invalid_data'));
-    const reportRequired = output.changed || requestedStatus === 'needs_review' || requestedStatus === 'invalid_data' || irReportRequired;
+    const reportRequired = output.changed || requestedStatus === 'needs_review' || requestedStatus === 'invalid_data';
     const primaryValidation = await validateCandidateScope(repoRoot, providerId, output, output.candidateScope, reportRequired);
     const irValidation = irCandidate ? await validateCandidateScope(repoRoot, providerId, irCandidate, 'ir', irReportRequired) : null;
     const reviewPath = primaryValidation.reviewPath;
@@ -326,7 +326,7 @@ async function captureOne(repoRoot: string, providerId: (typeof MANUAL_PROVIDER_
       }
     }
     const finalStatus = catalogAbsenceMessage && status !== 'invalid_data' && status !== 'collection_failed' ? 'needs_review' : status;
-    const finalReportRequired = reportRequired || Boolean(catalogAbsenceMessage);
+    const finalReportRequired = reportRequired || irReportRequired || Boolean(invalidReason || catalogAbsenceMessage);
     if (finalStatus === 'invalid_data' || finalStatus === 'collection_failed') {
       await restoreCandidateBaselines(repoRoot, providerId, previousBaselines);
     }

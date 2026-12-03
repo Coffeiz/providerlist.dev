@@ -83,6 +83,14 @@ test('Sync 接受并隔离 IR 候选，不覆盖旧候选状态', async () => {
     const second = await runIngestionSync({ repoRoot, providerId: 'openai' });
     assert.equal(second[0]?.status, 'unchanged', '同一 IR 快照重跑应稳定命中 IR 自己的候选基线');
     assert.equal(second[0]?.fingerprint, first[0]?.fingerprint);
+
+    // Review retention can expire the files while the fingerprint remains current.
+    await rm(path.join(repoRoot, 'data/candidates/openai/ir/reviews'), { recursive: true });
+    const rebuilt = await runIngestionSync({ repoRoot, providerId: 'openai' });
+    assert.equal(rebuilt[0]?.status, 'changed_ready', JSON.stringify(rebuilt[0]));
+    assert.equal(rebuilt[0]?.fingerprint, first[0]?.fingerprint);
+    assert.ok(rebuilt[0]?.sources?.some(({ sourceId }) => sourceId === 'openai-pricing'));
+
     assert.equal(await readFile(path.join(repoRoot, 'data/candidates/openai/state.json'), 'utf8'), legacyState);
   } finally {
     globalThis.fetch = originalFetch;
