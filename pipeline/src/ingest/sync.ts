@@ -233,7 +233,7 @@ async function validateCandidateScope(
 ): Promise<CandidateScopeValidation> {
   const scope = candidateScope ? `${candidateScope}/` : '';
   const fingerprintHex = candidate.fingerprint.match(/^sha256:([a-f0-9]{64})$/)?.[1];
-  const reviewPath = candidate.reviewPath ?? (fingerprintHex ? `data/candidates/${providerId}/${scope}reviews/${fingerprintHex}.json` : null);
+  const reviewPath = candidate.reviewPath ?? (fingerprintHex && (reportRequired || candidate.reviewMarkdownPath) ? `data/candidates/${providerId}/${scope}reviews/${fingerprintHex}.json` : null);
   const validMarkdownPath = isOwnedReviewMarkdownPath(providerId, candidate.reviewMarkdownPath, candidateScope);
   const pathsMatch = Boolean(reviewPath && validMarkdownPath && path.dirname(reviewPath) === path.dirname(candidate.reviewMarkdownPath!) && path.basename(reviewPath) === `${fingerprintHex}.json`);
   const missingReview = reportRequired && (!reviewPath || !validMarkdownPath || (candidate.reviewPath !== null && !pathsMatch))
@@ -326,7 +326,7 @@ async function captureOne(repoRoot: string, providerId: (typeof MANUAL_PROVIDER_
       }
     }
     const finalStatus = catalogAbsenceMessage && status !== 'invalid_data' && status !== 'collection_failed' ? 'needs_review' : status;
-    const finalReportRequired = reportRequired || Boolean(catalogAbsenceMessage);
+    const finalReportRequired = reportRequired || irReportRequired || Boolean(invalidReason || catalogAbsenceMessage);
     if (finalStatus === 'invalid_data' || finalStatus === 'collection_failed') {
       await restoreCandidateBaselines(repoRoot, providerId, previousBaselines);
     }
