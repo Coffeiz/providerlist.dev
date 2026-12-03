@@ -236,7 +236,7 @@ async function main(): Promise<number> {
       console.error('用法：pnpm --filter @providerlist/pipeline ingest:ir:apply -- <provider_id> [ir|ir-global]');
       return 2;
     }
-    const result = await applyLatestProviderIRCandidate({ repoRoot, providerId, candidateScope });
+    const result = await applyLatestProviderIRCandidate({ repoRoot, providerId, candidateScope, candidateRepoRoot: process.env.INGEST_IR_STATE_ROOT });
     if (!result) {
       console.log(`${providerId}/${candidateScope}：没有可用 IR 候选。`);
       return 0;

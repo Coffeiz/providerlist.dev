@@ -23,7 +23,7 @@ catch (error) { if (!(error instanceof Error && 'code' in error && error.code ==
 
 const summary = await readFile(summaryPath, 'utf8').catch(() => '');
 const row = summary.split(/\r?\n/).find((line) => line.startsWith(`| \`${provider}\` |`));
-const cells = row?.split('|').map((cell) => cell.trim()).filter(Boolean) ?? [];
+const cells = row?.split('|').slice(1, -1).map((cell) => cell.trim()) ?? [];
 const statusMatch = cells[1]?.match(/^`(unchanged|changed_ready|needs_review|invalid_data|collection_failed)`$/);
 const fingerprintMatch = cells[2]?.match(/^`(sha256:[a-f0-9]{64})`$/);
 const status = outcome === 'success' && statusMatch ? statusMatch[1] : 'collection_failed';
@@ -31,12 +31,14 @@ const fingerprint = fingerprintMatch?.[1] ?? null;
 const candidateScopeCell = cells[6] ?? '';
 const candidateScopes = candidateScopeCell
   ? candidateScopeCell.replaceAll('`', '').split('+').filter(Boolean)
-  : outcome === 'success' ? [] : ['legacy'];
+  : status === 'collection_failed' ? ['legacy'] : [];
 if (!candidateScopes.length || candidateScopes.some((scope) => !isCandidateScope(scope))) throw new Error('采集摘要中的候选范围无效');
 const irFingerprint = cells[7]?.match(/^`(sha256:[a-f0-9]{64})`$/)?.[1] ?? null;
-const message = status === 'collection_failed'
+const message = outcome !== 'success'
   ? `采集步骤未成功完成（${outcome ?? 'unknown'}），请查看对应 job 日志。`
-  : (cells[5] ?? '');
+  : !statusMatch
+    ? '采集步骤已完成，但缺少有效的采集结果。'
+    : cells[5] || (status === 'collection_failed' ? '采集器报告失败，未提供原因。' : '');
 
 const candidateSource = path.join(root, 'data/candidates', provider);
 const candidateTarget = path.join(outputDirectory, 'data/candidates', provider);

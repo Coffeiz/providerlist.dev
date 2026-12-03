@@ -42,6 +42,9 @@ jobs:
   collect:
     needs: plan
     if: needs.plan.result == 'success'
+    permissions:
+      contents: read
+      pull-requests: read
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
@@ -66,7 +69,11 @@ jobs:
       - name: Prepare Isolated Provider Baseline
         env:
           INGEST_PROVIDER: ${{ matrix.provider }}
-        run: node scripts/ci/prepare-ingestion-provider.mjs
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          export INGEST_MERGED_HEAD="$(gh pr list --state all --head automation/provider-ingest --limit 1 --json state,headRefOid --jq '.[] | select(.state == "MERGED") | .headRefOid')"
+          node scripts/ci/prepare-ingestion-provider.mjs
       - name: Restore Source Snapshot Cache
         uses: actions/cache/restore@v4
         with:
@@ -156,7 +163,8 @@ jobs:
           fi
           if git ls-remote --exit-code --heads origin automation/provider-ingest >/dev/null 2>&1; then
             git fetch origin automation/provider-ingest
-            if gh pr list --state all --head automation/provider-ingest --json state,mergedAt --jq 'any(.[]; .state == "MERGED")' | grep -qx true; then
+            merged_head=$(gh pr list --state all --head automation/provider-ingest --limit 1 --json state,headRefOid --jq '.[] | select(.state == "MERGED") | .headRefOid')
+            if [ "$(git rev-parse origin/automation/provider-ingest)" = "$merged_head" ]; then
               git push origin --delete automation/provider-ingest
               git fetch --prune origin
             fi
@@ -190,6 +198,7 @@ jobs:
           GITHUB_SERVER_URL: ${{ github.server_url }}
           GITHUB_RUN_ID: ${{ github.run_id }}
           GITHUB_RUN_ATTEMPT: ${{ github.run_attempt }}
+          INGEST_MAIN_REF: origin/main
           INGEST_PR_BRANCH: automation/provider-ingest
           INGEST_FX_OUTCOME: ${{ steps.fx.outcome }}
         run: node scripts/ci/merge-ingestion-provider-artifacts.mjs

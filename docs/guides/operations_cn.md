@@ -21,6 +21,8 @@
 Sync 会分别报告每家 Provider 的结果，并采集 ECB 参考汇率。Provider 和汇率变化都会进入审阅 PR；汇率抓取失败时保留已有快照。候选审阅规则见[自动采集指南](ingestion_cn.md)。
 Sync 仅接受 A 类名单中的 Provider。Anthropic 目前已暂停，不会被定时或手动采集；待官方文档来源恢复可访问后再评估启用。
 
+Sync 报告会显示采集器提供的失败原因。若某个 Provider 的基线在采集期间发生变化，Sync 会保留较新的数据，并标记该 Provider 需要重跑。
+
 ## 发布
 
 合并到 `main` 会触发 CI 和 Publish。Publish 构建通过后，需经 `production` 环境审批才会部署；也可手动运行。

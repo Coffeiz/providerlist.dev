@@ -21,6 +21,8 @@ The repository has three separate workflows:
 Sync reports each Provider separately and collects the ECB reference-rate snapshot. Provider and rate changes are included in the review PR; a failed rate fetch preserves the previous snapshot. See the [ingestion guide](ingestion.md) for candidate review.
 Only Providers listed as Class A are available to Sync. Anthropic is paused and is excluded from scheduled and manual collection until its official documentation sources are reachable.
 
+The Sync report shows the collector’s error when available. If a Provider’s baseline changes during the run, Sync preserves the newer data and marks that Provider for a rerun.
+
 ## Publish
 
 Merging to `main` starts CI and Publish. Publish builds the project and deploys after approval from the `production` environment. It can also be run manually.

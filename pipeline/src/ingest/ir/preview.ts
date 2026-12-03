@@ -530,8 +530,9 @@ export async function previewLatestProviderIRCandidate(options: {
   readonly repoRoot: string;
   readonly providerId: string;
   readonly candidateScope?: 'ir' | 'ir-global';
+  readonly candidateRepoRoot?: string;
 }): Promise<ProviderIRPreviewResult | null> {
-  const candidateRoot = path.join(options.repoRoot, 'data/candidates', options.providerId, options.candidateScope ?? 'ir');
+  const candidateRoot = path.join(options.candidateRepoRoot ?? options.repoRoot, 'data/candidates', options.providerId, options.candidateScope ?? 'ir');
   let state: { provider_id?: string; candidate_hash?: string };
   try { state = JSON.parse(await readFile(path.join(candidateRoot, 'state.json'), 'utf8')) as typeof state; }
   catch (error) {

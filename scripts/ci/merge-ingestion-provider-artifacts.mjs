@@ -16,6 +16,7 @@ if (!Number.isSafeInteger(currentAttempt) || currentAttempt < 1) throw new Error
 const repository = required('GITHUB_REPOSITORY');
 const serverUrl = process.env.GITHUB_SERVER_URL ?? 'https://github.com';
 const prBranch = process.env.INGEST_PR_BRANCH ?? 'automation/provider-ingest';
+const mainRef = process.env.INGEST_MAIN_REF ?? 'HEAD';
 const fxOutcome = process.env.INGEST_FX_OUTCOME ?? 'skipped';
 const prBodyPath = required('INGEST_PR_BODY_PATH');
 const summaryPath = required('GITHUB_STEP_SUMMARY');
@@ -70,8 +71,8 @@ for (const provider of providers) {
 
   const currentStateTree = treeHash(stateDirectory, `data/candidates/${provider}`);
   const currentLifecycleTree = treeHash(stateDirectory, `data/ingestion-lifecycle/${provider}`);
-  const currentMainStateTree = treeHash(workspace, `data/candidates/${provider}`);
-  const currentMainLifecycleTree = treeHash(workspace, `data/ingestion-lifecycle/${provider}`);
+  const currentMainStateTree = blobHash(mainRef, `data/candidates/${provider}`);
+  const currentMainLifecycleTree = blobHash(mainRef, `data/ingestion-lifecycle/${provider}`);
   const currentViewerBlob = blobHash('HEAD', `data/candidates/${provider}/viewer.md`);
   const staleReasons = [];
   if (currentStateTree !== (manifest.base_state_tree ?? null)) staleReasons.push('候选基线已由另一轮采集推进');
@@ -90,17 +91,17 @@ for (const provider of providers) {
   for (const candidateScope of candidateScopes) {
     await mergeProviderState(artifactDirectory, stateDirectory, provider, candidateScope);
   }
-  for (const candidateScope of candidateScopes.filter((scope) => scope === 'ir' || scope === 'ir-global')) {
+  for (const candidateScope of candidateScopes.filter((scope) => manifest.status !== 'invalid_data' && (scope === 'ir' || scope === 'ir-global'))) {
     const addedModelIds = await recordNewModelIds(provider, candidateScope);
     if (addedModelIds.length) {
       modelIdRows.push(`| \`${provider}\` / \`${candidateScope}\` | ${addedModelIds.map((id) => `\`${safeCell(id)}\``).join(', ')} |`);
     }
   }
-  for (const candidateScope of candidateScopes.filter((scope) => scope === 'ir' || scope === 'ir-global')) {
+  for (const candidateScope of candidateScopes.filter((scope) => manifest.status !== 'invalid_data' && (scope === 'ir' || scope === 'ir-global'))) {
     try {
       const output = execFileSync('pnpm', [
         '--filter', '@providerlist/pipeline', 'ingest:ir:apply', '--', provider, candidateScope,
-      ], { cwd: workspace, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
+      ], { cwd: workspace, env: { ...process.env, INGEST_IR_STATE_ROOT: stateDirectory }, encoding: 'utf8', stdio: ['ignore', 'pipe', 'pipe'] }).trim();
       promotionRows.push(`| \`${provider}\` / \`${candidateScope}\` | ${safeCell(output || '无正式字段变化')} |`);
     } catch (error) {
       const stderr = error instanceof Error && 'stderr' in error ? String(error.stderr) : String(error);
@@ -191,7 +192,7 @@ console.log(`当前聚合 PR 有 ${pendingViewers.length} 个 Provider viewer；
 
 async function recordNewModelIds(provider, candidateScope) {
   const scopeParts = candidateScope === 'ir' ? ['ir'] : ['ir-global'];
-  const statePath = path.join(workspace, 'data/candidates', provider, ...scopeParts, 'state.json');
+  const statePath = path.join(stateDirectory, 'data/candidates', provider, ...scopeParts, 'state.json');
   if (!await exists(statePath)) return [];
   const state = JSON.parse(await readFile(statePath, 'utf8'));
   const ir = state.facts;
