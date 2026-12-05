@@ -1,0 +1,4431 @@
+{
+  "provider_id": "minimax",
+  "candidate_kind": "regional_current_supply_observation",
+  "observed_at": "2026-12-05T13:20:44.729Z",
+  "previous_candidate_hash": null,
+  "candidate_hash": "sha256:22f5bc064b1673d6bedff204da86c35e0d15e50869176de226839f77580af2da",
+  "review_markdown_file": "2026-12-05.md",
+  "sources": [
+    {
+      "source_id": "minimax-cn-model-catalog",
+      "market": "cn",
+      "source_name": "MiniMax 中国站模型列表",
+      "request_url": "https://platform.minimax.cn/docs/faq/models.md",
+      "retrieved_at": "2026-12-05T05:11:47.894Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:42:23 GMT",
+      "content_hash": "sha256:eaf9d825cf187ae3bc7ac593d93d03b956c1697454a369900484fdaedf4bf1b3",
+      "byte_length": 6415,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-eaf9d825cf187ae3bc7ac593d93d03b956c1697454a369900484fdaedf4bf1b3.body"
+    },
+    {
+      "source_id": "minimax-cn-pricing",
+      "market": "cn",
+      "source_name": "MiniMax 中国站定价概览",
+      "request_url": "https://platform.minimax.cn/docs/pricing/overview.md",
+      "retrieved_at": "2026-12-05T05:11:47.911Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:42:22 GMT",
+      "content_hash": "sha256:0ec492d2b3a12ce78c4b2045fbe19449df00216bbe577b977300b95058be4b3a",
+      "byte_length": 23889,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-0ec492d2b3a12ce78c4b2045fbe19449df00216bbe577b977300b95058be4b3a.body"
+    },
+    {
+      "source_id": "minimax-cn-video-api",
+      "market": "cn",
+      "source_name": "MiniMax 中国站视频生成接口规格",
+      "request_url": "https://platform.minimax.cn/docs/api-reference/video-generation-v2-create.md",
+      "retrieved_at": "2026-12-05T05:11:48.288Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:47:17 GMT",
+      "content_hash": "sha256:685b347f6fbf1fdda56c350275fe52c68de05e78e9d2d63d0a8d54cf8c2ed8ac",
+      "byte_length": 23201,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-685b347f6fbf1fdda56c350275fe52c68de05e78e9d2d63d0a8d54cf8c2ed8ac.body"
+    },
+    {
+      "source_id": "minimax-cn-video-guide",
+      "market": "cn",
+      "source_name": "MiniMax 中国站通用视频模型说明",
+      "request_url": "https://platform.minimax.cn/docs/guides/video-generation.md",
+      "retrieved_at": "2026-12-05T05:11:48.356Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:44:24 GMT",
+      "content_hash": "sha256:1d928087e3c926cf6e747608c3819c693d69705656ecaa6936cc3c42238b4615",
+      "byte_length": 15351,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-1d928087e3c926cf6e747608c3819c693d69705656ecaa6936cc3c42238b4615.body"
+    },
+    {
+      "source_id": "minimax-cn-asr-api",
+      "market": "cn",
+      "source_name": "MiniMax 中国站语音识别接口规格",
+      "request_url": "https://platform.minimax.cn/docs/api-reference/speech-to-text.md",
+      "retrieved_at": "2026-12-05T05:11:49.390Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:06:29 GMT",
+      "content_hash": "sha256:8666563dd1915daaf85bef063f9200da9e4740b528ddea2905eefb0c05c2d3c6",
+      "byte_length": 15450,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-8666563dd1915daaf85bef063f9200da9e4740b528ddea2905eefb0c05c2d3c6.body"
+    },
+    {
+      "source_id": "minimax-cn-audio-guide",
+      "market": "cn",
+      "source_name": "MiniMax 中国站语音生成通用指南",
+      "request_url": "https://platform.minimax.cn/docs/guides/speech-t2a-websocket.md",
+      "retrieved_at": "2026-12-05T05:11:50.386Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:44:27 GMT",
+      "content_hash": "sha256:556a0083477067958feebb3148401ad72c0a928a2af3e2affc5238782a39f289",
+      "byte_length": 12363,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-556a0083477067958feebb3148401ad72c0a928a2af3e2affc5238782a39f289.body"
+    },
+    {
+      "source_id": "minimax-cn-image-guide",
+      "market": "cn",
+      "source_name": "MiniMax 中国站图像生成通用指南",
+      "request_url": "https://platform.minimax.cn/docs/guides/image-generation.md",
+      "retrieved_at": "2026-12-05T05:11:49.634Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:44:25 GMT",
+      "content_hash": "sha256:538777042aff36e24ed741aad44684a8915b4717b62fbe216ccbdc33093d4c89",
+      "byte_length": 11166,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-538777042aff36e24ed741aad44684a8915b4717b62fbe216ccbdc33093d4c89.body"
+    },
+    {
+      "source_id": "minimax-cn-model-overview",
+      "market": "cn",
+      "source_name": "MiniMax 中国站模型概览（含音乐型号状态与 API 准入说明）",
+      "request_url": "https://platform.minimax.cn/docs/guides/models-intro.md",
+      "retrieved_at": "2026-12-05T05:11:48.665Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:44:19 GMT",
+      "content_hash": "sha256:a056b0a06f907c64678ab24d8ea8ce19fe7260b0326fc3db3380885152a3a18a",
+      "byte_length": 4800,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-a056b0a06f907c64678ab24d8ea8ce19fe7260b0326fc3db3380885152a3a18a.body"
+    },
+    {
+      "source_id": "minimax-cn-anthropic-api",
+      "market": "cn",
+      "source_name": "MiniMax 中国站 Anthropic API 兼容与推理参数规格",
+      "request_url": "https://platform.minimax.cn/docs/api-reference/text-anthropic-api.md",
+      "retrieved_at": "2026-12-05T05:11:48.717Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:48:30 GMT",
+      "content_hash": "sha256:b94884429ea3ce7006745c828189f645ccdbac232438889742dc71f9eb94d52a",
+      "byte_length": 10109,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-b94884429ea3ce7006745c828189f645ccdbac232438889742dc71f9eb94d52a.body"
+    },
+    {
+      "source_id": "minimax-cn-function-call-api",
+      "market": "cn",
+      "source_name": "MiniMax 中国站 M3 工具调用与交错思维文档",
+      "request_url": "https://platform.minimax.cn/docs/guides/text-m3-function-call.md",
+      "retrieved_at": "2026-12-05T05:11:50.328Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:44:22 GMT",
+      "content_hash": "sha256:0bc5e50ced06c84688c5513b6fac4c98aff78355842bef4052e98973e131c80b",
+      "byte_length": 13111,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-0bc5e50ced06c84688c5513b6fac4c98aff78355842bef4052e98973e131c80b.body"
+    },
+    {
+      "source_id": "minimax-cn-responses-api",
+      "market": "cn",
+      "source_name": "MiniMax 中国站 Responses API 接口规格",
+      "request_url": "https://platform.minimax.cn/docs/api-reference/responses-create.md",
+      "retrieved_at": "2026-12-05T05:11:49.347Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:43:47 GMT",
+      "content_hash": "sha256:c8612510d1c8566f75f9a7f0baed64ed7e42bebdbd76a4a4766c504736f2b60c",
+      "byte_length": 65843,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-c8612510d1c8566f75f9a7f0baed64ed7e42bebdbd76a4a4766c504736f2b60c.body"
+    },
+    {
+      "source_id": "minimax-cn-file-upload-api",
+      "market": "cn",
+      "source_name": "MiniMax 中国站文件管理与上传接口规格",
+      "request_url": "https://platform.minimax.cn/docs/api-reference/file-management-upload.md",
+      "retrieved_at": "2026-12-05T05:11:49.053Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 22:00:42 GMT",
+      "content_hash": "sha256:393041dd7e826e7d015529e3300c66bbd81f347ece7d67c36f42aa3da41f21a5",
+      "byte_length": 6818,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-393041dd7e826e7d015529e3300c66bbd81f347ece7d67c36f42aa3da41f21a5.body"
+    },
+    {
+      "source_id": "minimax-cn-mcp-guide",
+      "market": "cn",
+      "source_name": "MiniMax 中国站 M Plan MCP 指南",
+      "request_url": "https://platform.minimax.cn/docs/guides/token-plan-mcp-guide.md",
+      "retrieved_at": "2026-12-05T05:11:49.458Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:44:29 GMT",
+      "content_hash": "sha256:cd3fe5499cdee942baca47e8b0de506361fb8ae2b4cb6f2372db8e138bddaadf",
+      "byte_length": 4613,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-cd3fe5499cdee942baca47e8b0de506361fb8ae2b4cb6f2372db8e138bddaadf.body"
+    },
+    {
+      "source_id": "minimax-cn-m-plan-page",
+      "market": "cn",
+      "source_name": "MiniMax 中国站 M Plan 档位与价格",
+      "request_url": "https://www.minimax.cn/m-plan",
+      "retrieved_at": "2026-12-05T13:20:44.729Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "etag": "\"a7n96drfnl2bww\"",
+      "last_modified": null,
+      "content_hash": "sha256:5c40f5588d1787d497a49dd60b57bf03620243d95ad532dbf8f00a11c1e2c145",
+      "byte_length": 130604,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-5c40f5588d1787d497a49dd60b57bf03620243d95ad532dbf8f00a11c1e2c145.body"
+    },
+    {
+      "source_id": "minimax-cn-m-plan-intro",
+      "market": "cn",
+      "source_name": "MiniMax 中国站 M Plan 档位使用参考原文",
+      "request_url": "https://platform.minimax.cn/docs/m-plan/intro.md",
+      "retrieved_at": "2026-12-05T05:11:50.442Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 20:44:36 GMT",
+      "content_hash": "sha256:d43c16d0635475e5ef2866243171798c831483398fcce8e4c2b0435022c6e69d",
+      "byte_length": 3114,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-d43c16d0635475e5ef2866243171798c831483398fcce8e4c2b0435022c6e69d.body"
+    },
+    {
+      "source_id": "minimax-global-model-catalog",
+      "market": "global",
+      "source_name": "MiniMax 国际站模型列表",
+      "request_url": "https://platform.minimax.io/docs/faq/models.md",
+      "retrieved_at": "2026-12-05T05:11:48.899Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:30:10 GMT",
+      "content_hash": "sha256:0f4811d5013b166b07d1300580f1ca8ae86f5c107520252f4ef72021cd148350",
+      "byte_length": 6605,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-0f4811d5013b166b07d1300580f1ca8ae86f5c107520252f4ef72021cd148350.body"
+    },
+    {
+      "source_id": "minimax-global-video-guide",
+      "market": "global",
+      "source_name": "MiniMax International General Video Model Guide",
+      "request_url": "https://platform.minimax.io/docs/guides/video-generation.md",
+      "retrieved_at": "2026-12-05T05:11:48.918Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:27:51 GMT",
+      "content_hash": "sha256:52f32aa591e77cf6ae81ce4007cd01c5e53ca46264eecc0dbfc5214b5be44c39",
+      "byte_length": 15976,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-52f32aa591e77cf6ae81ce4007cd01c5e53ca46264eecc0dbfc5214b5be44c39.body"
+    },
+    {
+      "source_id": "minimax-global-audio-guide",
+      "market": "global",
+      "source_name": "MiniMax International General Speech Generation Guide",
+      "request_url": "https://platform.minimax.io/docs/guides/speech-t2a-websocket.md",
+      "retrieved_at": "2026-12-05T05:11:48.896Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:29:05 GMT",
+      "content_hash": "sha256:2e6390bac06c72b3c9512b4274aa9804cf8e068580e40f06c2fca4311bc635d9",
+      "byte_length": 12274,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-2e6390bac06c72b3c9512b4274aa9804cf8e068580e40f06c2fca4311bc635d9.body"
+    },
+    {
+      "source_id": "minimax-global-image-guide",
+      "market": "global",
+      "source_name": "MiniMax International General Image Generation Guide",
+      "request_url": "https://platform.minimax.io/docs/guides/image-generation.md",
+      "retrieved_at": "2026-12-05T05:11:48.935Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:36:16 GMT",
+      "content_hash": "sha256:d740427ec5835371c08b27b7a340721df61f67fceaff0221b0d8d3ca0ee486c0",
+      "byte_length": 11840,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-d740427ec5835371c08b27b7a340721df61f67fceaff0221b0d8d3ca0ee486c0.body"
+    },
+    {
+      "source_id": "minimax-global-model-overview",
+      "market": "global",
+      "source_name": "MiniMax International Models overview (music models and API eligibility)",
+      "request_url": "https://platform.minimax.io/docs/guides/models-intro.md",
+      "retrieved_at": "2026-12-05T05:11:49.097Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:28:01 GMT",
+      "content_hash": "sha256:72560fa1fe3f3ad5b6f118d3946008b5580ae89e7773778d86e33f6a8bff36f1",
+      "byte_length": 5532,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-72560fa1fe3f3ad5b6f118d3946008b5580ae89e7773778d86e33f6a8bff36f1.body"
+    },
+    {
+      "source_id": "minimax-global-pricing",
+      "market": "global",
+      "source_name": "MiniMax 国际站定价概览",
+      "request_url": "https://platform.minimax.io/docs/pricing/overview.md",
+      "retrieved_at": "2026-12-05T05:11:48.908Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:27:41 GMT",
+      "content_hash": "sha256:d78af5929dde68de71b0005c8a667e423f93f9c781b7b5e65cb4acc2c036200a",
+      "byte_length": 25687,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-d78af5929dde68de71b0005c8a667e423f93f9c781b7b5e65cb4acc2c036200a.body"
+    },
+    {
+      "source_id": "minimax-global-file-upload-api",
+      "market": "global",
+      "source_name": "MiniMax International File Management and Upload API",
+      "request_url": "https://platform.minimax.io/docs/api-reference/file-management-upload.md",
+      "retrieved_at": "2026-12-05T05:11:49.057Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 22:58:07 GMT",
+      "content_hash": "sha256:62f5537d73bd58d7bf1de2e5069ff0dd08d8f5e920ad10d9b87116c1d27d1347",
+      "byte_length": 7343,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-62f5537d73bd58d7bf1de2e5069ff0dd08d8f5e920ad10d9b87116c1d27d1347.body"
+    },
+    {
+      "source_id": "minimax-global-mcp-guide",
+      "market": "global",
+      "source_name": "MiniMax International M Plan MCP Guide",
+      "request_url": "https://platform.minimax.io/docs/guides/token-plan-mcp-guide.md",
+      "retrieved_at": "2026-12-05T05:11:49.030Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:32:29 GMT",
+      "content_hash": "sha256:cbb4cd5af944a091b262e3df66a236c0d84608c13d3b6d79076fb3474d8ce79e",
+      "byte_length": 4887,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-cbb4cd5af944a091b262e3df66a236c0d84608c13d3b6d79076fb3474d8ce79e.body"
+    },
+    {
+      "source_id": "minimax-global-anthropic-api",
+      "market": "global",
+      "source_name": "MiniMax 国际站 Anthropic API compatibility and reasoning parameters",
+      "request_url": "https://platform.minimax.io/docs/api-reference/text-anthropic-api.md",
+      "retrieved_at": "2026-12-05T05:11:49.044Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:28:05 GMT",
+      "content_hash": "sha256:4b3f26968e1416305bde09fa1c1251e27adfb8d43d6c1be65eaf2b27f67474c9",
+      "byte_length": 10278,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-4b3f26968e1416305bde09fa1c1251e27adfb8d43d6c1be65eaf2b27f67474c9.body"
+    },
+    {
+      "source_id": "minimax-global-responses-api",
+      "market": "global",
+      "source_name": "MiniMax International Responses API specification",
+      "request_url": "https://platform.minimax.io/docs/api-reference/responses-create.md",
+      "retrieved_at": "2026-12-05T05:11:49.081Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:31:52 GMT",
+      "content_hash": "sha256:99959a4ecf9e2817b932887e5b67880e7adaea1fe54eca4d848d204a879d141f",
+      "byte_length": 65175,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-99959a4ecf9e2817b932887e5b67880e7adaea1fe54eca4d848d204a879d141f.body"
+    },
+    {
+      "source_id": "minimax-global-function-call-api",
+      "market": "global",
+      "source_name": "MiniMax International M3 tool calling and interleaved thinking guide",
+      "request_url": "https://platform.minimax.io/docs/guides/text-m3-function-call.md",
+      "retrieved_at": "2026-12-05T05:11:48.938Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:38:43 GMT",
+      "content_hash": "sha256:1fad337f7001b090a2d76f3766f47392367603b9b5393cd865165819945344ed",
+      "byte_length": 12652,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-1fad337f7001b090a2d76f3766f47392367603b9b5393cd865165819945344ed.body"
+    },
+    {
+      "source_id": "minimax-global-m-plan-page",
+      "market": "global",
+      "source_name": "MiniMax Global M Plan tiers and pricing",
+      "request_url": "https://www.minimax.io/m-plan",
+      "retrieved_at": "2026-12-05T13:20:43.384Z",
+      "http_status": 200,
+      "content_type": "text/html; charset=utf-8",
+      "etag": "\"gq7qk1nx6z2l9t\"",
+      "last_modified": null,
+      "content_hash": "sha256:857a1a936c103209bbea5db0a4a41c8d32a98570909e108f02753c9571c983dc",
+      "byte_length": 120990,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-857a1a936c103209bbea5db0a4a41c8d32a98570909e108f02753c9571c983dc.body"
+    },
+    {
+      "source_id": "minimax-global-m-plan-intro",
+      "market": "global",
+      "source_name": "MiniMax International M Plan tier usage guide wording",
+      "request_url": "https://platform.minimax.io/docs/m-plan/intro.md",
+      "retrieved_at": "2026-12-05T05:11:48.924Z",
+      "http_status": 200,
+      "content_type": "text/markdown; charset=utf-8",
+      "etag": null,
+      "last_modified": "Fri, 04 Dec 2026 21:27:57 GMT",
+      "content_hash": "sha256:73f32275855ae9346275c9c712086ba7848f3b3bc8aa79490b1c1d2ed889a500",
+      "byte_length": 3158,
+      "collector_version": "0.1.0",
+      "body_file": "sha256-73f32275855ae9346275c9c712086ba7848f3b3bc8aa79490b1c1d2ed889a500.body"
+    }
+  ],
+  "previous": null,
+  "current": [
+    {
+      "market": "cn",
+      "plan_multipliers": [],
+      "plan_descriptions": [
+        {
+          "tier": "Go",
+          "description": "入门使用，完成简单调研、轻量写作或小范围的代码修改。",
+          "source_id": "minimax-cn-m-plan-intro",
+          "locator": "#用量额度/table/1"
+        },
+        {
+          "tier": "Explore",
+          "description": "每天使用，日常辅助编程、写作与资料整理，处理多轮任务。",
+          "source_id": "minimax-cn-m-plan-intro",
+          "locator": "#用量额度/table/2"
+        },
+        {
+          "tier": "Build",
+          "description": "高频使用，处理长上下文、复杂的编程任务或大量多模态创作。",
+          "source_id": "minimax-cn-m-plan-intro",
+          "locator": "#用量额度/table/3"
+        },
+        {
+          "tier": "Scale",
+          "description": "重度使用，推进大型项目开发、深入调研或密集的多模态创作。",
+          "source_id": "minimax-cn-m-plan-intro",
+          "locator": "#用量额度/table/4"
+        }
+      ],
+      "capabilities": [
+        {
+          "id": "file-management",
+          "kind": "file_storage",
+          "operation_id": "file-upload",
+          "operation_kind": "file_upload",
+          "input": [
+            {
+              "name": "file",
+              "kind": "file",
+              "required": true
+            }
+          ],
+          "parameters": [
+            {
+              "name": "purpose",
+              "type": "string",
+              "required": true,
+              "enum": [
+                "voice_clone",
+                "prompt_audio",
+                "t2a_async_input",
+                "video_understanding",
+                "video_generation_input"
+              ],
+              "route_mappings": [
+                "multipart/form-data.purpose"
+              ]
+            }
+          ],
+          "output": [
+            {
+              "kind": "structured",
+              "fields": [
+                "file.file_id",
+                "file.bytes",
+                "file.created_at",
+                "file.filename",
+                "file.purpose",
+                "base_resp.status_code",
+                "base_resp.status_msg"
+              ]
+            }
+          ],
+          "source_suffix": "file-upload-api",
+          "requires_plan": false,
+          "method": "POST",
+          "path": "/files/upload"
+        },
+        {
+          "id": "web-search",
+          "kind": "web_search",
+          "operation_id": "web-search-mcp",
+          "operation_kind": "web_search",
+          "output": [
+            {
+              "kind": "structured"
+            }
+          ],
+          "source_suffix": "mcp-guide",
+          "requires_plan": true
+        },
+        {
+          "id": "image-understanding",
+          "kind": "image_understanding",
+          "operation_id": "understand-image-mcp",
+          "operation_kind": "image_understanding",
+          "output": [
+            {
+              "kind": "structured"
+            }
+          ],
+          "source_suffix": "mcp-guide",
+          "requires_plan": true
+        }
+      ],
+      "music_model_overview": {
+        "current_model_ids": [],
+        "legacy_model_ids": [],
+        "section_missing": true
+      },
+      "models": [
+        {
+          "model_id": "image-01",
+          "source_category": "图片模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "H3-Image-Context-IR（Prompt 增强）",
+              "headers": [
+                "模型",
+                "接口说明",
+                "单价  元/张"
+              ],
+              "values": [
+                "image-01 image-01-live",
+                "支持用户通过文本描述或参考图片生成图片",
+                "0.025"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.025",
+                  "source_header": "单价  元/张",
+                  "source_value": "0.025"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "image-01-live",
+          "source_category": "图片模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "H3-Image-Context-IR（Prompt 增强）",
+              "headers": [
+                "模型",
+                "接口说明",
+                "单价  元/张"
+              ],
+              "values": [
+                "image-01 image-01-live",
+                "支持用户通过文本描述或参考图片生成图片",
+                "0.025"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.025",
+                  "source_header": "单价  元/张",
+                  "source_value": "0.025"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "M2-her",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-H3",
+          "source_category": "视频模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "输出分辨率",
+                "输出视频\\\n      每秒",
+                "输入视频\\\n      每秒",
+                "输入图片\\\n      每张\\\n      超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3\\\n      画质优先，适合高品质视频创作",
+                "2K",
+                "¥0.80",
+                "¥0.80",
+                "¥0.20"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.80",
+                  "source_header": "输出视频\\\n      每秒",
+                  "source_value": "¥0.80"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.80",
+                  "source_header": "输入视频\\\n      每秒",
+                  "source_value": "¥0.80"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.20",
+                  "source_header": "输入图片\\\n      每张\\\n      超出免费额度后",
+                  "source_value": "¥0.20"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "输出分辨率",
+                "输出视频\\\n      每秒",
+                "输入视频\\\n      每秒",
+                "输入图片\\\n      每张\\\n      超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3\\\n      画质优先，适合高品质视频创作",
+                "768P",
+                "¥0.50",
+                "¥0.50",
+                "¥0.20"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.50",
+                  "source_header": "输出视频\\\n      每秒",
+                  "source_value": "¥0.50"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.50",
+                  "source_header": "输入视频\\\n      每秒",
+                  "source_value": "¥0.50"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.20",
+                  "source_header": "输入图片\\\n      每张\\\n      超出免费额度后",
+                  "source_value": "¥0.20"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "文生 t2v",
+                "图生 i2v",
+                "首尾帧 fl2v",
+                "参考生 ref"
+              ],
+              "values": [
+                "MiniMax-H3",
+                "支持",
+                "支持",
+                "支持",
+                "图片、视频、音频"
+              ],
+              "currency_code": "CNY",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Context-IR",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型/接口",
+                "输入价格 每百万 tokens",
+                "输出价格 每百万 tokens"
+              ],
+              "values": [
+                "MiniMax-H3-Context-IR",
+                "¥5.80",
+                "¥23.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "5.80",
+                  "source_header": "输入价格 每百万 tokens",
+                  "source_value": "¥5.80"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "23.00",
+                  "source_header": "输出价格 每百万 tokens",
+                  "source_value": "¥23.00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Highspeed",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "输出分辨率",
+                "输出视频\\\n      每秒",
+                "输入视频\\\n      每秒",
+                "输入图片\\\n      每张\\\n      超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3-Highspeed\\\n      兼顾质量与速度，适合日常内容创作",
+                "768P",
+                "¥0.40",
+                "¥0.40",
+                "¥0.20"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.40",
+                  "source_header": "输出视频\\\n      每秒",
+                  "source_value": "¥0.40"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.40",
+                  "source_header": "输入视频\\\n      每秒",
+                  "source_value": "¥0.40"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.20",
+                  "source_header": "输入图片\\\n      每张\\\n      超出免费额度后",
+                  "source_value": "¥0.20"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "输出分辨率",
+                "输出视频\\\n      每秒",
+                "输入视频\\\n      每秒",
+                "输入图片\\\n      每张\\\n      超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3-Highspeed\\\n      兼顾质量与速度，适合日常内容创作",
+                "480P",
+                "¥0.26",
+                "¥0.26",
+                "¥0.20"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.26",
+                  "source_header": "输出视频\\\n      每秒",
+                  "source_value": "¥0.26"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.26",
+                  "source_header": "输入视频\\\n      每秒",
+                  "source_value": "¥0.26"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.20",
+                  "source_header": "输入图片\\\n      每张\\\n      超出免费额度后",
+                  "source_value": "¥0.20"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "文生 t2v",
+                "图生 i2v",
+                "首尾帧 fl2v",
+                "参考生 ref"
+              ],
+              "values": [
+                "MiniMax-H3-Highspeed",
+                "支持",
+                "支持",
+                "支持",
+                "图片、视频、音频"
+              ],
+              "currency_code": "CNY",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Image",
+          "source_category": "图片模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "图片生成",
+              "headers": [
+                "模型",
+                "文本输入  元/百万 tokens",
+                "图片输入  元/百万 tokens",
+                "图片输出  元/百万 tokens"
+              ],
+              "values": [
+                "MiniMax-H3-Image 标准版",
+                "15",
+                "10",
+                "25"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "15",
+                  "source_header": "文本输入  元/百万 tokens",
+                  "source_value": "15"
+                },
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "10",
+                  "source_header": "图片输入  元/百万 tokens",
+                  "source_value": "10"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "25",
+                  "source_header": "图片输出  元/百万 tokens",
+                  "source_value": "25"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Image-Highspeed",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "图片生成",
+              "headers": [
+                "模型",
+                "文本输入  元/百万 tokens",
+                "图片输入  元/百万 tokens",
+                "图片输出  元/百万 tokens"
+              ],
+              "values": [
+                "MiniMax-H3-Image-Highspeed 极速版",
+                "15",
+                "20",
+                "50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "15",
+                  "source_header": "文本输入  元/百万 tokens",
+                  "source_value": "15"
+                },
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "20",
+                  "source_header": "图片输入  元/百万 tokens",
+                  "source_value": "20"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "50",
+                  "source_header": "图片输出  元/百万 tokens",
+                  "source_value": "50"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Lite",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "输出分辨率",
+                "输出视频\\\n      每秒",
+                "输入视频\\\n      每秒",
+                "输入图片\\\n      每张\\\n      超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3-Lite\\\n      更低的成本，适合创意尝试与批量生成",
+                "768P",
+                "¥0.26",
+                "¥0.26",
+                "¥0.13"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.26",
+                  "source_header": "输出视频\\\n      每秒",
+                  "source_value": "¥0.26"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.26",
+                  "source_header": "输入视频\\\n      每秒",
+                  "source_value": "¥0.26"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.13",
+                  "source_header": "输入图片\\\n      每张\\\n      超出免费额度后",
+                  "source_value": "¥0.13"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "输出分辨率",
+                "输出视频\\\n      每秒",
+                "输入视频\\\n      每秒",
+                "输入图片\\\n      每张\\\n      超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3-Lite\\\n      更低的成本，适合创意尝试与批量生成",
+                "480P",
+                "¥0.16",
+                "¥0.16",
+                "¥0.13"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.16",
+                  "source_header": "输出视频\\\n      每秒",
+                  "source_value": "¥0.16"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.16",
+                  "source_header": "输入视频\\\n      每秒",
+                  "source_value": "¥0.16"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.13",
+                  "source_header": "输入图片\\\n      每张\\\n      超出免费额度后",
+                  "source_value": "¥0.13"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "文生 t2v",
+                "图生 i2v",
+                "首尾帧 fl2v",
+                "参考生 ref"
+              ],
+              "values": [
+                "MiniMax-H3-Lite",
+                "支持",
+                "支持",
+                "支持",
+                "图片、视频、音频"
+              ],
+              "currency_code": "CNY",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Max",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "输出分辨率",
+                "输出视频\\\n      每秒",
+                "输入视频\\\n      每秒",
+                "输入图片\\\n      每张\\\n      超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3-Max\\\n      支持图片、视频和音频参考，适合多素材视频创作",
+                "768P",
+                "¥0.50",
+                "¥0.97",
+                "¥0.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.50",
+                  "source_header": "输出视频\\\n      每秒",
+                  "source_value": "¥0.50"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.97",
+                  "source_header": "输入视频\\\n      每秒",
+                  "source_value": "¥0.97"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.50",
+                  "source_header": "输入图片\\\n      每张\\\n      超出免费额度后",
+                  "source_value": "¥0.50"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "输出分辨率",
+                "输出视频\\\n      每秒",
+                "输入视频\\\n      每秒",
+                "输入图片\\\n      每张\\\n      超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3-Max\\\n      支持图片、视频和音频参考，适合多素材视频创作",
+                "480P",
+                "¥0.33",
+                "¥0.37",
+                "¥0.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.33",
+                  "source_header": "输出视频\\\n      每秒",
+                  "source_value": "¥0.33"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.37",
+                  "source_header": "输入视频\\\n      每秒",
+                  "source_value": "¥0.37"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.50",
+                  "source_header": "输入图片\\\n      每张\\\n      超出免费额度后",
+                  "source_value": "¥0.50"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "模型",
+                "文生 t2v",
+                "图生 i2v",
+                "首尾帧 fl2v",
+                "参考生 ref"
+              ],
+              "values": [
+                "MiniMax-H3-Max",
+                "支持",
+                "支持",
+                "支持",
+                "图片、视频、音频"
+              ],
+              "currency_code": "CNY",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Regeneration",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "视频再生成",
+              "headers": [
+                "模型/接口",
+                "规格",
+                "输出视频 每秒",
+                "输入视频 每秒",
+                "输入图片 每张 超出免费额度后"
+              ],
+              "values": [
+                "MiniMax-H3-Regeneration",
+                "768P → 2K",
+                "¥0.30",
+                "¥0.30",
+                "¥0.15"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "¥",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.30",
+                  "source_header": "输出视频 每秒",
+                  "source_value": "¥0.30"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.30",
+                  "source_header": "输入视频 每秒",
+                  "source_value": "¥0.30"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.15",
+                  "source_header": "输入图片 每张 超出免费额度后",
+                  "source_value": "¥0.15"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-Hailuo-02",
+          "source_category": "视频模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "文生视频，图生视频，768P 6s",
+                "2.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "文生视频，图生视频，768P 10s",
+                "4.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "文生视频，图生视频，1080P 6s",
+                "3.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "图生视频，512P 6s",
+                "0.60"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "图生视频，512P 10s",
+                "1.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-Hailuo-2.3",
+          "source_category": "视频模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3",
+                "文生视频，图生视频，768P 6s",
+                "2.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3",
+                "文生视频，图生视频，768P 10s",
+                "4.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3",
+                "文生视频，图生视频，1080P 6s",
+                "3.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-Hailuo-2.3-Fast",
+          "source_category": "视频模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3-Fast",
+                "图生视频，768P 6s",
+                "1.35"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3-Fast",
+                "图生视频，768P 10s",
+                "2.25"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "模型",
+                "功能",
+                "单价  元/视频"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3-Fast",
+                "图生视频，1080P 6s",
+                "2.31"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-M2",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.1",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.1-highspeed",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.5",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.5-highspeed",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.7",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.7-highspeed",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M3",
+          "source_category": "语言模型",
+          "source_listing": "available",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M3.1-Flash",
+          "source_category": "语言模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "语言模型",
+              "headers": [
+                "模型",
+                "输入价格  元/百万 tokens",
+                "输出价格  元/百万 tokens",
+                "缓存读取  元/百万 tokens"
+              ],
+              "values": [
+                "MiniMax-M3.1-Flash",
+                "1.00",
+                "4.00",
+                "0.10"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "1.00",
+                  "source_header": "输入价格  元/百万 tokens",
+                  "source_value": "1.00"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "4.00",
+                  "source_header": "输出价格  元/百万 tokens",
+                  "source_value": "4.00"
+                },
+                {
+                  "metric": "cache_read",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.10",
+                  "source_header": "缓存读取  元/百万 tokens",
+                  "source_value": "0.10"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-M4",
+          "source_category": "语言模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "语言模型",
+              "headers": [
+                "模型",
+                "输入价格  元/百万 tokens",
+                "输出价格  元/百万 tokens",
+                "缓存读取  元/百万 tokens"
+              ],
+              "values": [
+                "MiniMax-M4",
+                "5.00",
+                "20.00",
+                "0.30"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "5.00",
+                  "source_header": "输入价格  元/百万 tokens",
+                  "source_value": "5.00"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "20.00",
+                  "source_header": "输出价格  元/百万 tokens",
+                  "source_value": "20.00"
+                },
+                {
+                  "metric": "cache_read",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.30",
+                  "source_header": "缓存读取  元/百万 tokens",
+                  "source_value": "0.30"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "Music-2.0",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": [
+            {
+              "section": "计费与使用",
+              "headers": [
+                "模型",
+                "单价  元/首"
+              ],
+              "values": [
+                "Music-2.0（已下线）",
+                "0.25"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_audio",
+                  "unit": "per_song",
+                  "quantity": 1,
+                  "amount_decimal": "0.25",
+                  "source_header": "单价  元/首",
+                  "source_value": "0.25"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "Music-2.5",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": [
+            {
+              "section": "计费与使用",
+              "headers": [
+                "模型",
+                "单价  元/首"
+              ],
+              "values": [
+                "Music-2.5（已下线）",
+                "1.0"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_audio",
+                  "unit": "per_song",
+                  "quantity": 1,
+                  "amount_decimal": "1.0",
+                  "source_header": "单价  元/首",
+                  "source_value": "1.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "Music-2.5+",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": [
+            {
+              "section": "计费与使用",
+              "headers": [
+                "模型",
+                "单价  元/首"
+              ],
+              "values": [
+                "Music-2.5+（已下线）",
+                "1.0"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_audio",
+                  "unit": "per_song",
+                  "quantity": 1,
+                  "amount_decimal": "1.0",
+                  "source_header": "单价  元/首",
+                  "source_value": "1.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "music-2.6",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": [
+            {
+              "section": "计费与使用",
+              "headers": [
+                "模型",
+                "单价  元/首"
+              ],
+              "values": [
+                "Music-2.6（已下线）",
+                "1.0"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_audio",
+                  "unit": "per_song",
+                  "quantity": 1,
+                  "amount_decimal": "1.0",
+                  "source_header": "单价  元/首",
+                  "source_value": "1.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "music-2.6-free",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "music-3.0",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": [
+            {
+              "section": "计费与使用",
+              "headers": [
+                "模型",
+                "单价  元/首"
+              ],
+              "values": [
+                "Music-3.0（已下线）",
+                "1.0"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_audio",
+                  "unit": "per_song",
+                  "quantity": 1,
+                  "amount_decimal": "1.0",
+                  "source_header": "单价  元/首",
+                  "source_value": "1.0"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "music-3.0-free",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "music-cover",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "music-cover-free",
+          "source_category": "语言模型",
+          "source_listing": "historical",
+          "source_status": "已下线",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "speech-02-hd",
+          "source_category": "语音模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "音色管理",
+              "headers": [
+                "计费项",
+                "模型",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "同步语音合成 T2A",
+                "speech-2.6-hd / speech-02-hd",
+                "3.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "3.50",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "3.50"
+                }
+              ]
+            },
+            {
+              "section": "音色管理",
+              "headers": [
+                "计费项",
+                "模型",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "异步长文本语音合成 T2A Async",
+                "speech-2.6-hd / speech-02-hd",
+                "3.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "3.50",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "3.50"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-02-turbo",
+          "source_category": "语音模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "音色管理",
+              "headers": [
+                "计费项",
+                "模型",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "同步语音合成 T2A",
+                "speech-2.6-turbo / speech-02-turbo",
+                "2.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "2.00",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "2.00"
+                }
+              ]
+            },
+            {
+              "section": "音色管理",
+              "headers": [
+                "计费项",
+                "模型",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "异步长文本语音合成 T2A Async",
+                "speech-2.6-turbo / speech-02-turbo",
+                "2.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "2.00",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "2.00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-2.6-hd",
+          "source_category": "语音模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "音色管理",
+              "headers": [
+                "计费项",
+                "模型",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "同步语音合成 T2A",
+                "speech-2.6-hd / speech-02-hd",
+                "3.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "3.50",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "3.50"
+                }
+              ]
+            },
+            {
+              "section": "音色管理",
+              "headers": [
+                "计费项",
+                "模型",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "异步长文本语音合成 T2A Async",
+                "speech-2.6-hd / speech-02-hd",
+                "3.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "3.50",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "3.50"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-2.6-turbo",
+          "source_category": "语音模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "音色管理",
+              "headers": [
+                "计费项",
+                "模型",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "同步语音合成 T2A",
+                "speech-2.6-turbo / speech-02-turbo",
+                "2.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "2.00",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "2.00"
+                }
+              ]
+            },
+            {
+              "section": "音色管理",
+              "headers": [
+                "计费项",
+                "模型",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "异步长文本语音合成 T2A Async",
+                "speech-2.6-turbo / speech-02-turbo",
+                "2.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "2.00",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "2.00"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-2.8-hd",
+          "source_category": "语音模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "语音合成（TTS）",
+              "headers": [
+                "计费项",
+                "模型",
+                "接口说明",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "同步语音合成 T2A",
+                "speech-2.8-hd",
+                "支持音量、语调、语速调整和混音，支持比特率、采样率相关参数调整，支持音频时长、音频大小等返回参数。适用于短文本快速合成，如闲聊、对话等场景。",
+                "3.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "3.50",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "3.50"
+                }
+              ]
+            },
+            {
+              "section": "语音合成（TTS）",
+              "headers": [
+                "计费项",
+                "模型",
+                "接口说明",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "异步长文本语音合成 T2A Async",
+                "speech-2.8-hd",
+                "支持文本到语音的异步生成，单次最大支持 100 万字符，生成结果支持异步检索。",
+                "3.50"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "3.50",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "3.50"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-2.8-turbo",
+          "source_category": "语音模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "语音合成（TTS）",
+              "headers": [
+                "计费项",
+                "模型",
+                "接口说明",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "同步语音合成 T2A",
+                "speech-2.8-turbo",
+                "同上，速度更快、成本更低。",
+                "2.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "2.00",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "2.00"
+                }
+              ]
+            },
+            {
+              "section": "语音合成（TTS）",
+              "headers": [
+                "计费项",
+                "模型",
+                "接口说明",
+                "单价 元/万字符"
+              ],
+              "values": [
+                "异步长文本语音合成 T2A Async",
+                "speech-2.8-turbo",
+                "同上，速度更快、成本更低。",
+                "2.00"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_10k_characters",
+                  "quantity": 1,
+                  "amount_decimal": "2.00",
+                  "source_header": "单价 元/万字符",
+                  "source_value": "2.00"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "market": "global",
+      "plan_multipliers": [],
+      "plan_descriptions": [
+        {
+          "tier": "Go",
+          "description": "Getting started with simple research, light writing, or small code changes.",
+          "source_id": "minimax-global-m-plan-intro",
+          "locator": "#usage-limits/table/1"
+        },
+        {
+          "tier": "Explore",
+          "description": "Daily use for coding, writing, organizing information, and multi-turn tasks.",
+          "source_id": "minimax-global-m-plan-intro",
+          "locator": "#usage-limits/table/2"
+        },
+        {
+          "tier": "Build",
+          "description": "Frequent use for long-context work, complex coding tasks, or extensive multimodal creation.",
+          "source_id": "minimax-global-m-plan-intro",
+          "locator": "#usage-limits/table/3"
+        },
+        {
+          "tier": "Scale",
+          "description": "Intensive use for large development projects, in-depth research, or high-volume multimodal creation.",
+          "source_id": "minimax-global-m-plan-intro",
+          "locator": "#usage-limits/table/4"
+        }
+      ],
+      "capabilities": [
+        {
+          "id": "file-management",
+          "kind": "file_storage",
+          "operation_id": "file-upload",
+          "operation_kind": "file_upload",
+          "input": [
+            {
+              "name": "file",
+              "kind": "file",
+              "required": true
+            }
+          ],
+          "parameters": [
+            {
+              "name": "purpose",
+              "type": "string",
+              "required": true,
+              "enum": [
+                "voice_clone",
+                "prompt_audio",
+                "t2a_async_input",
+                "video_understanding",
+                "video_generation_input"
+              ],
+              "route_mappings": [
+                "multipart/form-data.purpose"
+              ]
+            }
+          ],
+          "output": [
+            {
+              "kind": "structured",
+              "fields": [
+                "file.file_id",
+                "file.bytes",
+                "file.created_at",
+                "file.filename",
+                "file.purpose",
+                "base_resp.status_code",
+                "base_resp.status_msg"
+              ]
+            }
+          ],
+          "source_suffix": "file-upload-api",
+          "requires_plan": false,
+          "method": "POST",
+          "path": "/files/upload"
+        },
+        {
+          "id": "web-search",
+          "kind": "web_search",
+          "operation_id": "web-search-mcp",
+          "operation_kind": "web_search",
+          "output": [
+            {
+              "kind": "structured"
+            }
+          ],
+          "source_suffix": "mcp-guide",
+          "requires_plan": true
+        },
+        {
+          "id": "image-understanding",
+          "kind": "image_understanding",
+          "operation_id": "understand-image-mcp",
+          "operation_kind": "image_understanding",
+          "output": [
+            {
+              "kind": "structured"
+            }
+          ],
+          "source_suffix": "mcp-guide",
+          "requires_plan": true
+        }
+      ],
+      "music_model_overview": {
+        "current_model_ids": [],
+        "legacy_model_ids": [],
+        "section_missing": true
+      },
+      "models": [
+        {
+          "model_id": "image-01",
+          "source_category": "Image Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "H3-Image-Context-IR (Prompt Enhancement)",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "image-01 image-01-live",
+                "$0.0035 per image"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.0035",
+                  "source_header": "Price",
+                  "source_value": "$0.0035 per image"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "image-01-live",
+          "source_category": "Image Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "H3-Image-Context-IR (Prompt Enhancement)",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "image-01 image-01-live",
+                "$0.0035 per image"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.0035",
+                  "source_header": "Price",
+                  "source_value": "$0.0035 per image"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "M2-her",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-H3",
+          "source_category": "Video Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image\\\n      beyond free quota"
+              ],
+              "values": [
+                "MiniMax-H3\\\n      Quality first, for high-quality video creation.",
+                "2K",
+                "$0.13",
+                "$0.13",
+                "$0.04"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.13",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.13"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.13",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.13"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Input Image\\\n      per image\\\n      beyond free quota",
+                  "source_value": "$0.04"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image\\\n      beyond free quota"
+              ],
+              "values": [
+                "MiniMax-H3\\\n      Quality first, for high-quality video creation.",
+                "768P",
+                "$0.08",
+                "$0.08",
+                "$0.04"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.08",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.08"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.08",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.08"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Input Image\\\n      per image\\\n      beyond free quota",
+                  "source_value": "$0.04"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Text-to-video t2v",
+                "Image-to-video i2v",
+                "First & last frame fl2v",
+                "Reference ref"
+              ],
+              "values": [
+                "MiniMax-H3",
+                "Supported",
+                "Supported",
+                "Supported",
+                "Image, video, audio"
+              ],
+              "currency_code": "USD",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Context-IR",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model / API",
+                "Input Price per M tokens",
+                "Output Price per M tokens"
+              ],
+              "values": [
+                "MiniMax-H3-Context-IR",
+                "$0.90",
+                "$3.60"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.90",
+                  "source_header": "Input Price per M tokens",
+                  "source_value": "$0.90"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "3.60",
+                  "source_header": "Output Price per M tokens",
+                  "source_value": "$3.60"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Highspeed",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image\\\n      beyond free quota"
+              ],
+              "values": [
+                "MiniMax-H3-Highspeed\\\n      Balances quality and speed, for everyday content creation.",
+                "768P",
+                "$0.06",
+                "$0.06",
+                "$0.03"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.06",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.06"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.06",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.06"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.03",
+                  "source_header": "Input Image\\\n      per image\\\n      beyond free quota",
+                  "source_value": "$0.03"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image\\\n      beyond free quota"
+              ],
+              "values": [
+                "MiniMax-H3-Highspeed\\\n      Balances quality and speed, for everyday content creation.",
+                "480P",
+                "$0.04",
+                "$0.04",
+                "$0.03"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.04"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.04"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.03",
+                  "source_header": "Input Image\\\n      per image\\\n      beyond free quota",
+                  "source_value": "$0.03"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Text-to-video t2v",
+                "Image-to-video i2v",
+                "First & last frame fl2v",
+                "Reference ref"
+              ],
+              "values": [
+                "MiniMax-H3-Highspeed",
+                "Supported",
+                "Supported",
+                "Supported",
+                "Image, video, audio"
+              ],
+              "currency_code": "USD",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Image",
+          "source_category": "Image Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Image Generation",
+              "headers": [
+                "Model",
+                "Input Text $ / M tokens",
+                "Input Image $ / M tokens",
+                "Output Image $ / M tokens"
+              ],
+              "values": [
+                "MiniMax-H3-Image Standard",
+                "$2.30",
+                "$1.50",
+                "$3.80"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "2.30",
+                  "source_header": "Input Text $ / M tokens",
+                  "source_value": "$2.30"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "1.50",
+                  "source_header": "Input Image $ / M tokens",
+                  "source_value": "$1.50"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "3.80",
+                  "source_header": "Output Image $ / M tokens",
+                  "source_value": "$3.80"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Image-Highspeed",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "Image Generation",
+              "headers": [
+                "Model",
+                "Input Text $ / M tokens",
+                "Input Image $ / M tokens",
+                "Output Image $ / M tokens"
+              ],
+              "values": [
+                "MiniMax-H3-Image-Highspeed Highspeed",
+                "$2.30",
+                "$3.00",
+                "$7.60"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "2.30",
+                  "source_header": "Input Text $ / M tokens",
+                  "source_value": "$2.30"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "3.00",
+                  "source_header": "Input Image $ / M tokens",
+                  "source_value": "$3.00"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "7.60",
+                  "source_header": "Output Image $ / M tokens",
+                  "source_value": "$7.60"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Lite",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image\\\n      beyond free quota"
+              ],
+              "values": [
+                "MiniMax-H3-Lite\\\n      Lower cost, for creative exploration and batch generation.",
+                "768P",
+                "$0.04",
+                "$0.04",
+                "$0.02"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.04"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.04"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.02",
+                  "source_header": "Input Image\\\n      per image\\\n      beyond free quota",
+                  "source_value": "$0.02"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image\\\n      beyond free quota"
+              ],
+              "values": [
+                "MiniMax-H3-Lite\\\n      Lower cost, for creative exploration and batch generation.",
+                "480P",
+                "$0.025",
+                "$0.025",
+                "$0.02"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.025",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.025"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.025",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.025"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.02",
+                  "source_header": "Input Image\\\n      per image\\\n      beyond free quota",
+                  "source_value": "$0.02"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Text-to-video t2v",
+                "Image-to-video i2v",
+                "First & last frame fl2v",
+                "Reference ref"
+              ],
+              "values": [
+                "MiniMax-H3-Lite",
+                "Supported",
+                "Supported",
+                "Supported",
+                "Image, video, audio"
+              ],
+              "currency_code": "USD",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Max",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-Max\\\n      Provider: fal",
+                "768P",
+                "All",
+                "$0.08",
+                "$0.143",
+                "$0.074\\\n      first 2 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.08",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.08"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.143",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.143"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.074\\\n      first 2 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-Max\\\n      Provider: fal",
+                "480P",
+                "All",
+                "$0.05",
+                "$0.0553",
+                "$0.074\\\n      first 2 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.05",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.05"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.0553",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.0553"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.074\\\n      first 2 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Text-to-video t2v",
+                "Image-to-video i2v",
+                "First & last frame fl2v",
+                "Reference ref"
+              ],
+              "values": [
+                "MiniMax-H3-Max",
+                "Supported",
+                "Supported",
+                "Supported",
+                "Image, video, audio"
+              ],
+              "currency_code": "USD",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Max-Turbo",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-Max-Turbo\\\n      Provider: fal",
+                "768P",
+                "t2v / i2v",
+                "$0.04",
+                "—",
+                "$0.06\\\n      first 2 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.04"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "—"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.06\\\n      first 2 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-Max-Turbo\\\n      Provider: fal",
+                "768P",
+                "reference",
+                "$0.08",
+                "$0.12",
+                "$0.06\\\n      first 2 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.08",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.08"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.12",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.12"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.06\\\n      first 2 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-Max-Turbo\\\n      Provider: fal",
+                "480P",
+                "t2v / i2v",
+                "$0.025",
+                "—",
+                "$0.06\\\n      first 2 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.025",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.025"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "—"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.06\\\n      first 2 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-Max-Turbo\\\n      Provider: fal",
+                "480P",
+                "reference",
+                "$0.05",
+                "$0.04",
+                "$0.06\\\n      first 2 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.05",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.05"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.04"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.06\\\n      first 2 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Text-to-video t2v",
+                "Image-to-video i2v",
+                "First & last frame fl2v",
+                "Reference ref"
+              ],
+              "values": [
+                "MiniMax-H3-Max-Turbo",
+                "Supported",
+                "Supported",
+                "Supported",
+                "Image, video, audio"
+              ],
+              "currency_code": "USD",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-MG",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-MG\\\n      Provider: MachGen",
+                "2K",
+                "t2v / i2v",
+                "$0.10",
+                "—",
+                "Free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.10",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.10"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "—"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0",
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "Free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-MG\\\n      Provider: MachGen",
+                "2K",
+                "reference",
+                "$0.12",
+                "$0.12",
+                "Free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.12",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.12"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.12",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.12"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0",
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "Free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-MG\\\n      Provider: MachGen",
+                "768P",
+                "t2v / i2v",
+                "$0.04",
+                "—",
+                "Free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.04",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.04"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "—"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0",
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "Free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-MG\\\n      Provider: MachGen",
+                "768P",
+                "reference",
+                "$0.06",
+                "$0.06",
+                "Free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.06",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.06"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.06",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.06"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0",
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "Free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Text-to-video t2v",
+                "Image-to-video i2v",
+                "First & last frame fl2v",
+                "Reference ref"
+              ],
+              "values": [
+                "MiniMax-H3-MG",
+                "Supported",
+                "Supported",
+                "Supported",
+                "Image, video, audio"
+              ],
+              "currency_code": "USD",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-NC",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-NC\\\n      Provider: Nunchux AI",
+                "768P",
+                "All",
+                "$0.03",
+                "$0.03",
+                "$0.015\\\n      first 5 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.03",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.03"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.03",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.03"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.015\\\n      first 5 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-NC\\\n      Provider: Nunchux AI",
+                "480P",
+                "All",
+                "$0.022",
+                "$0.022",
+                "$0.011\\\n      first 5 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.022",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.022"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.022",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.022"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.011\\\n      first 5 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Text-to-video t2v",
+                "Image-to-video i2v",
+                "First & last frame fl2v",
+                "Reference ref"
+              ],
+              "values": [
+                "MiniMax-H3-NC",
+                "Supported",
+                "Supported",
+                "Supported",
+                "Image, video, audio"
+              ],
+              "currency_code": "USD",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-Regeneration",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "Video Regeneration",
+              "headers": [
+                "Model / API",
+                "Spec",
+                "Output Video per second",
+                "Input Video per second",
+                "Input Image per image beyond free quota"
+              ],
+              "values": [
+                "MiniMax-H3-Regeneration",
+                "768P → 2K",
+                "$0.05",
+                "$0.05",
+                "$0.025"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.05",
+                  "source_header": "Output Video per second",
+                  "source_value": "$0.05"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.05",
+                  "source_header": "Input Video per second",
+                  "source_value": "$0.05"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "amount_decimal": "0.025",
+                  "source_header": "Input Image per image beyond free quota",
+                  "source_value": "$0.025"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-H3-RH",
+          "source_category": "官方价格表列示",
+          "source_listing": "price_listed",
+          "pricing_rows": [
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Output Resolution",
+                "Task Type",
+                "Output Video\\\n      per second",
+                "Input Video\\\n      per second",
+                "Input Image\\\n      per image"
+              ],
+              "values": [
+                "MiniMax-H3-RH\\\n      Provider: RunningHub",
+                "480P",
+                "All",
+                "$0.038",
+                "$0.038",
+                "$0.04\\\n      first 5 free"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.038",
+                  "source_header": "Output Video\\\n      per second",
+                  "source_value": "$0.038"
+                },
+                {
+                  "metric": "input_video",
+                  "unit": "per_second",
+                  "quantity": 1,
+                  "amount_decimal": "0.038",
+                  "source_header": "Input Video\\\n      per second",
+                  "source_value": "$0.038"
+                },
+                {
+                  "metric": "input_image",
+                  "unit": "per_image",
+                  "quantity": 1,
+                  "source_header": "Input Image\\\n      per image",
+                  "source_value": "$0.04\\\n      first 5 free"
+                }
+              ]
+            },
+            {
+              "section": "",
+              "headers": [
+                "Model",
+                "Text-to-video t2v",
+                "Image-to-video i2v",
+                "First & last frame fl2v",
+                "Reference ref"
+              ],
+              "values": [
+                "MiniMax-H3-RH",
+                "Supported",
+                "Supported",
+                "Supported",
+                "Image, video, audio"
+              ],
+              "currency_code": "USD",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-Hailuo-02",
+          "source_category": "Video Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "$0.28 per 768P, 6s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "$0.56 per 768P, 10s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "$0.49 per 1080P, 6s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "$0.10 per 512P, 6s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-02",
+                "$0.15 per 512P, 10s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-Hailuo-2.3",
+          "source_category": "Video Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3",
+                "$0.28 per 768P, 6s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3",
+                "$0.56 per 768P, 10s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3",
+                "$0.49 per 1080P, 6s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-Hailuo-2.3-Fast",
+          "source_category": "Video Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3-Fast",
+                "$0.19 per 768P, 6s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3-Fast",
+                "$0.32 per 768P, 10s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            },
+            {
+              "section": "Context-IR",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "MiniMax-Hailuo-2.3-Fast",
+                "$0.33 per 1080P, 6s video"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-M2",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.1",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.1-highspeed",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.5",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.5-highspeed",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.7",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M2.7-highspeed",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M3",
+          "source_category": "LLM",
+          "source_listing": "available",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "MiniMax-M3.1-Flash",
+          "source_category": "LLM",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "LLM",
+              "headers": [
+                "Model",
+                "Input $ / M tokens",
+                "Output $ / M tokens",
+                "Prompt caching Read $ / M tokens"
+              ],
+              "values": [
+                "MiniMax-M3.1-Flash",
+                "$0.15",
+                "$0.60",
+                "$0.015"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.15",
+                  "source_header": "Input $ / M tokens",
+                  "source_value": "$0.15"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.60",
+                  "source_header": "Output $ / M tokens",
+                  "source_value": "$0.60"
+                },
+                {
+                  "metric": "cache_read",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.015",
+                  "source_header": "Prompt caching Read $ / M tokens",
+                  "source_value": "$0.015"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-M4",
+          "source_category": "LLM",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "LLM",
+              "headers": [
+                "Model",
+                "Input $ / M tokens",
+                "Output $ / M tokens",
+                "Prompt caching Read $ / M tokens"
+              ],
+              "values": [
+                "MiniMax-M4",
+                "$0.80",
+                "$3.10",
+                "$0.05"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.80",
+                  "source_header": "Input $ / M tokens",
+                  "source_value": "$0.80"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "3.10",
+                  "source_header": "Output $ / M tokens",
+                  "source_value": "$3.10"
+                },
+                {
+                  "metric": "cache_read",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.05",
+                  "source_header": "Prompt caching Read $ / M tokens",
+                  "source_value": "$0.05"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "Music-2.0",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": [
+            {
+              "section": "Billing and Usage",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "Music-2.0",
+                "$0.03 per track (up to 5 minutes)"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "Music-2.5",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": [
+            {
+              "section": "Billing and Usage",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "Music-2.5",
+                "$0.15 per track (up to 5 minutes)"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "Music-2.5+",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": [
+            {
+              "section": "Billing and Usage",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "Music-2.5+",
+                "$0.15 per track (up to 5 minutes)"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "music-2.6",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": [
+            {
+              "section": "Billing and Usage",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "Music-2.6",
+                "$0.15 per track (up to 5 minutes)"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "music-2.6-free",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "music-3.0",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": [
+            {
+              "section": "Billing and Usage",
+              "headers": [
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "Music-3.0",
+                "$0.15 per track (up to 5 minutes)"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "music-3.0-free",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "music-cover",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "music-cover-free",
+          "source_category": "LLM",
+          "source_listing": "historical",
+          "source_status": "Retired",
+          "pricing_rows": []
+        },
+        {
+          "model_id": "speech-02-hd",
+          "source_category": "Speech Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Voice Management",
+              "headers": [
+                "API",
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "T2A",
+                "speech-2.6-hd / speech-02-hd",
+                "$100/M characters"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_1m_characters",
+                  "quantity": 1,
+                  "amount_decimal": "100",
+                  "source_header": "Price",
+                  "source_value": "$100/M characters"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-02-turbo",
+          "source_category": "Speech Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Voice Management",
+              "headers": [
+                "API",
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "T2A",
+                "speech-2.6-turbo / speech-02-turbo",
+                "$60/M characters"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_1m_characters",
+                  "quantity": 1,
+                  "amount_decimal": "60",
+                  "source_header": "Price",
+                  "source_value": "$60/M characters"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-2.6-hd",
+          "source_category": "Speech Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Voice Management",
+              "headers": [
+                "API",
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "T2A",
+                "speech-2.6-hd / speech-02-hd",
+                "$100/M characters"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_1m_characters",
+                  "quantity": 1,
+                  "amount_decimal": "100",
+                  "source_header": "Price",
+                  "source_value": "$100/M characters"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-2.6-turbo",
+          "source_category": "Speech Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Voice Management",
+              "headers": [
+                "API",
+                "Model",
+                "Price"
+              ],
+              "values": [
+                "T2A",
+                "speech-2.6-turbo / speech-02-turbo",
+                "$60/M characters"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_1m_characters",
+                  "quantity": 1,
+                  "amount_decimal": "60",
+                  "source_header": "Price",
+                  "source_value": "$60/M characters"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-2.8-hd",
+          "source_category": "Speech Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Text-to-Speech (TTS)",
+              "headers": [
+                "API",
+                "Model",
+                "Description",
+                "Price"
+              ],
+              "values": [
+                "T2A (Sync)",
+                "speech-2.8-hd",
+                "Real-time synthesis with volume/pitch/speed/mixing controls and bitrate/sample-rate options. Best for short-form conversational audio.",
+                "$100 / M characters"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_1m_characters",
+                  "quantity": 1,
+                  "amount_decimal": "100",
+                  "source_header": "Price",
+                  "source_value": "$100 / M characters"
+                }
+              ]
+            },
+            {
+              "section": "Text-to-Speech (TTS)",
+              "headers": [
+                "API",
+                "Model",
+                "Description",
+                "Price"
+              ],
+              "values": [
+                "T2A Async",
+                "speech-2.8-hd",
+                "Asynchronous long-form synthesis, up to 1M characters per request, retrieved asynchronously.",
+                "$100 / M characters"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_1m_characters",
+                  "quantity": 1,
+                  "amount_decimal": "100",
+                  "source_header": "Price",
+                  "source_value": "$100 / M characters"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "speech-2.8-turbo",
+          "source_category": "Speech Models",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "Text-to-Speech (TTS)",
+              "headers": [
+                "API",
+                "Model",
+                "Description",
+                "Price"
+              ],
+              "values": [
+                "T2A (Sync)",
+                "speech-2.8-turbo",
+                "Same capabilities as hd, optimized for speed and cost.",
+                "$60 / M characters"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_1m_characters",
+                  "quantity": 1,
+                  "amount_decimal": "60",
+                  "source_header": "Price",
+                  "source_value": "$60 / M characters"
+                }
+              ]
+            },
+            {
+              "section": "Text-to-Speech (TTS)",
+              "headers": [
+                "API",
+                "Model",
+                "Description",
+                "Price"
+              ],
+              "values": [
+                "T2A Async",
+                "speech-2.8-turbo",
+                "Same capabilities as hd, optimized for speed and cost.",
+                "$60 / M characters"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "generated_character",
+                  "unit": "per_1m_characters",
+                  "quantity": 1,
+                  "amount_decimal": "60",
+                  "source_header": "Price",
+                  "source_value": "$60 / M characters"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
