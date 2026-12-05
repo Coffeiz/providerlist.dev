@@ -12,65 +12,65 @@ currency = "USD"
 metric = "input"
 context = "short"
 unit = "per_1m_tokens"
-value = "4.00"
-
-[[pricing.rates]]
-metric = "output"
-context = "short"
-unit = "per_1m_tokens"
-value = "20.00"
-
-[[pricing.rates]]
-metric = "cache_read"
-context = "short"
-unit = "per_1m_tokens"
-value = "0.40"
-
-[[pricing.rates]]
-metric = "cache_write"
-ttl = "30min"
-context = "short"
-unit = "per_1m_tokens"
 value = "5.00"
 
 [[pricing.rates]]
-metric = "cache_write"
-ttl = "12h"
-context = "short"
-unit = "per_1m_tokens"
-value = "10.00"
-
-[[pricing.rates]]
-metric = "input"
-context = "long"
-unit = "per_1m_tokens"
-value = "8.00"
-
-[[pricing.rates]]
 metric = "output"
-context = "long"
+context = "short"
 unit = "per_1m_tokens"
 value = "30.00"
 
 [[pricing.rates]]
 metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "0.50"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "6.25"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "12.50"
+
+[[pricing.rates]]
+metric = "input"
 context = "long"
 unit = "per_1m_tokens"
-value = "0.80"
+value = "10.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "45.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "1.00"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "30min"
 context = "long"
 unit = "per_1m_tokens"
-value = "10.00"
+value = "12.50"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "12h"
 context = "long"
 unit = "per_1m_tokens"
-value = "20.00"
+value = "25.00"
 
 [[pricing.conditions]]
 field = "service_tier"
@@ -83,65 +83,65 @@ currency = "USD"
 metric = "input"
 context = "short"
 unit = "per_1m_tokens"
-value = "2.00"
-
-[[pricing.rates]]
-metric = "output"
-context = "short"
-unit = "per_1m_tokens"
-value = "10.00"
-
-[[pricing.rates]]
-metric = "cache_read"
-context = "short"
-unit = "per_1m_tokens"
-value = "0.20"
-
-[[pricing.rates]]
-metric = "cache_write"
-ttl = "30min"
-context = "short"
-unit = "per_1m_tokens"
 value = "2.50"
 
 [[pricing.rates]]
-metric = "cache_write"
-ttl = "12h"
-context = "short"
-unit = "per_1m_tokens"
-value = "5.00"
-
-[[pricing.rates]]
-metric = "input"
-context = "long"
-unit = "per_1m_tokens"
-value = "4.00"
-
-[[pricing.rates]]
 metric = "output"
-context = "long"
+context = "short"
 unit = "per_1m_tokens"
 value = "15.00"
 
 [[pricing.rates]]
 metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "0.25"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "3.125"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "6.25"
+
+[[pricing.rates]]
+metric = "input"
 context = "long"
 unit = "per_1m_tokens"
-value = "0.40"
+value = "5.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "22.50"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "0.50"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "30min"
 context = "long"
 unit = "per_1m_tokens"
-value = "5.00"
+value = "6.25"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "12h"
 context = "long"
 unit = "per_1m_tokens"
-value = "10.00"
+value = "12.50"
 
 [[pricing.conditions]]
 field = "service_tier"
@@ -154,65 +154,65 @@ currency = "USD"
 metric = "input"
 context = "short"
 unit = "per_1m_tokens"
-value = "2.00"
-
-[[pricing.rates]]
-metric = "output"
-context = "short"
-unit = "per_1m_tokens"
-value = "10.00"
-
-[[pricing.rates]]
-metric = "cache_read"
-context = "short"
-unit = "per_1m_tokens"
-value = "0.20"
-
-[[pricing.rates]]
-metric = "cache_write"
-ttl = "30min"
-context = "short"
-unit = "per_1m_tokens"
 value = "2.50"
 
 [[pricing.rates]]
-metric = "cache_write"
-ttl = "12h"
-context = "short"
-unit = "per_1m_tokens"
-value = "5.00"
-
-[[pricing.rates]]
-metric = "input"
-context = "long"
-unit = "per_1m_tokens"
-value = "4.00"
-
-[[pricing.rates]]
 metric = "output"
-context = "long"
+context = "short"
 unit = "per_1m_tokens"
 value = "15.00"
 
 [[pricing.rates]]
 metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "0.25"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "3.125"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "6.25"
+
+[[pricing.rates]]
+metric = "input"
 context = "long"
 unit = "per_1m_tokens"
-value = "0.40"
+value = "5.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "22.50"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "0.50"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "30min"
 context = "long"
 unit = "per_1m_tokens"
-value = "5.00"
+value = "6.25"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "12h"
 context = "long"
 unit = "per_1m_tokens"
-value = "10.00"
+value = "12.50"
 
 [[pricing.conditions]]
 field = "service_tier"
@@ -225,65 +225,65 @@ currency = "USD"
 metric = "input"
 context = "short"
 unit = "per_1m_tokens"
-value = "8.00"
-
-[[pricing.rates]]
-metric = "output"
-context = "short"
-unit = "per_1m_tokens"
-value = "40.00"
-
-[[pricing.rates]]
-metric = "cache_read"
-context = "short"
-unit = "per_1m_tokens"
-value = "0.80"
-
-[[pricing.rates]]
-metric = "cache_write"
-ttl = "30min"
-context = "short"
-unit = "per_1m_tokens"
 value = "10.00"
 
 [[pricing.rates]]
-metric = "cache_write"
-ttl = "12h"
-context = "short"
-unit = "per_1m_tokens"
-value = "20.00"
-
-[[pricing.rates]]
-metric = "input"
-context = "long"
-unit = "per_1m_tokens"
-value = "16.00"
-
-[[pricing.rates]]
 metric = "output"
-context = "long"
+context = "short"
 unit = "per_1m_tokens"
 value = "60.00"
 
 [[pricing.rates]]
 metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "1.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "12.50"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "25.00"
+
+[[pricing.rates]]
+metric = "input"
 context = "long"
 unit = "per_1m_tokens"
-value = "1.60"
+value = "20.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "90.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "2.00"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "30min"
 context = "long"
 unit = "per_1m_tokens"
-value = "20.00"
+value = "25.00"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "12h"
 context = "long"
 unit = "per_1m_tokens"
-value = "40.00"
+value = "50.00"
 
 [[pricing.conditions]]
 field = "service_tier"

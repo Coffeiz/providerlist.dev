@@ -1,0 +1,358 @@
+id = "gpt-6.2-astra"
+model_ref = "unknown"
+status = "active"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+context = "short"
+unit = "per_1m_tokens"
+value = "8.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "short"
+unit = "per_1m_tokens"
+value = "40.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "0.40"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "10.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "20.00"
+
+[[pricing.rates]]
+metric = "input"
+context = "long"
+unit = "per_1m_tokens"
+value = "16.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "60.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "0.80"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "long"
+unit = "per_1m_tokens"
+value = "20.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "long"
+unit = "per_1m_tokens"
+value = "40.00"
+
+[[pricing.conditions]]
+field = "service_tier"
+value = "standard"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+context = "short"
+unit = "per_1m_tokens"
+value = "4.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "short"
+unit = "per_1m_tokens"
+value = "20.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "0.20"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "5.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "10.00"
+
+[[pricing.rates]]
+metric = "input"
+context = "long"
+unit = "per_1m_tokens"
+value = "8.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "30.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "0.40"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "long"
+unit = "per_1m_tokens"
+value = "10.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "long"
+unit = "per_1m_tokens"
+value = "20.00"
+
+[[pricing.conditions]]
+field = "service_tier"
+value = "batch"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+context = "short"
+unit = "per_1m_tokens"
+value = "16.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "short"
+unit = "per_1m_tokens"
+value = "80.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "0.80"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "20.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "40.00"
+
+[[pricing.rates]]
+metric = "input"
+context = "long"
+unit = "per_1m_tokens"
+value = "32.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "120.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "1.60"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "long"
+unit = "per_1m_tokens"
+value = "40.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "long"
+unit = "per_1m_tokens"
+value = "80.00"
+
+[[pricing.conditions]]
+field = "service_tier"
+value = "fast"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+context = "short"
+unit = "per_1m_tokens"
+value = "24.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "short"
+unit = "per_1m_tokens"
+value = "120.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "1.20"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "30.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "60.00"
+
+[[pricing.rates]]
+metric = "input"
+context = "long"
+unit = "per_1m_tokens"
+value = "48.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "180.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "2.40"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "long"
+unit = "per_1m_tokens"
+value = "60.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "long"
+unit = "per_1m_tokens"
+value = "120.00"
+
+[[pricing.conditions]]
+field = "service_tier"
+value = "ultrafast"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+context = "short"
+unit = "per_1m_tokens"
+value = "48.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "short"
+unit = "per_1m_tokens"
+value = "240.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "short"
+unit = "per_1m_tokens"
+value = "2.40"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "short"
+unit = "per_1m_tokens"
+value = "60.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "short"
+unit = "per_1m_tokens"
+value = "120.00"
+
+[[pricing.rates]]
+metric = "input"
+context = "long"
+unit = "per_1m_tokens"
+value = "96.00"
+
+[[pricing.rates]]
+metric = "output"
+context = "long"
+unit = "per_1m_tokens"
+value = "360.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+context = "long"
+unit = "per_1m_tokens"
+value = "4.80"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "30min"
+context = "long"
+unit = "per_1m_tokens"
+value = "120.00"
+
+[[pricing.rates]]
+metric = "cache_write"
+ttl = "12h"
+context = "long"
+unit = "per_1m_tokens"
+value = "240.00"
+
+[[pricing.conditions]]
+field = "service_tier"
+value = "ultrafast"

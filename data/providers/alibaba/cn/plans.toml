@@ -123,7 +123,7 @@ official = "https://help.aliyun.com/zh/model-studio/token-plan-team-overview"
 id = "cn-token-plan-team-shared-pack"
 name = "团队共享用量包"
 credits = 625000
-description = "跨坐席共享的弹性用量包，当个别坐席用量超出套餐额度时，可从共享用量包中抵扣。每个共享用量包有效期为 1 个月，到期未使用的额度自动清零。持有多个共享用量包时，优先抵扣最近到期的用量包。所有者和管理员可按成员设置共享用量包额度上限（每 24 小时仅可设置一次），控制单个成员的用量，详见 团队管理 。"
+description = "跨坐席共享的弹性用量包，当个别坐席用量超出套餐额度时，可从共享用量包中抵扣。每个共享用量包有效期为 1 个月，到期未使用的额度自动清零。所有者和管理员可按成员设置共享用量包额度上限，控制单个成员的用量，详见 团队管理 。抵扣顺序见 用量与额度·抵扣顺序 。"
 currency = "CNY"
 
 [[plans.billing_options]]

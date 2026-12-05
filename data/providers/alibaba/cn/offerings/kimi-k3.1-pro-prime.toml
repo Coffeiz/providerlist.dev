@@ -1,0 +1,32 @@
+id = "kimi-k3.1-pro-prime"
+model_ref = "unknown"
+status = "active"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.3"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "136"
+
+[[pricing]]
+currency = "CNY"
+deployment = "国际"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.458"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "145.833"

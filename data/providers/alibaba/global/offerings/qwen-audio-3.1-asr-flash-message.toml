@@ -33,3 +33,18 @@ value = "0.848"
 metric = "output"
 unit = "per_1m_tokens"
 value = "0.636"
+
+[[pricing]]
+currency = "USD"
+deployment = "日本"
+region = "日本（东京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.93"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.70"

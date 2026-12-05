@@ -1,0 +1,87 @@
+id = "qwen4-35b-a3b"
+model_ref = "unknown"
+status = "active"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "0.4"
+
+[[pricing.rates]]
+metric = "output"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "2.4"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "美国（弗吉尼亚）"
+
+[[pricing.rates]]
+metric = "input"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "0.4"
+
+[[pricing.rates]]
+metric = "output"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "2.4"
+
+[[pricing]]
+currency = "CNY"
+deployment = "国际"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "0.438"
+
+[[pricing.rates]]
+metric = "output"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "2.625"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "德国（法兰克福）"
+
+[[pricing.rates]]
+metric = "input"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "0.4"
+
+[[pricing.rates]]
+metric = "output"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "2.4"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "日本（东京）"
+
+[[pricing.rates]]
+metric = "input"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "0.4"
+
+[[pricing.rates]]
+metric = "output"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "2.4"
