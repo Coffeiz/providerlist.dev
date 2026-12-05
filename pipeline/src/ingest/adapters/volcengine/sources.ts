@@ -11,7 +11,7 @@ export const VOLCENGINE_INGEST_SOURCES: readonly IngestSource[] = [
     ['messages-api', 'Messages API', 'https://ark.volcengine.com/region:cn-beijing/docs/messages-api.md', 'documentation'],
     ['web-search', '联网搜索工具', 'https://ark.volcengine.com/region:cn-beijing/docs/web-search.md', 'documentation'],
     ['responses-api-migration', 'Responses API 支持范围与兼容说明', 'https://ark.volcengine.com/region:cn-beijing/docs/responses-api-migration.md', 'documentation'],
-    ['integrate-third-party-tools', 'OpenAI / Anthropic 兼容接入', 'https://docs.volcengine.com/docs/ark/integrate-third-party-tools?lang=zh', 'documentation'],
+    ['integrate-third-party-tools', 'OpenAI / Anthropic 兼容接入', 'https://docs.volcengine.com/docs/ark/ai-tools-other-tools?lang=zh', 'documentation'],
     ['coding-plan-overview', 'Coding Plan 个人版套餐概览', 'https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-plan-overview.md', 'plan'],
     ['coding-plan-faq', 'Coding Plan 个人版常见问题', 'https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-faq.md', 'documentation'],
     ['agent-plan-overview', 'Agent Plan 个人版套餐概览', 'https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-plan-overview.md', 'plan'],
