@@ -1,0 +1,12 @@
+name = "GPT-6.2 Astra"
+type = "chat"
+release_date = "2026-11-17"
+
+[modalities]
+input = [ "text", "image" ]
+output = [ "text" ]
+
+[limits]
+context = 1050000
+input = 922000
+output = 128000

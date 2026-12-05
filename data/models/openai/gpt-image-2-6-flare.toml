@@ -1,0 +1,6 @@
+name = "gpt-image-2.6-flare"
+type = "image"
+
+[modalities]
+input = ["text", "image"]
+output = ["image"]

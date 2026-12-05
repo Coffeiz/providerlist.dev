@@ -1,0 +1,6 @@
+name = "gpt-live-1.1"
+type = "realtime"
+
+[modalities]
+input = ["text", "audio"]
+output = ["text", "audio"]

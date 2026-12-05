@@ -1,5 +1,5 @@
 id = "gpt-image-2.6-sunburst"
-model_ref = "unknown"
+model_ref = "openai/gpt-image-2-6-sunburst"
 status = "active"
 
 [[pricing]]
