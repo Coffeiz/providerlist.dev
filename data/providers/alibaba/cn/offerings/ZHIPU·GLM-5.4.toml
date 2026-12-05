@@ -1,5 +1,5 @@
 id = "ZHIPU/GLM-5.4"
-model_ref = "unknown"
+model_ref = "zhipu/glm-5-4"
 status = "active"
 
 [[pricing]]

@@ -1,5 +1,5 @@
 id = "gpt-6.2-astra"
-model_ref = "unknown"
+model_ref = "openai/gpt-6-2-astra"
 status = "active"
 
 [[pricing]]

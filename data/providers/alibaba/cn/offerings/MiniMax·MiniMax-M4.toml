@@ -1,5 +1,5 @@
 id = "MiniMax/MiniMax-M4"
-model_ref = "unknown"
+model_ref = "minimax/minimax-m4"
 status = "active"
 
 [[pricing]]

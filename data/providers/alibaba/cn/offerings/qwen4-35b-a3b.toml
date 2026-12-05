@@ -1,5 +1,5 @@
 id = "qwen4-35b-a3b"
-model_ref = "unknown"
+model_ref = "alibaba/qwen4-35b-a3b"
 status = "active"
 
 [[pricing]]
