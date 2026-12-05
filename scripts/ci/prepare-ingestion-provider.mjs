@@ -10,9 +10,10 @@ if (!provider || !/^[a-z0-9-]+$/.test(provider) || !repository || !runnerTemp) {
   throw new Error('缺少有效的 Provider、仓库或 Runner 临时目录');
 }
 
-const stateRef = 'refs/remotes/origin/provider-ingest-state';
+const hasStateBranch = remoteBranchExists('provider-ingest-state');
+const stateRef = hasStateBranch ? 'refs/remotes/origin/provider-ingest-state' : 'HEAD';
 const prRef = 'refs/remotes/origin/automation/provider-ingest';
-if (remoteBranchExists('provider-ingest-state')) fetchBranch('provider-ingest-state', stateRef);
+if (hasStateBranch) fetchBranch('provider-ingest-state', stateRef);
 const hasReviewBranch = remoteBranchExists('automation/provider-ingest');
 if (hasReviewBranch) fetchBranch('automation/provider-ingest', prRef);
 

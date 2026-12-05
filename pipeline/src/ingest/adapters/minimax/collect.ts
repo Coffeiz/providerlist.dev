@@ -51,6 +51,7 @@ export interface MiniMaxMarketFacts {
     readonly current_model_ids: readonly string[];
     readonly legacy_model_ids: readonly string[];
     readonly access_notice?: string;
+    readonly section_missing?: true;
   };
   readonly plan_multipliers: readonly { readonly tier: string; readonly multiplier: string }[];
   /** M Plan 使用参考按市场逐字取自对应官方文档，不翻译或概括。 */
@@ -226,9 +227,14 @@ export function parseMiniMaxModelCatalog(markdown: string): CatalogModel[] {
 
 function parseMusicModelOverview(markdown: string): MiniMaxMarketFacts['music_model_overview'] {
   const lines = markdown.split(/\r?\n/);
-  const start = lines.findIndex((line) => /^###\s+(?:Music|音乐模型)\s*$/i.test(line.trim()));
-  if (start < 0) throw new Error('MiniMax 音乐模型概览结构变化：找不到音乐章节');
-  const nextSection = lines.findIndex((line, index) => index > start && /^###\s+/.test(line.trim()));
+  const heading = /^(#{2,6})\s+(?:Music(?: Models?)?|音乐(?:生成|模型)?)\s*#*$/i;
+  const start = lines.findIndex((line) => heading.test(line.trim()));
+  if (start < 0) return { current_model_ids: [], legacy_model_ids: [], section_missing: true };
+  const level = lines[start]!.trim().match(heading)![1]!.length;
+  const nextSection = lines.findIndex((line, index) => {
+    const depth = line.trim().match(/^(#{1,6})\s+/)?.[1]?.length;
+    return index > start && depth !== undefined && depth <= level;
+  });
   const section = lines.slice(start + 1, nextSection < 0 ? lines.length : nextSection);
   const legacyStart = section.findIndex((line) => /^\s*>?\s*(?:\*\*)?(?:Legacy Models|历史模型)(?:\*\*)?\s*$/i.test(line.trim()));
   const extractIds = (rows: readonly string[]) => rows.flatMap((line) => {
@@ -665,7 +671,7 @@ export function toMiniMaxIR(documents: readonly CapturedDocument[], markets: rea
     records[catalogSource] = catalogModels.map(({ model_id, source_category, source_listing, source_status }) => ({ model_id, source_category, source_listing, source_status }));
     records[pricingSource] = market.models.flatMap(({ model_id, pricing_rows }) => pricing_rows.map((pricing_row) => ({ model_id, pricing_row })));
     catalogIds[musicOverviewSource] = [...market.music_model_overview.current_model_ids, ...market.music_model_overview.legacy_model_ids];
-    records[musicOverviewSource] = [{
+    records[musicOverviewSource] = market.music_model_overview.section_missing ? [] : [{
       current_model_ids: market.music_model_overview.current_model_ids,
       legacy_model_ids: market.music_model_overview.legacy_model_ids,
       ...(market.music_model_overview.access_notice ? { access_notice: market.music_model_overview.access_notice } : {}),
@@ -679,6 +685,15 @@ export function toMiniMaxIR(documents: readonly CapturedDocument[], markets: rea
     message: '目录状态、Token 价格、视频/语音 API、协议参数和计划权益仍需按市场映射到 IR 领域字段；当前统一候选只保留来源观察。',
     evidence: documents.map(({ source }) => ({ source_ref: source.id, assertion: `market=${source.market ?? 'unknown'}` })),
   }];
+  for (const market of markets) {
+    if (!market.music_model_overview.section_missing) continue;
+    reviewItems.push({
+      id: `minimax-${market.market}-music-overview-missing`,
+      kind: 'incomplete_coverage',
+      message: '官方概览未解析到音乐章节；当前和历史目录状态待核对，仍保留定价页记录。',
+      evidence: [{ source_ref: `minimax-${market.market}-model-overview`, assertion: '未找到音乐章节标题。' }],
+    });
+  }
   return buildDocumentObservationIR({
     providerId: 'minimax', documents, modelIdsBySource: catalogIds, recordsBySource: records,
     coverageBySource: Object.fromEntries(documents.filter(({ source }) => /model-catalog|pricing|api|guide|m-plan/.test(source.id)).map(({ source }) => [

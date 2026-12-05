@@ -129,11 +129,14 @@ export async function captureDocumentSet(
         return { source, metadata: snapshot.metadata, body };
       } catch (error) {
         lastError = error;
+        if (error instanceof SnapshotHttpError && error.status === 404) break;
         if (attempt < 2) await new Promise((resolve) => setTimeout(resolve, retryDelayMs(error, attempt)));
       }
     }
     const message = lastError instanceof Error ? lastError.message : String(lastError);
-    throw new Error(`来源 ${source.id} 采集失败（重试 3 次）：${message}`, { cause: lastError });
+    const cause = lastError instanceof Error && lastError.cause instanceof Error ? `（${lastError.cause.message}）` : '';
+    const retries = lastError instanceof SnapshotHttpError && lastError.status === 404 ? '' : '（重试 3 次）';
+    throw new Error(`来源 ${source.id} 采集失败${retries}：${message}${cause}`, { cause: lastError });
   };
   for (let index = 0; index < sources.length; index += 2) {
     const batch = await Promise.all(sources.slice(index, index + 2).map(captureWithRetry));
