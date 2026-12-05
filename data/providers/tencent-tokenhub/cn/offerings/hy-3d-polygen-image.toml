@@ -1,4 +1,4 @@
 id = "hy-3d-polygen-image"
-model_ref = "unknown"
+model_ref = "tencent/hy-3d-polygen-image"
 status = "active"
 pricing = []

@@ -1,0 +1,10 @@
+name = "Claude Fable 5.2"
+type = "chat"
+
+[modalities]
+input = ["text", "image"]
+output = ["text"]
+
+[limits]
+context = 1000000
+output = 128000

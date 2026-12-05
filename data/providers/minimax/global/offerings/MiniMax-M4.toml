@@ -1,0 +1,6 @@
+id = "MiniMax-M4"
+model_ref = "minimax/minimax-m4"
+status = "active"
+
+[links]
+documentation = "https://platform.minimax.io/docs/guides/text-generation"

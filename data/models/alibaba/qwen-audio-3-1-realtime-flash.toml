@@ -1,0 +1,9 @@
+name = "Qwen Audio 3.1 Realtime Flash"
+type = "realtime"
+
+[modalities]
+input = ["text", "audio"]
+output = ["text", "audio"]
+
+[limits]
+context = 262144

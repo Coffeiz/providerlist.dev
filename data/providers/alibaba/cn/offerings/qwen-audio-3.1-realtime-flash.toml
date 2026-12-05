@@ -1,5 +1,5 @@
 id = "qwen-audio-3.1-realtime-flash"
-model_ref = "unknown"
+model_ref = "alibaba/qwen-audio-3-1-realtime-flash"
 status = "active"
 
 [[pricing]]
