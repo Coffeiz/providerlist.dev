@@ -358,6 +358,8 @@ export function mapAlibabaApiIR(
   const sourceIds = new Set<string>([
     ...apiFacts.endpoints.map(({ source_id }) => source_id),
     ...apiFacts.routes.map(({ source_id }) => source_id),
+    ...apiFacts.review_items.map(({ source_id }) => source_id),
+    'alibaba-api-compatibility', 'alibaba-global-api-base-url',
     ...candidateFacts.full_model_catalog.map(({ source_id }) => source_id),
     'alibaba-service-model-catalog',
     'alibaba-web-search', 'alibaba-global-web-search', 'alibaba-web-extractor',
