@@ -1,0 +1,92 @@
+id = "kimi-k3.1-pro"
+model_ref = "moonshotai/kimi-k3-1-pro"
+status = "active"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.3"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "68"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "美国（弗吉尼亚）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.3"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "68"
+
+[[pricing]]
+currency = "CNY"
+deployment = "美国"
+region = "美国（弗吉尼亚）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.458"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "72.917"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "德国（法兰克福）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.3"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "68"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "日本（东京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.3"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "68"
+
+[[pricing]]
+currency = "CNY"
+deployment = "国际"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.458"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "72.917"

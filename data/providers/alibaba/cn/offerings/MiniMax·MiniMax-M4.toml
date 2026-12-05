@@ -1,0 +1,17 @@
+id = "MiniMax/MiniMax-M4"
+model_ref = "unknown"
+status = "active"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "5"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "20"

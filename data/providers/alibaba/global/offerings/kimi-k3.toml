@@ -90,3 +90,18 @@ value = "3"
 metric = "output"
 unit = "per_1m_tokens"
 value = "15"
+
+[[pricing]]
+currency = "USD"
+deployment = "美国"
+region = "美国（弗吉尼亚）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "3"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "15"

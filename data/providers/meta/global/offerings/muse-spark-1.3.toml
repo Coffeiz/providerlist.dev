@@ -24,3 +24,26 @@ value = "4.25"
 field = "usage.mode"
 operator = "eq"
 value = "Standard mode"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.002"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.10"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.20"
+
+[[pricing.conditions]]
+field = "usage.mode"
+operator = "eq"
+value = "Contributor mode"

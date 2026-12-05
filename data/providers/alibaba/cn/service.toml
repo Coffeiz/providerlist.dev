@@ -211,10 +211,10 @@ fields = [ "output[].type=web_extractor_call", "output[].goal", "output[].output
 kind = "text"
 
 [docs]
-alibaba-api-compatibility = "https://docs.bailian.console.aliyun.com/zh/model-studio/more-tools"
 alibaba-global-api-base-url = "https://www.alibabacloud.com/help/en/model-studio/base-url"
 alibaba-openai-chat-api = "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions"
 alibaba-openai-responses-api = "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-responses"
 alibaba-anthropic-messages-api = "https://www.alibabacloud.com/help/en/model-studio/anthropic-api-messages"
+alibaba-api-compatibility = "https://docs.bailian.console.aliyun.com/zh/model-studio/more-tools"
 overview = "https://docs.bailian.console.aliyun.com/zh/model-studio/"
 ai_sdk = "https://ai-sdk.dev/providers/ai-sdk-providers/alibaba"

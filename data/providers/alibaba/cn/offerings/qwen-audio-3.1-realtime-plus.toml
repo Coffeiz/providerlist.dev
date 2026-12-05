@@ -49,12 +49,12 @@ deployment = "国际"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "5.995"
+value = "5.833"
 
 [[pricing.rates]]
 metric = "output"
 unit = "per_1m_tokens"
-value = "47.963"
+value = "46.667"
 
 [[pricing.conditions]]
 field = "usage.input_modality"
@@ -68,12 +68,12 @@ deployment = "国际"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "47.963"
+value = "46.667"
 
 [[pricing.rates]]
 metric = "output"
 unit = "per_1m_tokens"
-value = "47.963"
+value = "46.667"
 
 [[pricing.conditions]]
 field = "usage.input_modality"

@@ -11,26 +11,26 @@ currency = "CNY"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "7.8"
+value = "13.00"
 
 [[pricing.rates]]
 metric = "output"
 unit = "per_1m_tokens"
-value = "40.8"
+value = "68.00"
 
 [[pricing.rates]]
 metric = "cache_read"
 unit = "per_1m_tokens"
-value = "0.78"
+value = "1.30"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "5min"
 unit = "per_1m_tokens"
-value = "7.8"
+value = "13.00"
 
 [[pricing.rates]]
 metric = "cache_write"
 ttl = "1h"
 unit = "per_1m_tokens"
-value = "15.6"
+value = "26.00"

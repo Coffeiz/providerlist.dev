@@ -50,12 +50,12 @@ region = "华北2（北京）"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "0.688"
+value = "0.707"
 
 [[pricing.rates]]
 metric = "output"
 unit = "per_1m_tokens"
-value = "5.501"
+value = "5.653"
 
 [[pricing.conditions]]
 field = "usage.input_modality"
@@ -68,12 +68,12 @@ region = "华北2（北京）"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "5.501"
+value = "5.653"
 
 [[pricing.rates]]
 metric = "output"
 unit = "per_1m_tokens"
-value = "5.501"
+value = "5.653"
 
 [[pricing.conditions]]
 field = "usage.input_modality"
