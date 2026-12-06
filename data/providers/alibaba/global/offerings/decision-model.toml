@@ -1,4 +1,51 @@
 id = "decision-model"
 model_ref = "alibaba/decision-model"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://help.aliyun.com/zh/model-studio/model-pricing"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.306"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.3"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.3"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.3"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.3"

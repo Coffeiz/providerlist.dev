@@ -1,5 +1,6 @@
 name = "gpt-live-1.1"
 type = "realtime"
+release_date = "2026-11-19"
 
 [modalities]
 input = ["text", "audio"]

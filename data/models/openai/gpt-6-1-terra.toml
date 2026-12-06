@@ -1,5 +1,6 @@
 name = "GPT-6.1 Terra"
 type = "chat"
+release_date = "2026-10-26"
 
 [modalities]
 input = ["text", "image"]

@@ -1,4 +1,15 @@
 id = "Tripo/Tripo-ImageToSplat"
 model_ref = "tripo/tripo-imagetosplat"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://help.aliyun.com/zh/model-studio/model-pricing"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "request"
+unit = "per_request"
+value = "2.10"

@@ -3,4 +3,24 @@ model_ref = "zhipu/glm-5-4"
 status = "active"
 
 [links]
+pricing = "https://cloud.tencent.com/document/product/1823/130055"
 documentation = "https://cloud.tencent.com/document/product/1823/130079"
+
+[[pricing]]
+currency = "CNY"
+region = "广州"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "8"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "28"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "2"

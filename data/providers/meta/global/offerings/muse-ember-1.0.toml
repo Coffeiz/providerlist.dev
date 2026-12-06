@@ -1,4 +1,33 @@
 id = "muse-ember-1.0"
 model_ref = "meta/muse-ember-1-0"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://dev.meta.ai/resources/blog/build-with-muse-ember"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.10"
+context = "<=200000"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.50"
+context = "<=200000"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.30"
+context = ">200000"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.50"
+context = ">200000"

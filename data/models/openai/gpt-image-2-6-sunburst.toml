@@ -1,5 +1,6 @@
 name = "gpt-image-2.6-sunburst"
 type = "image"
+release_date = "2026-11-04"
 
 [modalities]
 input = ["text", "image"]
