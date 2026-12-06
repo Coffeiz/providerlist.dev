@@ -2,14 +2,14 @@
 
 - 转换状态：待核对；不会写入正式数据
 - IR 候选指纹：sha256:463f978008184cc7e2f2a421a5dd6f2b8c0bc1fcdd5ceac9666c6379ff904503
-- 不依赖当前 Provider 文件的投影指纹：sha256:cd2bf72e82b8a3c4b6e46bb437016b075d5626c42a29f3716fb10736b9c82607
+- 不依赖当前 Provider 文件的投影指纹：sha256:1317af217e4192ca23b433020fbfd734db912d083ce9ebf98ee5d3419bd7d05e
 - 观察时间：2026-12-01T13:01:19.153Z
 - IR Offering：5
 - 精确 ID 自动关联：0
 - 唯一斜杠后缀自动关联：0
 - 唯一名称自动关联：0
-- 保留既有关联：4
-- 歧义或未匹配：1
+- 保留既有关联：5
+- 歧义或未匹配：0
 
 ## 语义变更摘要
 
@@ -28,7 +28,8 @@
 | 新增 | /services/cn/offerings/Ling-3.0-flash-VL/evidence_refs | — | <code>[<br>  "ir-evidence-b6fbafb630a1"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/offerings/Ling-3.0-tiny/evidence_refs | — | <code>[<br>  "ir-evidence-c1a901194185"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/offerings/Ling-3.1-flash/evidence_refs | — | <code>[<br>  "ir-evidence-c0a87825d823"<br>]</code>  | 未关联本轮字段证据 |
-| 新增 | /services/cn/offerings/Ling-3.2-flash | — | <code>{<br>  "id": "Ling-3.2-flash",<br>  "service_id": "cn",<br>  "model_ref": null,<br>  "status": "active",<br>  "evidence_refs": [<br>    "ir-evidence-35298ba1fcda"<br>  ]<br>}</code>  | 未关联本轮字段证据 |
+| 新增 | /services/cn/offerings/Ling-3.2-flash/evidence_refs | — | <code>[<br>  "ir-evidence-35298ba1fcda"<br>]</code>  | 未关联本轮字段证据 |
+| 新增 | /services/cn/offerings/Ling-3.2-flash/pricing | — | <code>[]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/sources | — | <code>[<br>  "bailing-current-models",<br>  "bailing-api-openai",<br>  "bailing-api-anthropic"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /sources | — | <code>[<br>  {<br>    "id": "bailing-models",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/models/",<br>    "retrieved_at": "2026-12-01T13:01:10.197Z",<br>    "content_hash": "sha256:0185cf757a27aefd7cd1e75dc2d190bbb88f7411c171762590b197d8de016dc4",<br>    "locator": "蚂蚁百灵 模型家族与选型目录"<br>  },<br>  {<br>    "id": "bailing-api-overview",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/",<br>    "retrieved_at": "2026-12-01T13:01:10.357Z",<br>    "content_hash": "sha256:5a6a89dc8b5b9c2b9d525acd9fd89e0dea6d82c50288ecb2c956199ad83d97a1",<br>    "locator": "蚂蚁百灵 API 概述与 API 模型说明"<br>  },<br>  {<br>    "id": "bailing-api-openai",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/chat/openai",<br>    "retrieved_at": "2026-12-01T13:01:11.754Z",<br>    "content_hash": "sha256:756913fd46938832d62ddfe58072417210e4c7283353ae53d15f53bfbb8194ec",<br>    "locator": "蚂蚁百灵 OpenAI 兼容接口与 Chat Completions Route"<br>  },<br>  {<br>    "id": "bailing-api-anthropic",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/chat/anthropic/",<br>    "retrieved_at": "2026-12-01T13:01:12.102Z",<br>    "content_hash": "sha256:4a7245e04321da7502c893458e573d148c11424cd1efbd7ce7540bbd30140c83",<br>    "locator": "蚂蚁百灵 Anthropic 兼容接口与 Messages Route"<br>  },<br>  {<br>    "id": "bailing-api-asr",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/audio/asr",<br>    "retrieved_at": "2026-12-01T13:01:13.765Z",<br>    "content_hash": "sha256:04309fcf49ba261193787e58b8067685bfcafce4be3186017a584ed0c5abe171",<br>    "locator": "蚂蚁百灵 语音识别 API Route"<br>  },<br>  {<br>    "id": "bailing-api-tts",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/audio/tts/",<br>    "retrieved_at": "2026-12-01T13:01:13.961Z",<br>    "content_hash": "sha256:bb5689d1c432ee239ad6ff5f58785933e9204db74b75ad0254ed92e24649f7f9",<br>    "locator": "蚂蚁百灵 语音合成 API Route"<br>  },<br>  {<br>    "id": "bailing-current-models",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/models/deprecation/",<br>    "retrieved_at": "2026-12-01T13:01:15.588Z",<br>    "content_hash": "sha256:eff38713ce2aea3150596a9f9c391516d034b596ad6e72ea73574f603ded201b",<br>    "locator": "蚂蚁百灵 当前可用模型与下架说明"<br>  },<br>  {<br>    "id": "bailing-pricing",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/models/price/",<br>    "retrieved_at": "2026-12-01T13:01:15.210Z",<br>    "content_hash": "sha256:0dc41ddb0febc0e20c162807ce0acdc6998a6bc1cdaf60574033a98f1e6dba34",<br>    "locator": "蚂蚁百灵 官方按量定价"<br>  },<br>  {<br>    "id": "bailing-faq",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/faq/",<br>    "retrieved_at": "2026-12-01T13:01:17.127Z",<br>    "content_hash": "sha256:0bbabfc55a3c8a431b8c2fd886c4eb6e23fdeb1814f8215772e65a5d469ac5c6",<br>    "locator": "蚂蚁百灵 API 支持模型与计费 FAQ"<br>  },<br>  {<br>    "id": "bailing-structured-output",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/tutorials/structured-outputs/",<br>    "retrieved_at": "2026-12-01T13:01:17.551Z",<br>    "content_hash": "sha256:924e39c57b17b97f2e2ae19d6b232f51d34b70c0ccf1ee15d8a79cb372ebad02",<br>    "locator": "蚂蚁百灵 结构化输出 API 能力"<br>  },<br>  {<br>    "id": "bailing-multimodal-api",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/tutorials/multimodal-understanding/",<br>    "retrieved_at": "2026-12-01T13:01:19.153Z",<br>    "content_hash": "sha256:b4b3cb6e0e1a07c40fa3bc828ec88d020daa32eeca2359890074cc0c10c87264",<br>    "locator": "蚂蚁百灵 多模态 API 接入能力"<br>  },<br>  {<br>    "id": "bailing-billing-upgrade",<br>    "kind": "official_doc",<br>    "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",<br>    "retrieved_at": "2026-12-01T13:01:17.991Z",<br>    "content_hash": "sha256:09404b1e44889f19a545fdad01d512cbee77099893ccf472a59825d6ef240422",<br>    "locator": "蚂蚁百灵 计量计费服务升级与额度说明"<br>  }<br>]</code>  | 未关联本轮字段证据 |
 
@@ -57,11 +58,11 @@
 | cn/Ling-3.0-flash-VL | antgroup/ling-3-0-flash-vl | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「antgroup/ling-3-0-flash-vl」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
 | cn/Ling-3.0-tiny | antgroup/ling-3-0-tiny | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「antgroup/ling-3-0-tiny」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
 | cn/Ling-3.1-flash | antgroup/ling-3-1-flash | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「antgroup/ling-3-1-flash」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
-| cn/Ling-3.2-flash | — | unmatched | 未自动关联：Provider 调用 ID「Ling-3.2-flash」没有匹配的规范 Model，保持 model_ref 为 null。 |
+| cn/Ling-3.2-flash | antgroup/ling-3-2-flash | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「antgroup/ling-3-2-flash」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
 
 ## 阻止自动写入的项目
 
-- /services/cn/offerings/4/model_ref 需要人工核对：未自动关联：Provider 调用 ID「Ling-3.2-flash」没有匹配的规范 Model，保持 model_ref 为 null。
+- 无。
 
 ## 采集评审备注
 
@@ -73,7 +74,7 @@
 - cn/Ling-3.0-tiny 供应观察 listed_current，不代表账号资格或实际调用状态。
 - cn/Ling-3.1-flash → antgroup/ling-3-1-flash（preserved_existing）：沿用上一版 Provider 数据中已登记的规范 Model 关联「antgroup/ling-3-1-flash」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。
 - cn/Ling-3.1-flash 供应观察 listed_current，不代表账号资格或实际调用状态。
-- cn/Ling-3.2-flash → 未关联（unmatched）：未自动关联：Provider 调用 ID「Ling-3.2-flash」没有匹配的规范 Model，保持 model_ref 为 null。
+- cn/Ling-3.2-flash → antgroup/ling-3-2-flash（preserved_existing）：沿用上一版 Provider 数据中已登记的规范 Model 关联「antgroup/ling-3-2-flash」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。
 - cn/Ling-3.2-flash 供应观察 listed_current，不代表账号资格或实际调用状态。
 - 来源 bailing-models 的 model_catalog 覆盖为 not_parsed：原始页面与结构化线索保留在候选中；尚未映射为 IR 领域事实。；投影仅用于差异审阅，按 coverage 合并时保留未采集字段。
 - 来源 bailing-api-overview 的 api 覆盖为 not_parsed：原始页面与结构化线索保留在候选中；尚未映射为 IR 领域事实。；投影仅用于差异审阅，按 coverage 合并时保留未采集字段。
