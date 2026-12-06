@@ -3,4 +3,24 @@ model_ref = "tencent/hy4-flash"
 status = "active"
 
 [links]
+pricing = "https://cloud.tencent.com/document/product/1823/130055"
 documentation = "https://cloud.tencent.com/document/product/1823/130079"
+
+[[pricing]]
+currency = "CNY"
+region = "广州"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.5"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "2"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.02"

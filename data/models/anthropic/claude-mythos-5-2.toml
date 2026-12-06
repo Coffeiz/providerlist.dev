@@ -1,5 +1,6 @@
 name = "Claude Mythos 5.2"
 type = "chat"
+release_date = "2026-11-09"
 
 [modalities]
 input = ["text", "image"]

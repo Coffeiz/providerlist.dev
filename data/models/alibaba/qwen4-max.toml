@@ -1,5 +1,6 @@
 name = "qwen4-max"
 type = "chat"
+release_date = "2026-11-16"
 
 [modalities]
 input = ["text", "image", "video"]

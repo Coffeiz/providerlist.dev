@@ -3,4 +3,23 @@ model_ref = "minimax/minimax-m4"
 status = "active"
 
 [links]
+pricing = "https://platform.minimax.io/docs/pricing/overview"
 documentation = "https://platform.minimax.io/docs/guides/text-generation"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.80"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "3.10"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.05"
