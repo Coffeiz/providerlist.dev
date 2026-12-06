@@ -1,0 +1,6 @@
+id = "hy4-flash"
+model_ref = "tencent/hy4-flash"
+status = "active"
+
+[links]
+documentation = "https://cloud.tencent.com/document/product/1823/130079"

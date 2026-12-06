@@ -1,4 +1,4 @@
 id = "Tripo/Tripo-ImageToSplat"
-model_ref = "unknown"
+model_ref = "tripo/tripo-imagetosplat"
 status = "active"
 pricing = []

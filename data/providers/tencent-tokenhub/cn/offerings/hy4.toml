@@ -1,0 +1,6 @@
+id = "hy4"
+model_ref = "tencent/hy4"
+status = "active"
+
+[links]
+documentation = "https://cloud.tencent.com/document/product/1823/130079"
