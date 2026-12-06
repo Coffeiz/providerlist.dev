@@ -1,0 +1,24 @@
+id = "MiniMax-M4"
+model_ref = "minimax/minimax-m4"
+status = "active"
+
+[links]
+pricing = "https://platform.minimax.cn/docs/pricing/overview"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "5.00"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "20.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.30"
