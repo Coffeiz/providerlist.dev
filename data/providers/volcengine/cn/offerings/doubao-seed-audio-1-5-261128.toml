@@ -1,3 +1,4 @@
 id = "doubao-seed-audio-1-5-261128"
 model_ref = "bytedance/doubao-seed-audio-1-5-261128"
 status = "active"
+pricing = []

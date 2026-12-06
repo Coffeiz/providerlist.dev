@@ -1,3 +1,4 @@
 id = "decision-model"
 model_ref = "alibaba/decision-model"
 status = "active"
+pricing = []

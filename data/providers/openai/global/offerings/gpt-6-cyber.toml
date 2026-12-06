@@ -1,3 +1,4 @@
 id = "gpt-6-cyber"
 model_ref = "openai/gpt-6-cyber"
 status = "active"
+pricing = []

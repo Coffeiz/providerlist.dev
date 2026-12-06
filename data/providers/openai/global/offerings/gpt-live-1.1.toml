@@ -1,3 +1,4 @@
 id = "gpt-live-1.1"
 model_ref = "openai/gpt-live-1-1"
 status = "active"
+pricing = []

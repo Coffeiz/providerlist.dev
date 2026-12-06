@@ -1,3 +1,4 @@
 id = "qwen-audio-3.1-captioner"
 model_ref = "alibaba/qwen-audio-3-1-captioner"
 status = "active"
+pricing = []

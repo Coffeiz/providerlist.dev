@@ -1,3 +1,4 @@
 id = "Ling-3.2-flash"
 model_ref = "antgroup/ling-3-2-flash"
 status = "active"
+pricing = []

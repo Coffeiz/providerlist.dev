@@ -1,3 +1,4 @@
 id = "pixverse/pixverse-v6-max-it2v"
 model_ref = "pixverse/pixverse-v6-max-it2v"
 status = "active"
+pricing = []

@@ -1,3 +1,4 @@
 id = "vidu/vidu-i2.5-fos_reference2image"
 model_ref = "vidu/vidu-i2-5-fos-reference2image"
 status = "active"
+pricing = []

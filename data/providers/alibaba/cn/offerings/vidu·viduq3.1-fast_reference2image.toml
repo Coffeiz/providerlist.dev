@@ -1,3 +1,4 @@
 id = "vidu/viduq3.1-fast_reference2image"
 model_ref = "vidu/viduq3-1-fast-reference2image"
 status = "active"
+pricing = []
