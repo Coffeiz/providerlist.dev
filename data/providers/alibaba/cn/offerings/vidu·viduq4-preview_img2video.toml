@@ -1,3 +1,4 @@
 id = "vidu/viduq4-preview_img2video"
 model_ref = "vidu/viduq4-preview-img2video"
 status = "active"
+pricing = []

@@ -1,3 +1,4 @@
 id = "qwen-audio-3.1-live"
 model_ref = "alibaba/qwen-audio-3-1-live"
 status = "active"
+pricing = []

@@ -1,3 +1,4 @@
 id = "kling/kling-v4-image-generation"
 model_ref = "kling/kling-v4-image-generation"
 status = "active"
+pricing = []
