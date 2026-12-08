@@ -1,6 +1,8 @@
 [
   "decision-model",
   "glm-5.4",
+  "happywan",
+  "happywan-prime",
   "kimi-k3.1-pro",
   "kimi-k3.1-pro-prime",
   "kling/kling-v4-image-generation",

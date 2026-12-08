@@ -124,3 +124,23 @@ value = "0.1"
 metric = "output"
 unit = "per_1m_tokens"
 value = "2.7"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.8"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.1"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "2.7"
