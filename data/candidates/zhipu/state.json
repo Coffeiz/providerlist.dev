@@ -1,6 +1,6 @@
 {
   "provider_id": "zhipu",
-  "candidate_hash": "sha256:d75f26e2be94fbdd0d79d4c206228dab428c2b710a8acd0eafa25259109f9167",
+  "candidate_hash": "sha256:85405426eee488aa00458218fca199f0a727500fe32a42ae762ead5a19b9d66a",
   "facts": [
     {
       "market": "cn",
@@ -3078,7 +3078,7 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "**/mnt/session/outputs** 始终跨轮保留。要跨轮保留沙箱系统盘（如 /workspace、/tmp 和运行期安装的软件包），创建会话再加 **x-checkpoint: true**（可选 **x-checkpoint-ttl**，1–30 天，默认 30）。详见 [跨轮保留沙箱文件](https://docs.bigmodel.cn/cn/managed-agents/create-session.md#跨轮保留沙箱文件)。"
+          "text": "**/mnt/session/outputs** 用于交付文件。云托管会话可通过 Checkpoint 恢复系统盘，默认和显式开启时的保留期详见 [跨轮保留沙箱文件](https://docs.bigmodel.cn/cn/managed-agents/create-session.md#跨轮保留沙箱文件)。"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3126,7 +3126,7 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| POST | /v1/environments | [创建 Environment](https://docs.bigmodel.cn/api-reference/managed-agents--environment/创建-environment.md) | 创建运行环境（软件包、网络策略） |"
+          "text": "| POST | /v1/environments | [创建 Environment](https://docs.bigmodel.cn/api-reference/managed-agents--environment/创建-environment.md) | 创建云环境并配置依赖和网络，或为已开通的自部署沙箱登记环境 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3154,7 +3154,7 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| POST | /v1/sessions | [创建 Session](https://docs.bigmodel.cn/api-reference/managed-agents--session/创建-session.md) | 引用 Agent 与 Environment 创建会话 |"
+          "text": "| POST | /v1/sessions | [创建 Session](https://docs.bigmodel.cn/api-reference/managed-agents--session/创建-session.md) | 引用 Agent 与 Environment，可预置初始消息和验收目标 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3178,7 +3178,7 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| POST | /v1/sessions/<wbr />:sessionId/<wbr />events | [发送事件](https://docs.bigmodel.cn/api-reference/managed-agents--session/发送事件.md) | 发送用户消息、工具结果或打断 |"
+          "text": "| POST | /v1/sessions/<wbr />:sessionId/<wbr />events | [发送事件](https://docs.bigmodel.cn/api-reference/managed-agents--session/发送事件.md) | 发送用户消息、工具结果、打断或验收目标 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3190,7 +3190,7 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| POST | /v1/sessions/<wbr />:sessionId/<wbr />resources | [新增会话资源](https://docs.bigmodel.cn/api-reference/managed-agents--session/新增-session-file-resource.md) | 会话创建后追加挂载文件等资源 |"
+          "text": "| POST | /v1/sessions/<wbr />:sessionId/<wbr />resources | [新增会话资源](https://docs.bigmodel.cn/api-reference/managed-agents--session/新增-session-file-resource.md) | 追加文件或记忆库资源；GitHub 仓库须在创建会话时声明 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3222,7 +3222,7 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| GET | /v1/files/:fileId/content | [下载 File 内容](https://docs.bigmodel.cn/api-reference/managed-agents--file/下载-file-内容.md) | 下载文件内容 |"
+          "text": "| GET | /v1/files/:fileId/content | [下载 File 内容](https://docs.bigmodel.cn/api-reference/managed-agents--file/下载-file-内容.md) | 下载已编目且 downloadable 为 true 的会话产物 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3402,7 +3402,7 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| POST | /v1/deployments/:deploymentId | [更新 Deployment](https://docs.bigmodel.cn/api-reference/managed-agents--deployment/更新-deployment.md) | 更新名称、调度或初始事件 |"
+          "text": "| POST | /v1/deployments/:deploymentId | [更新 Deployment](https://docs.bigmodel.cn/api-reference/managed-agents--deployment/更新-deployment.md) | 可重新固定 Agent 版本、切换同一所有者的 Agent，或更新调度、资源和初始消息 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3458,7 +3458,15 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "完整用法见[会话线程](https://docs.bigmodel.cn/cn/managed-agents/threads.md)、[Agent Skills](https://docs.bigmodel.cn/cn/managed-agents/skills.md)、[访问 GitHub 仓库](https://docs.bigmodel.cn/cn/managed-agents/github-repository.md)。仓库不能后续追加/删除，Deployment 不接受仓库资源。"
+          "text": "| GET | /v1/skills/:id/versions/latest | [读取当前最新版本](https://docs.bigmodel.cn/api-reference/managed-agents--skill/获取最新-skill-版本.md) |"
+        },
+        {
+          "source_id": "zhipu-cn-managed-agents-api",
+          "text": "| POST | /v1/sessions/:sessionId/resources/:resourceId | [轮换仓库资源的访问凭据](https://docs.bigmodel.cn/api-reference/managed-agents--session/轮换仓库凭据.md) |"
+        },
+        {
+          "source_id": "zhipu-cn-managed-agents-api",
+          "text": "完整用法见[会话线程](https://docs.bigmodel.cn/cn/managed-agents/threads.md)、[Agent Skills](https://docs.bigmodel.cn/cn/managed-agents/skills.md)、[访问 GitHub 仓库](https://docs.bigmodel.cn/cn/managed-agents/github-repository.md)。仓库不能后续追加/删除，云托管 Deployment 可配置 GitHub 仓库资源。"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3466,11 +3474,11 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "聊天渠道通过 Channel API v0 管理，使用独立 Base URL 和 Beta 请求头，不属于 `/v1/sessions` 的子资源。支持飞书、企业微信、钉钉和个人微信。接入步骤、能力矩阵与 FAQ 见[接入聊天渠道](https://docs.bigmodel.cn/cn/managed-agents/channels.md)。以下接口的错误响应使用 Channel API 的独立合同，详见[创建 Channel](https://docs.bigmodel.cn/api-reference/channel/create.md)。"
+          "text": "聊天渠道通过独立的 Channel v0 基础地址管理。示例沿用 `zai-version: 2026-05-26` 与 `zai-beta: managed-agents-2026-09-22`，旧 Beta 值也可用。支持飞书、企业微信、钉钉和个人微信。接入步骤、能力矩阵与 FAQ 见[接入聊天渠道](https://docs.bigmodel.cn/cn/managed-agents/channels.md)。以下接口的错误响应使用 Channel API 的独立合同，详见[创建 Channel](https://docs.bigmodel.cn/api-reference/channel/create.md)。"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| POST | [创建 Channel](https://docs.bigmodel.cn/api-reference/channel/create.md) | 将固定版本的 Agent 绑定到指定渠道；微信随后扫码 |"
+          "text": "| POST | [创建 Channel](https://docs.bigmodel.cn/api-reference/channel/create.md) | 将固定版本的 Agent 绑定到指定渠道；个人微信随后扫码，飞书也可选择 API 扫码绑定 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3482,7 +3490,7 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| PATCH | [更新 Channel 配置](https://docs.bigmodel.cn/api-reference/channel/update.md) | 群聊模板、飞书话题开关、钉钉卡片配置 |"
+          "text": "| PATCH | [更新 Channel 配置](https://docs.bigmodel.cn/api-reference/channel/update.md) | 切换同一 Agent 的绑定版本、按需升级已有会话，或调整定时开关、群聊和卡片设置 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -3490,11 +3498,11 @@
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| POST | [创建微信扫码会话](https://docs.bigmodel.cn/api-reference/channel/qr-create.md) | 创建个人微信绑定二维码 |"
+          "text": "| POST | [创建渠道扫码会话](https://docs.bigmodel.cn/api-reference/channel/qr-create.md) | 为飞书或个人微信生成绑定二维码 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
-          "text": "| GET | [查询微信扫码会话](https://docs.bigmodel.cn/api-reference/channel/qr-get.md) | 轮询扫码确认状态 |"
+          "text": "| GET | [查询渠道扫码会话](https://docs.bigmodel.cn/api-reference/channel/qr-get.md) | 轮询扫码确认状态 |"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -5609,5 +5617,5 @@
       ]
     }
   ],
-  "review_markdown_file": "2026-12-07.md"
+  "review_markdown_file": "2026-12-08.md"
 }
