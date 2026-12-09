@@ -139,3 +139,20 @@ metric = "output"
 context = ">0 & <=1000000"
 unit = "per_1m_tokens"
 value = "0.47"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "0.113"
+
+[[pricing.rates]]
+metric = "output"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "0.382"
