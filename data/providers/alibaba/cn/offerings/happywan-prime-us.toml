@@ -1,3 +1,4 @@
 id = "happywan-prime-us"
 model_ref = "unknown"
 status = "active"
+pricing = []

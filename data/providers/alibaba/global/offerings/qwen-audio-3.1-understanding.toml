@@ -1,3 +1,4 @@
 id = "qwen-audio-3.1-understanding"
 model_ref = "unknown"
 status = "active"
+pricing = []

@@ -35,3 +35,18 @@ value = "1.677"
 metric = "output"
 unit = "per_1m_tokens"
 value = "13.636"
+
+[[pricing]]
+currency = "CNY"
+deployment = "欧盟"
+region = "德国（法兰克福）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.677"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "13.636"
