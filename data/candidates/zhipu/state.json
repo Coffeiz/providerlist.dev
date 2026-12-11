@@ -1,6 +1,6 @@
 {
   "provider_id": "zhipu",
-  "candidate_hash": "sha256:85405426eee488aa00458218fca199f0a727500fe32a42ae762ead5a19b9d66a",
+  "candidate_hash": "sha256:d12e9c14d1b5477fa65b38f4b3a9a5d537709dad9ba819ef6537b9990180f589",
   "facts": [
     {
       "market": "cn",
@@ -2178,6 +2178,14 @@
       "api_routes": [
         {
           "source_id": "zhipu-cn-api-overview",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-api-overview",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-api-overview",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2238,6 +2246,14 @@
         },
         {
           "source_id": "zhipu-cn-openai-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-openai-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-openai-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2283,6 +2299,14 @@
         {
           "source_id": "zhipu-cn-openai-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-claude-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-claude-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-claude-api",
@@ -2351,6 +2375,14 @@
         {
           "source_id": "zhipu-cn-claude-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-responses-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-responses-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-responses-api",
@@ -2442,6 +2474,14 @@
         },
         {
           "source_id": "zhipu-cn-chat-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-chat-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-chat-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2490,6 +2530,14 @@
         },
         {
           "source_id": "zhipu-cn-image-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-image-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-image-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2515,6 +2563,14 @@
         {
           "source_id": "zhipu-cn-image-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-video-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-video-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-video-api",
@@ -2570,6 +2626,14 @@
         },
         {
           "source_id": "zhipu-cn-speech-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-speech-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-speech-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2595,6 +2659,14 @@
         {
           "source_id": "zhipu-cn-speech-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-tts-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-tts-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-tts-api",
@@ -2626,6 +2698,14 @@
         },
         {
           "source_id": "zhipu-cn-embedding-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-embedding-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-embedding-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2654,6 +2734,14 @@
         },
         {
           "source_id": "zhipu-cn-rerank-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-rerank-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-rerank-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2679,6 +2767,14 @@
         {
           "source_id": "zhipu-cn-rerank-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-ocr-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-ocr-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-ocr-api",
@@ -2718,6 +2814,14 @@
         },
         {
           "source_id": "zhipu-cn-tokenizer-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-tokenizer-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-tokenizer-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2746,6 +2850,14 @@
         },
         {
           "source_id": "zhipu-cn-web-search-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-web-search-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-web-search-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2771,6 +2883,14 @@
         {
           "source_id": "zhipu-cn-web-search-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-web-reader-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-web-reader-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-web-reader-api",
@@ -2806,6 +2926,14 @@
         },
         {
           "source_id": "zhipu-cn-content-safety-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-content-safety-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-content-safety-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2831,6 +2959,14 @@
         {
           "source_id": "zhipu-cn-content-safety-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-file-parser-sync-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-file-parser-sync-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-file-parser-sync-api",
@@ -2866,6 +3002,14 @@
         },
         {
           "source_id": "zhipu-cn-file-parser-result-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-file-parser-result-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-file-parser-result-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2898,6 +3042,14 @@
         },
         {
           "source_id": "zhipu-cn-ocr-service-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-ocr-service-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-ocr-service-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2926,6 +3078,14 @@
         },
         {
           "source_id": "zhipu-cn-file-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-file-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-file-api",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -2951,6 +3111,14 @@
         {
           "source_id": "zhipu-cn-file-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-web-search",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-web-search",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-web-search",
@@ -2998,6 +3166,14 @@
         },
         {
           "source_id": "zhipu-cn-file-parser",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-file-parser",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-cn-file-parser",
           "text": "> Fetch the complete documentation index at: https://docs.bigmodel.cn/llms.txt"
         },
         {
@@ -3015,6 +3191,14 @@
         {
           "source_id": "zhipu-cn-file-parser",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-batch-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-batch-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-batch-api",
@@ -3055,6 +3239,14 @@
         {
           "source_id": "zhipu-cn-batch-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-cn-managed-agents-api",
+          "text": "endpoint: https://docs.bigmodel.cn/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-cn-managed-agents-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-cn-managed-agents-api",
@@ -4697,6 +4889,14 @@
       "api_routes": [
         {
           "source_id": "zhipu-global-api-overview",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-api-overview",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-api-overview",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -4765,6 +4965,14 @@
         },
         {
           "source_id": "zhipu-global-chat-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-chat-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-chat-api",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -4817,6 +5025,14 @@
         },
         {
           "source_id": "zhipu-global-image-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-image-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-image-api",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -4842,6 +5058,14 @@
         {
           "source_id": "zhipu-global-image-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-global-image-async-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-image-async-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-global-image-async-api",
@@ -4873,6 +5097,14 @@
         },
         {
           "source_id": "zhipu-global-image-result-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-image-result-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-image-result-api",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -4898,6 +5130,14 @@
         {
           "source_id": "zhipu-global-image-result-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-global-video-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-video-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-global-video-api",
@@ -4945,6 +5185,14 @@
         },
         {
           "source_id": "zhipu-global-video-result-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-video-result-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-video-result-api",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -4970,6 +5218,14 @@
         {
           "source_id": "zhipu-global-video-result-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-global-speech-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-speech-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-global-speech-api",
@@ -5001,6 +5257,14 @@
         },
         {
           "source_id": "zhipu-global-tokenizer-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-tokenizer-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-tokenizer-api",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -5026,6 +5290,14 @@
         {
           "source_id": "zhipu-global-tokenizer-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-global-ocr-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-ocr-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-global-ocr-api",
@@ -5065,6 +5337,14 @@
         },
         {
           "source_id": "zhipu-global-web-search",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-web-search",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-web-search",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -5093,6 +5373,14 @@
         },
         {
           "source_id": "zhipu-global-file-upload",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-file-upload",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-file-upload",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -5118,6 +5406,14 @@
         {
           "source_id": "zhipu-global-file-upload",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-global-agent-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-agent-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-global-agent-api",
@@ -5153,6 +5449,14 @@
         },
         {
           "source_id": "zhipu-global-agent-result-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-agent-result-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
+        },
+        {
+          "source_id": "zhipu-global-agent-result-api",
           "text": "> Fetch the complete documentation index at: https://docs.z.ai/llms.txt"
         },
         {
@@ -5178,6 +5482,14 @@
         {
           "source_id": "zhipu-global-agent-result-api",
           "text": "This documentation is built and hosted on [Mintlify](https://mintlify.com), a developer documentation platform."
+        },
+        {
+          "source_id": "zhipu-global-agent-conversation-api",
+          "text": "endpoint: https://docs.z.ai/.well-known/search?q={query}"
+        },
+        {
+          "source_id": "zhipu-global-agent-conversation-api",
+          "text": "documentation: https://developers.cloudflare.com/ai-search/how-to/search-for-agents/"
         },
         {
           "source_id": "zhipu-global-agent-conversation-api",
@@ -5617,5 +5929,5 @@
       ]
     }
   ],
-  "review_markdown_file": "2026-12-08.md"
+  "review_markdown_file": "2026-12-11.md"
 }

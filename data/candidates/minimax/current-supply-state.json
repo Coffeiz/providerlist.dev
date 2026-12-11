@@ -1,6 +1,6 @@
 {
   "provider_id": "minimax",
-  "candidate_hash": "sha256:22f5bc064b1673d6bedff204da86c35e0d15e50869176de226839f77580af2da",
+  "candidate_hash": "sha256:1a80e4d54e18ba17849b044f873786493b4372175f6fcc42a67cc792fc91d3a9",
   "semantic_facts": [
     {
       "market": "cn",
@@ -1063,6 +1063,57 @@
               "currency_symbol": "元",
               "currency_evidence": "以下价格均以人民币计价。",
               "normalized_rates": []
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-Internal-Model",
+          "source_category": "语言模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "语言模型",
+              "headers": [
+                "模型",
+                "输入价格  元/百万 tokens",
+                "输出价格  元/百万 tokens",
+                "缓存读取  元/百万 tokens"
+              ],
+              "values": [
+                "MiniMax-Internal-Model",
+                "5.00",
+                "20.00",
+                "0.30"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "5.00",
+                  "source_header": "输入价格  元/百万 tokens",
+                  "source_value": "5.00"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "20.00",
+                  "source_header": "输出价格  元/百万 tokens",
+                  "source_value": "20.00"
+                },
+                {
+                  "metric": "cache_read",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.30",
+                  "source_header": "缓存读取  元/百万 tokens",
+                  "source_value": "0.30"
+                }
+              ]
             }
           ]
         },
@@ -4001,5 +4052,5 @@
       ]
     }
   ],
-  "review_markdown_file": "2026-12-07.md"
+  "review_markdown_file": "2026-12-11.md"
 }
