@@ -274,3 +274,32 @@ metric = "output"
 context = ">256000 & <=1000000"
 unit = "per_1m_tokens"
 value = "3.301"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+context = ">0 & <=256000"
+unit = "per_1m_tokens"
+value = "0.276"
+
+[[pricing.rates]]
+metric = "output"
+context = ">0 & <=256000"
+unit = "per_1m_tokens"
+value = "1.101"
+
+[[pricing.rates]]
+metric = "input"
+context = ">256000 & <=1000000"
+unit = "per_1m_tokens"
+value = "0.826"
+
+[[pricing.rates]]
+metric = "output"
+context = ">256000 & <=1000000"
+unit = "per_1m_tokens"
+value = "3.301"

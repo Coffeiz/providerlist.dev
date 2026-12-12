@@ -9,7 +9,7 @@
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/coding-plan.md",
-          "last_collected_at": "2026-12-06T04:50:39.074Z"
+          "last_collected_at": "2026-12-12T12:58:19.497Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/context-cache.md",
@@ -21,79 +21,79 @@
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-3d-generation.md",
-          "last_collected_at": "2026-12-06T04:50:36.730Z"
+          "last_collected_at": "2026-12-12T12:58:13.668Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-audio-generation.md",
-          "last_collected_at": "2026-12-06T04:50:37.322Z"
+          "last_collected_at": "2026-12-12T12:58:14.148Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-decision.md",
-          "last_collected_at": "2026-12-06T04:50:38.049Z"
+          "last_collected_at": "2026-12-12T12:58:15.311Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-embedding-reranking.md",
-          "last_collected_at": "2026-12-06T04:50:38.075Z"
+          "last_collected_at": "2026-12-12T12:58:15.980Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-image-generation.md",
-          "last_collected_at": "2026-12-06T04:50:36.366Z"
+          "last_collected_at": "2026-12-12T12:58:13.175Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-omni.md",
-          "last_collected_at": "2026-12-06T04:50:36.064Z"
+          "last_collected_at": "2026-12-12T12:58:12.882Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-recognition.md",
-          "last_collected_at": "2026-12-06T04:50:37.716Z"
+          "last_collected_at": "2026-12-12T12:58:14.731Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-synthesis.md",
-          "last_collected_at": "2026-12-06T04:50:37.042Z"
+          "last_collected_at": "2026-12-12T12:58:14.202Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-to-speech.md",
-          "last_collected_at": "2026-12-06T04:50:37.603Z"
+          "last_collected_at": "2026-12-12T12:58:14.739Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-text-generation.md",
-          "last_collected_at": "2026-12-06T04:50:35.010Z"
+          "last_collected_at": "2026-12-12T12:58:10.407Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-video-generation.md",
-          "last_collected_at": "2026-12-06T04:50:36.372Z"
+          "last_collected_at": "2026-12-12T12:58:13.277Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-visual-understanding.md",
-          "last_collected_at": "2026-12-06T04:50:35.986Z"
+          "last_collected_at": "2026-12-12T12:58:11.295Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-world-model.md",
-          "last_collected_at": "2026-12-06T04:50:36.623Z"
+          "last_collected_at": "2026-12-12T12:58:13.848Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-pricing.md",
-          "last_collected_at": "2026-12-06T04:50:26.395Z"
+          "last_collected_at": "2026-12-12T12:58:00.014Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/model-studio-model-list.md",
-          "last_collected_at": "2026-12-06T04:50:38.375Z"
+          "last_collected_at": "2026-12-12T12:58:16.511Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/models.md",
-          "last_collected_at": "2026-12-06T04:50:35.754Z"
+          "last_collected_at": "2026-12-12T12:58:10.910Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/more-tools.md",
-          "last_collected_at": "2026-12-06T04:50:38.664Z"
+          "last_collected_at": "2026-12-12T12:58:16.809Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/token-plan-overview.md",
-          "last_collected_at": "2026-12-06T04:50:39.310Z"
+          "last_collected_at": "2026-12-12T12:58:20.078Z"
         },
         {
           "url": "https://docs.bailian.console.aliyun.com/zh/model-studio/token-plan-personal-overview.md",
-          "last_collected_at": "2026-12-06T04:50:39.337Z"
+          "last_collected_at": "2026-12-12T12:58:19.874Z"
         },
         {
           "url": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/context-cache.md",
@@ -101,31 +101,31 @@
         },
         {
           "url": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/model-pricing.md",
-          "last_collected_at": "2026-12-06T04:50:27.224Z"
+          "last_collected_at": "2026-12-12T12:58:04.622Z"
         },
         {
           "url": "https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/models.md",
-          "last_collected_at": "2026-12-06T04:50:28.116Z"
+          "last_collected_at": "2026-12-12T12:58:05.772Z"
         },
         {
           "url": "https://g.alicdn.com/bailian-fe/bailian-tokenplan/0.0.125/app-tokenplan/js/app-tokenplan.js",
-          "last_collected_at": "2026-12-06T04:50:39.581Z"
+          "last_collected_at": "2026-12-12T12:58:20.362Z"
         },
         {
           "url": "https://help.aliyun.com/zh/model-studio/token-plan-team-overview",
-          "last_collected_at": "2026-12-06T04:50:40.842Z"
+          "last_collected_at": "2026-12-12T12:58:21.633Z"
         },
         {
           "url": "https://www.alibabacloud.com/help/en/model-studio/anthropic-api-messages",
-          "last_collected_at": "2026-12-06T04:50:33.764Z"
+          "last_collected_at": "2026-12-12T12:58:08.506Z"
         },
         {
           "url": "https://www.alibabacloud.com/help/en/model-studio/base-url",
-          "last_collected_at": "2026-12-06T04:50:30.181Z"
+          "last_collected_at": "2026-12-12T12:58:07.292Z"
         },
         {
           "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan",
-          "last_collected_at": "2026-12-06T04:50:33.767Z"
+          "last_collected_at": "2026-12-12T12:58:08.271Z"
         },
         {
           "url": "https://www.alibabacloud.com/help/en/model-studio/coding-plan-faq",
@@ -137,15 +137,15 @@
         },
         {
           "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions",
-          "last_collected_at": "2026-12-06T04:50:31.065Z"
+          "last_collected_at": "2026-12-12T12:58:07.728Z"
         },
         {
           "url": "https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-responses",
-          "last_collected_at": "2026-12-06T04:50:33.197Z"
+          "last_collected_at": "2026-12-12T12:58:07.927Z"
         },
         {
           "url": "https://www.alibabacloud.com/help/en/model-studio/token-plan-overview",
-          "last_collected_at": "2026-12-06T04:50:34.253Z"
+          "last_collected_at": "2026-12-12T12:58:08.897Z"
         }
       ]
     },
@@ -153,51 +153,51 @@
       "sources": [
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/",
-          "last_collected_at": "2026-12-01T13:01:10.357Z"
+          "last_collected_at": "2026-12-10T12:01:32.517Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/audio/asr",
-          "last_collected_at": "2026-12-01T13:01:13.765Z"
+          "last_collected_at": "2026-12-10T12:01:35.300Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/audio/tts/",
-          "last_collected_at": "2026-12-01T13:01:13.961Z"
+          "last_collected_at": "2026-12-10T12:01:34.738Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/chat/anthropic/",
-          "last_collected_at": "2026-12-01T13:01:12.102Z"
+          "last_collected_at": "2026-12-10T12:01:33.988Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/api-reference/chat/openai",
-          "last_collected_at": "2026-12-01T13:01:11.754Z"
+          "last_collected_at": "2026-12-10T12:01:33.913Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/faq/",
-          "last_collected_at": "2026-12-01T13:01:17.127Z"
+          "last_collected_at": "2026-12-10T12:01:38.280Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/",
-          "last_collected_at": "2026-12-01T13:01:17.991Z"
+          "last_collected_at": "2026-12-10T12:01:39.632Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/models/",
-          "last_collected_at": "2026-12-01T13:01:10.197Z"
+          "last_collected_at": "2026-12-10T12:01:32.577Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/models/deprecation/",
-          "last_collected_at": "2026-12-01T13:01:15.588Z"
+          "last_collected_at": "2026-12-10T12:01:36.713Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/models/price/",
-          "last_collected_at": "2026-12-01T13:01:15.210Z"
+          "last_collected_at": "2026-12-10T12:01:35.993Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/tutorials/multimodal-understanding/",
-          "last_collected_at": "2026-12-01T13:01:19.153Z"
+          "last_collected_at": "2026-12-10T12:01:38.997Z"
         },
         {
           "url": "https://developer.ant-ling.com/zh-CN/docs/tutorials/structured-outputs/",
-          "last_collected_at": "2026-12-01T13:01:17.551Z"
+          "last_collected_at": "2026-12-10T12:01:38.293Z"
         }
       ]
     },
@@ -257,71 +257,71 @@
       "sources": [
         {
           "url": "https://aistudio.google.com/api-reference?hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.168Z"
+          "last_collected_at": "2026-12-12T12:58:03.052Z"
         },
         {
           "url": "https://aistudio.google.com/api-reference/batch-api?hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.401Z"
+          "last_collected_at": "2026-12-12T12:58:03.202Z"
         },
         {
           "url": "https://aistudio.google.com/api-reference/generate-content?hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.316Z"
+          "last_collected_at": "2026-12-12T12:58:03.144Z"
         },
         {
           "url": "https://aistudio.google.com/api-reference/live",
-          "last_collected_at": "2026-12-06T04:50:24.701Z"
+          "last_collected_at": "2026-12-12T12:58:03.517Z"
         },
         {
           "url": "https://aistudio.google.com/api-reference/models?hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.002Z"
+          "last_collected_at": "2026-12-12T12:58:03.056Z"
         },
         {
           "url": "https://aistudio.google.com/docs/batch-api",
-          "last_collected_at": "2026-12-06T04:50:24.317Z"
+          "last_collected_at": "2026-12-12T12:58:03.108Z"
         },
         {
           "url": "https://aistudio.google.com/docs/billing?hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.802Z"
+          "last_collected_at": "2026-12-12T12:58:03.632Z"
         },
         {
           "url": "https://aistudio.google.com/docs/code-execution",
-          "last_collected_at": "2026-12-06T04:50:24.507Z"
+          "last_collected_at": "2026-12-12T12:58:03.279Z"
         },
         {
           "url": "https://aistudio.google.com/docs/file-search?hl=en",
-          "last_collected_at": "2026-12-06T04:50:25.129Z"
+          "last_collected_at": "2026-12-12T12:58:03.945Z"
         },
         {
           "url": "https://aistudio.google.com/docs/google-search?generate-content=true&hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.498Z"
+          "last_collected_at": "2026-12-12T12:58:03.331Z"
         },
         {
           "url": "https://aistudio.google.com/docs/maps-grounding?generate-content=true&hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.620Z"
+          "last_collected_at": "2026-12-12T12:58:03.382Z"
         },
         {
           "url": "https://aistudio.google.com/docs/models?hl=en",
-          "last_collected_at": "2026-12-06T04:50:23.957Z"
+          "last_collected_at": "2026-12-12T12:58:02.930Z"
         },
         {
           "url": "https://aistudio.google.com/docs/openai?hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.756Z"
+          "last_collected_at": "2026-12-12T12:58:03.582Z"
         },
         {
           "url": "https://aistudio.google.com/docs/pricing?hl=en",
-          "last_collected_at": "2026-12-06T04:50:23.905Z"
+          "last_collected_at": "2026-12-12T12:58:02.934Z"
         },
         {
           "url": "https://aistudio.google.com/docs/tools?hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.444Z"
+          "last_collected_at": "2026-12-12T12:58:03.223Z"
         },
         {
           "url": "https://aistudio.google.com/docs/url-context?generate-content=true&hl=en",
-          "last_collected_at": "2026-12-06T04:50:24.630Z"
+          "last_collected_at": "2026-12-12T12:58:03.451Z"
         },
         {
           "url": "https://one.google.com/about/plans?hl=en_US",
-          "last_collected_at": "2026-12-06T04:50:24.991Z"
+          "last_collected_at": "2026-12-12T12:58:03.889Z"
         }
       ]
     },
@@ -329,75 +329,75 @@
       "sources": [
         {
           "url": "https://dev.meta.ai/docs/api-reference",
-          "last_collected_at": "2026-12-06T04:50:36.323Z"
+          "last_collected_at": "2026-12-12T12:57:59.784Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/files/delete-file",
-          "last_collected_at": "2026-12-06T04:50:37.574Z"
+          "last_collected_at": "2026-12-12T12:58:00.865Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/files/list-files",
-          "last_collected_at": "2026-12-06T04:50:37.314Z"
+          "last_collected_at": "2026-12-12T12:58:00.409Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/files/retrieve-file",
-          "last_collected_at": "2026-12-06T04:50:36.849Z"
+          "last_collected_at": "2026-12-12T12:58:00.237Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/files/retrieve-file-content",
-          "last_collected_at": "2026-12-06T04:50:37.510Z"
+          "last_collected_at": "2026-12-12T12:58:00.771Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/files/schemas",
-          "last_collected_at": "2026-12-06T04:50:37.947Z"
+          "last_collected_at": "2026-12-12T12:58:01.403Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/files/upload-file",
-          "last_collected_at": "2026-12-06T04:50:36.560Z"
+          "last_collected_at": "2026-12-12T12:57:59.812Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/images/create-image",
-          "last_collected_at": "2026-12-06T04:50:38.204Z"
+          "last_collected_at": "2026-12-12T12:58:01.892Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/images/edit-image",
-          "last_collected_at": "2026-12-06T04:50:38.523Z"
+          "last_collected_at": "2026-12-12T12:58:03.208Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/images/schemas",
-          "last_collected_at": "2026-12-06T04:50:38.635Z"
+          "last_collected_at": "2026-12-12T12:58:02.498Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/models/list-models",
-          "last_collected_at": "2026-12-06T04:50:36.066Z"
+          "last_collected_at": "2026-12-12T12:57:59.291Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/voice/realtime",
-          "last_collected_at": "2026-12-06T04:50:38.943Z"
+          "last_collected_at": "2026-12-12T12:58:03.836Z"
         },
         {
           "url": "https://dev.meta.ai/docs/api-reference/voice/transcribe",
-          "last_collected_at": "2026-12-06T04:50:39.032Z"
+          "last_collected_at": "2026-12-12T12:58:03.830Z"
         },
         {
           "url": "https://dev.meta.ai/docs/models",
-          "last_collected_at": "2026-12-06T04:50:35.653Z"
+          "last_collected_at": "2026-12-12T12:57:58.631Z"
         },
         {
           "url": "https://dev.meta.ai/docs/muse-code/subscriptions",
-          "last_collected_at": "2026-12-06T04:50:36.125Z"
+          "last_collected_at": "2026-12-12T12:57:59.231Z"
         },
         {
           "url": "https://dev.meta.ai/docs/pricing-rate-limits",
-          "last_collected_at": "2026-12-06T04:50:35.569Z"
+          "last_collected_at": "2026-12-12T12:57:58.578Z"
         },
         {
           "url": "https://dev.meta.ai/docs/protocols",
-          "last_collected_at": "2026-12-06T04:50:37.788Z"
+          "last_collected_at": "2026-12-12T12:58:01.326Z"
         },
         {
           "url": "https://dev.meta.ai/docs/search-grounding",
-          "last_collected_at": "2026-12-06T04:50:38.209Z"
+          "last_collected_at": "2026-12-12T12:58:02.002Z"
         }
       ]
     },
@@ -429,115 +429,115 @@
       "sources": [
         {
           "url": "https://platform.kimi.ai/docs/api/batch-create.md",
-          "last_collected_at": "2026-12-06T04:50:55.999Z"
+          "last_collected_at": "2026-12-12T12:58:30.302Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/api/chat.md",
-          "last_collected_at": "2026-12-06T04:50:54.660Z"
+          "last_collected_at": "2026-12-12T12:58:28.315Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/api/files-upload.md",
-          "last_collected_at": "2026-12-06T04:50:56.058Z"
+          "last_collected_at": "2026-12-12T12:58:30.298Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/api/list-models.md",
-          "last_collected_at": "2026-12-06T04:50:54.408Z"
+          "last_collected_at": "2026-12-12T12:58:27.996Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/api/messages.md",
-          "last_collected_at": "2026-12-06T04:50:54.935Z"
+          "last_collected_at": "2026-12-12T12:58:28.647Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/api/overview.md",
-          "last_collected_at": "2026-12-06T04:50:54.644Z"
+          "last_collected_at": "2026-12-12T12:58:28.312Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/api/responses.md",
-          "last_collected_at": "2026-12-06T04:50:54.889Z"
+          "last_collected_at": "2026-12-12T12:58:28.627Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/api/tools-fetch.md",
-          "last_collected_at": "2026-12-06T04:50:55.743Z"
+          "last_collected_at": "2026-12-12T12:58:29.917Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/api/tools-search.md",
-          "last_collected_at": "2026-12-06T04:50:55.753Z"
+          "last_collected_at": "2026-12-12T12:58:29.983Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/guide/use-batch-api.md",
-          "last_collected_at": "2026-12-06T04:50:55.508Z"
+          "last_collected_at": "2026-12-12T12:58:29.611Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/models.md",
-          "last_collected_at": "2026-12-06T04:50:54.415Z"
+          "last_collected_at": "2026-12-12T12:58:28.006Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/pricing/batch",
-          "last_collected_at": "2026-12-06T04:50:55.205Z"
+          "last_collected_at": "2026-12-12T12:58:28.964Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/pricing/chat",
-          "last_collected_at": "2026-12-06T04:50:55.249Z"
+          "last_collected_at": "2026-12-12T12:58:28.992Z"
         },
         {
           "url": "https://platform.kimi.ai/docs/pricing/websearch",
-          "last_collected_at": "2026-12-06T04:50:55.481Z"
+          "last_collected_at": "2026-12-12T12:58:29.376Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/batch-create.md",
-          "last_collected_at": "2026-12-06T04:50:53.648Z"
+          "last_collected_at": "2026-12-12T12:58:27.443Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/chat.md",
-          "last_collected_at": "2026-12-06T04:50:50.871Z"
+          "last_collected_at": "2026-12-12T12:58:22.717Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/files-upload.md",
-          "last_collected_at": "2026-12-06T04:50:53.914Z"
+          "last_collected_at": "2026-12-12T12:58:26.303Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/list-models.md",
-          "last_collected_at": "2026-12-06T04:50:50.275Z"
+          "last_collected_at": "2026-12-12T12:58:21.120Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/messages.md",
-          "last_collected_at": "2026-12-06T04:50:51.271Z"
+          "last_collected_at": "2026-12-12T12:58:23.178Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/overview.md",
-          "last_collected_at": "2026-12-06T04:50:50.664Z"
+          "last_collected_at": "2026-12-12T12:58:21.587Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/responses.md",
-          "last_collected_at": "2026-12-06T04:50:51.298Z"
+          "last_collected_at": "2026-12-12T12:58:23.276Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/tools-fetch.md",
-          "last_collected_at": "2026-12-06T04:50:53.300Z"
+          "last_collected_at": "2026-12-12T12:58:25.742Z"
         },
         {
           "url": "https://platform.kimi.com/docs/api/tools-search.md",
-          "last_collected_at": "2026-12-06T04:50:53.291Z"
+          "last_collected_at": "2026-12-12T12:58:25.750Z"
         },
         {
           "url": "https://platform.kimi.com/docs/guide/use-batch-api.md",
-          "last_collected_at": "2026-12-06T04:50:52.748Z"
+          "last_collected_at": "2026-12-12T12:58:25.297Z"
         },
         {
           "url": "https://platform.kimi.com/docs/models.md",
-          "last_collected_at": "2026-12-06T04:50:50.094Z"
+          "last_collected_at": "2026-12-12T12:58:20.962Z"
         },
         {
           "url": "https://platform.kimi.com/docs/pricing/batch",
-          "last_collected_at": "2026-12-06T04:50:51.906Z"
+          "last_collected_at": "2026-12-12T12:58:24.134Z"
         },
         {
           "url": "https://platform.kimi.com/docs/pricing/chat",
-          "last_collected_at": "2026-12-06T04:50:51.858Z"
+          "last_collected_at": "2026-12-12T12:58:24.182Z"
         },
         {
           "url": "https://platform.kimi.com/docs/pricing/websearch",
-          "last_collected_at": "2026-12-06T04:50:52.939Z"
+          "last_collected_at": "2026-12-12T12:58:24.834Z"
         }
       ]
     },
@@ -545,39 +545,39 @@
       "sources": [
         {
           "url": "https://developers.openai.com/api/docs/guides/audio",
-          "last_collected_at": "2026-11-05T04:13:48.936Z"
+          "last_collected_at": "2026-12-12T12:58:25.849Z"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/image-generation.md?generate-images-api=responses",
-          "last_collected_at": "2026-12-05T05:11:49.337Z"
+          "last_collected_at": "2026-12-12T12:58:25.835Z"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/text",
-          "last_collected_at": "2026-12-05T05:11:49.291Z"
+          "last_collected_at": "2026-12-12T12:58:25.752Z"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/tools-code-interpreter",
-          "last_collected_at": "2026-11-21T04:47:11.051Z"
+          "last_collected_at": "2026-12-12T12:58:25.783Z"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/tools-file-search.md",
-          "last_collected_at": "2026-11-21T04:47:11.056Z"
+          "last_collected_at": "2026-12-12T12:58:25.802Z"
         },
         {
           "url": "https://developers.openai.com/api/docs/guides/tools-web-search.md?api-mode=responses",
-          "last_collected_at": "2026-11-18T05:07:05.826Z"
+          "last_collected_at": "2026-12-12T12:58:25.752Z"
         },
         {
           "url": "https://developers.openai.com/api/docs/models.md",
-          "last_collected_at": "2026-12-06T04:50:52.002Z"
+          "last_collected_at": "2026-12-12T12:58:25.590Z"
         },
         {
           "url": "https://developers.openai.com/api/docs/models/all",
-          "last_collected_at": "2026-12-06T04:50:52.023Z"
+          "last_collected_at": "2026-12-12T12:58:25.672Z"
         },
         {
           "url": "https://developers.openai.com/api/docs/pricing.md",
-          "last_collected_at": "2026-12-05T13:20:51.211Z"
+          "last_collected_at": "2026-12-12T12:58:25.718Z"
         },
         {
           "url": "https://developers.openai.com/api/reference/resources/models/methods/list",
@@ -585,7 +585,7 @@
         },
         {
           "url": "https://learn.chatgpt.com/docs/pricing.md?site_locale=en",
-          "last_collected_at": "2026-12-06T04:50:52.215Z"
+          "last_collected_at": "2026-12-12T12:58:25.983Z"
         }
       ]
     },
@@ -949,51 +949,51 @@
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-faq.md",
-          "last_collected_at": "2026-12-06T04:51:15.072Z"
+          "last_collected_at": "2026-12-12T12:58:56.311Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-plan-overview.md",
-          "last_collected_at": "2026-12-06T04:51:14.705Z"
+          "last_collected_at": "2026-12-12T12:58:55.824Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/chat-api.md",
-          "last_collected_at": "2026-12-06T04:51:11.938Z"
+          "last_collected_at": "2026-12-12T12:58:51.628Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-faq.md",
-          "last_collected_at": "2026-12-06T04:51:14.744Z"
+          "last_collected_at": "2026-12-12T12:58:55.878Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-plan-overview.md",
-          "last_collected_at": "2026-12-06T04:51:13.202Z"
+          "last_collected_at": "2026-12-12T12:58:53.062Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/create-model-responses-api.md",
-          "last_collected_at": "2026-12-06T04:51:12.494Z"
+          "last_collected_at": "2026-12-12T12:58:52.276Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/messages-api.md",
-          "last_collected_at": "2026-12-06T04:51:12.373Z"
+          "last_collected_at": "2026-12-12T12:58:51.989Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-list.md",
-          "last_collected_at": "2026-12-06T04:51:11.521Z"
+          "last_collected_at": "2026-12-12T12:58:50.863Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-pricing.md",
-          "last_collected_at": "2026-12-06T04:51:11.490Z"
+          "last_collected_at": "2026-12-12T12:58:50.695Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/model-service-pricing.md",
-          "last_collected_at": "2026-12-06T04:51:11.908Z"
+          "last_collected_at": "2026-12-12T12:58:51.204Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/responses-api-migration.md",
-          "last_collected_at": "2026-12-06T04:51:12.849Z"
+          "last_collected_at": "2026-12-12T12:58:52.694Z"
         },
         {
           "url": "https://ark.volcengine.com/region:cn-beijing/docs/web-search.md",
-          "last_collected_at": "2026-12-06T04:51:12.843Z"
+          "last_collected_at": "2026-12-12T12:58:52.734Z"
         },
         {
           "url": "https://docs.byteplus.com/en/docs/ModelArk/availability?TimeBefore=1759982708",
@@ -1077,7 +1077,7 @@
         },
         {
           "url": "https://docs.volcengine.com/docs/ark/ai-tools-other-tools?lang=zh",
-          "last_collected_at": "2026-12-06T04:51:14.288Z"
+          "last_collected_at": "2026-12-12T12:58:55.436Z"
         }
       ]
     },
@@ -1189,59 +1189,59 @@
       "sources": [
         {
           "url": "https://mimo.mi.com/docs/en-US/updates/feature/platform",
-          "last_collected_at": "2026-12-02T19:10:25.135Z"
+          "last_collected_at": "2026-12-09T08:34:11.690Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/api/audio/Speech-Recognition",
-          "last_collected_at": "2026-12-02T19:10:24.931Z"
+          "last_collected_at": "2026-12-09T08:34:11.474Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/api/audio/tts",
-          "last_collected_at": "2026-12-02T19:10:25.302Z"
+          "last_collected_at": "2026-12-09T08:34:11.838Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/api/chat/anthropic-api",
-          "last_collected_at": "2026-12-02T19:10:24.570Z"
+          "last_collected_at": "2026-12-09T08:34:11.101Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/api/chat/openai-api",
-          "last_collected_at": "2026-12-02T19:10:24.208Z"
+          "last_collected_at": "2026-12-09T08:34:10.738Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/api/chat/responses",
-          "last_collected_at": "2026-12-02T19:10:24.565Z"
+          "last_collected_at": "2026-12-09T08:34:11.103Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/api/model/list-models",
-          "last_collected_at": "2026-12-02T19:10:22.587Z"
+          "last_collected_at": "2026-12-09T08:34:09.025Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go",
-          "last_collected_at": "2026-12-02T19:10:23.001Z"
+          "last_collected_at": "2026-12-09T08:34:09.458Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/price/token-plan",
-          "last_collected_at": "2026-12-02T19:10:23.432Z"
+          "last_collected_at": "2026-12-09T08:34:09.942Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/batch-api",
-          "last_collected_at": "2026-12-02T19:10:24.053Z"
+          "last_collected_at": "2026-12-09T08:34:10.592Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/deep-thinking",
-          "last_collected_at": "2026-12-02T19:10:23.644Z"
+          "last_collected_at": "2026-12-09T08:34:10.370Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/structured-output",
-          "last_collected_at": "2026-12-02T19:10:23.848Z"
+          "last_collected_at": "2026-12-09T08:34:10.371Z"
         },
         {
           "url": "https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/tool-calling/web-search",
-          "last_collected_at": "2026-12-02T19:10:24.775Z"
+          "last_collected_at": "2026-12-09T08:34:11.326Z"
         },
         {
           "url": "https://platform.xiaomimimo.com/api/v1/models",
-          "last_collected_at": "2026-12-06T04:51:22.069Z"
+          "last_collected_at": "2026-12-12T12:58:46.849Z"
         }
       ]
     },
