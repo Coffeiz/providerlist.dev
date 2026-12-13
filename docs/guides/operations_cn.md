@@ -43,3 +43,14 @@ Sync 报告会显示采集器提供的失败原因。若某个 Provider 的基�
 配置 `main` 分支必需检查 `verify`、`production` 环境审核人，并将 `CLOUDFLARE_API_TOKEN` 和 `CLOUDFLARE_ACCOUNT_ID` 保存为 GitHub Actions Secrets。
 
 贡献步骤和本地校验命令见[贡献指南](contributing_cn.md)。
+
+## 搜索与 Markdown 发布检查
+
+执行 `VITE_ANALYTICS_DISABLED=true pnpm build`，用 `npx wrangler dev --local` 预览最终目录。构建会对照目录检查站点地图、双语页面、分片、链接、版本和供应费率。用 `find dist -type f | wc -l` 和 `du -sh dist` 统计文件数量和体积，发布前核对目标账号的静态资源配额。
+
+1. 禁用脚本打开中英文模型页，对照公开 JSON 检查多市场服务商和两档缓存 TTL。启用脚本后验证指定市场的供应锚点。
+2. 对 `/llms.txt`、`/models.md`、`/zh/providers/alibaba/cn.md` 和编号分片分别发送 GET 和 HEAD。入口应为纯文本，文档应返回 Markdown、原文 Link 和 noindex，缺失分片返回 404。检查两种语言的跳转，包括反向对比地址。
+3. 仅在独立预览环境设置 `GEO_NEGOTIATE=true`，将要测的 HTML 路径及中文版本加入 `assets.run_worker_first`。对同一地址正反交替请求 HTML 与 Markdown。检查市场映射、同权重、q=0、Vary 和 no-store。确认边缘缓存隔离前，生产环境保持关闭。
+4. 通过受保护的 Publish 工作流发布。上线复查裸域、www 跳转、站点地图、文件类型和 ETag。若发现错价、字段泄露或版本混用，恢复上一版完整产物并清理相关缓存。格式混用可单独关闭协商。
+
+上线前后各观察 28 天，按页面类型和语言记录已验证爬虫的成功请求（2xx 或 304）、拦截、搜索曝光及引荐访问。每周用中英文各测 12 道固定合成问题，价格、缓存、市场、限制、供应和套餐各两题。按平台统计引用本站的回答数占完成搜索数的比例，以及引用正确的事实数占可核实事实数的比例。单列失败、新页面和不可观测项。禁止记录访客提问、查询串和身份标识。

@@ -18,6 +18,7 @@
  * 「译文 ≠ 原文」；不含中文的原文（品牌、术语、路径片段）两种语言下本就是同一个词。
  */
 const EN: Readonly<Record<string, string>> = {
+  '。查看公开目录、市场和计费条件。': '. Explore the public catalog, markets and pricing terms.',
   '正在加载页面…': 'Loading page…',
   '正在加载搜索索引…': 'Loading search index…',
   '搜索索引加载失败': 'Search index could not be loaded',

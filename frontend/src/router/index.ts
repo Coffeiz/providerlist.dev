@@ -90,7 +90,7 @@ const routes: RouteRecordRaw[] = [
 ];
 
 export const router = createRouter({
-  history: createWebHistory(),
+  history: createWebHistory(prefs.lang === 'zh' ? '/zh' : '/'),
   routes,
   scrollBehavior(to, _from, savedPosition) {
     if (savedPosition) return savedPosition;
@@ -172,7 +172,7 @@ function setStructuredData(value: unknown): void {
 
 /** Keep browser metadata aligned with the equivalent static SEO page. */
 export function applyRouteMetadata(route = router.currentRoute.value): void {
-  const base = 'https://providerlist.dev';
+  const base = 'https://providerlist.dev' + (prefs.lang === 'zh' ? '/zh' : '');
   const pathname = route.path === '/' ? '/' : `${route.path.replace(/\/+$/u, '')}/`;
   const canonical = `${base}${pathname}`;
   let title = route.meta.title ? `${String(route.meta.title)} — ProviderList` : 'ProviderList';
@@ -209,6 +209,16 @@ export function applyRouteMetadata(route = router.currentRoute.value): void {
     crumbs.push({ name: 'Models', url: canonical });
   }
 
+  if (prefs.lang === 'zh') {
+    const name = crumbs.at(-1)?.name ?? 'ProviderList';
+    title = (route.name === 'model-detail' || route.name === 'provider' ? name + ' · ' : '') + String(route.meta.title ?? '') + ' — ProviderList';
+    description = title + translate(prefs.lang, '。查看公开目录、市场和计费条件。');
+  }
+  for (const element of document.querySelectorAll<HTMLLinkElement>('link[rel="alternate"]')) {
+    element.href = element.type === 'text/markdown'
+      ? canonical.slice(0,-1) + '.md'
+      : 'https://providerlist.dev' + (element.hreflang === 'zh-CN' ? '/zh' : '') + pathname;
+  }
   document.title = title;
   document.documentElement.lang = prefs.lang === 'zh' ? 'zh-CN' : 'en';
   setMeta('description', description);
@@ -234,14 +244,18 @@ export function applyRouteMetadata(route = router.currentRoute.value): void {
     ...(crumbs.length > 1 ? { breadcrumb: { '@type': 'BreadcrumbList', itemListElement: crumbs.map((crumb, index) => ({ '@type': 'ListItem', position: index + 1, name: crumb.name, item: crumb.url })) } } : {}),
   };
   let entity: Record<string, unknown> | undefined;
-  if (route.name === 'providers') {
+  if (route.name === 'providers' || route.name === 'models') {
     entity = {
-      '@type': 'SoftwareApplication',
+      '@type': 'Dataset',
       name: 'ProviderList',
-      applicationCategory: 'DeveloperApplication',
-      operatingSystem: 'Web',
       url: canonical,
-      description: 'A public directory of AI Providers, current model supply, API access, capabilities, and pricing.',
+      version: getState().manifest?.data_version,
+      license: 'https://github.com/Coffeiz/providerlist.dev/blob/main/LICENSE',
+      distribution: ['models', 'offerings'].map(name => ({
+        '@type': 'DataDownload',
+        encodingFormat: 'application/json',
+        contentUrl: 'https://providerlist.dev/v1/' + name + '.json',
+      })),
     };
   } else if (route.name === 'api-docs') {
     const questions: Array<[string, string]> = [

@@ -211,6 +211,10 @@ async function main(argv = process.argv.slice(2)) {
     }
   }
 
+  if (!args.site || entries.includes('llms.txt')) {
+    const { verifyGeo } = await import('./geo/verify.mjs');
+    await verifyGeo(releaseDir);
+  }
   const siteFiles = entries.filter((name) => !name.startsWith('.'));
   console.log(`✓ 发布产物合并完成 → ${releaseDir}`);
   console.log(`  站点文件：${siteFiles.join(', ')}`);

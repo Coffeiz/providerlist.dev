@@ -1,3 +1,4 @@
+import { gitFileTimestamps } from './git-timestamps.ts';
 /**
  * 目录编译器。
  *
@@ -13,7 +14,7 @@ import { createHash } from 'node:crypto';
 import { createRequire } from 'node:module';
 import { readdir, readFile, mkdir, writeFile, rm, rmdir } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+
 import path from 'node:path';
 
 import type {
@@ -711,25 +712,6 @@ function buildCapabilityIndex(documents: readonly ProviderDocument[]): Capabilit
     }
   }
   return entries;
-}
-
-/** Read the latest commit timestamp for each source file in one Git traversal. */
-function gitFileTimestamps(repoRoot: string): Map<string, string> {
-  try {
-    const output = execFileSync('git', ['log', '--format=@@%cI', '--name-only', '--', 'data/providers', 'data/models'], {
-      cwd: repoRoot, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'],
-    });
-    const timestamps = new Map<string, string>();
-    let current = '';
-    for (const line of output.split(/\r?\n/)) {
-      if (line.startsWith('@@')) { current = line.slice(2); continue; }
-      if (line && current && !timestamps.has(line)) timestamps.set(line, current);
-    }
-    return timestamps;
-  } catch {
-    // Temporary fixture builds have no Git history; generatedAt keeps them deterministic.
-    return new Map();
-  }
 }
 
 /** 数据版本号：优先用显式提供，否则按内容哈希派生（保证可重现）。 */
