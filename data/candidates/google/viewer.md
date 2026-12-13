@@ -7,7 +7,7 @@
 | Provider | `google` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | global |
-| 观察时间（UTC） | 2026-12-13T00:49:50.266Z |
+| 观察时间（UTC） | 2026-12-13T10:47:04.922Z |
 | 前一候选指纹 | `sha256:641ee409710df75733bdb6fdd6038e7eeaa83fbcfeb3ddf8f2ea288653749514` |
 | 本次候选指纹 | `sha256:641ee409710df75733bdb6fdd6038e7eeaa83fbcfeb3ddf8f2ea288653749514` |
 | 来源快照 | 17 份 |
@@ -26,23 +26,23 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| global | `google-models` · Google Gemini API 模型指南 | https://aistudio.google.com/docs/models?hl=en | 2026-12-13T00:49:49.040Z | 200 | `sha256:907479aca8acf021c71f33e13e35f320f8d0f063137be778f293aefda9eb059e` |
-| global | `google-pricing` · Google Gemini Developer API 定价 | https://aistudio.google.com/docs/pricing?hl=en | 2026-12-13T00:49:49.048Z | 200 | `sha256:67972ed3c51956a349d29d6b90467f875a23e776657930753cd12a8b93bf6602` |
-| global | `google-models-api` · Google models.list / models.get API 参考（实际清单需 API Key） | https://aistudio.google.com/api-reference/models?hl=en | 2026-12-13T00:49:49.202Z | 200 | `sha256:9efb7213f63a02378f58945817a2e283cc785e3cd0eeaf8af2ad39f7b8e7c570` |
-| global | `google-api-overview` · Google Gemini API 通用端点与能力概览 | https://aistudio.google.com/api-reference?hl=en | 2026-12-13T00:49:49.283Z | 200 | `sha256:5cdb333d464a5471100e01f322d49161e3175f6cd08ed28f923146bc89ae014d` |
-| global | `google-generate-content-api` · Google Gemini GenerateContent 工具配置与 API Schema | https://aistudio.google.com/api-reference/generate-content?hl=en | 2026-12-13T00:49:49.425Z | 200 | `sha256:9e562c385c25f981c4c7250c2ad6da0b59e4f66f8137bd85a7694e7a52075033` |
-| global | `google-batch` · Google Gemini API Batch 模式与计费说明 | https://aistudio.google.com/docs/batch-api | 2026-12-13T00:49:49.447Z | 200 | `sha256:695b76c63a185fca90eabbdfb80f5f3013b864b0d9b148d94ddd09820cd377f3` |
-| global | `google-batch-api-schema` · Google Gemini API Batch 请求与响应 Schema | https://aistudio.google.com/api-reference/batch-api?hl=en | 2026-12-13T00:49:49.624Z | 200 | `sha256:c052556d20e3100f5fc339bcac92c5e0c0ecc54886e48bc0653b8125caf166a4` |
-| global | `google-tools` · Google Gemini API 内置工具与能力说明 | https://aistudio.google.com/docs/tools?hl=en | 2026-12-13T00:49:49.572Z | 200 | `sha256:e6044a8466e8d3ec140acb104c78dc41846fea15006246f7ce6229edde142cca` |
-| global | `google-code-execution` · Google Gemini API Code execution 输入与结果格式 | https://aistudio.google.com/docs/code-execution | 2026-12-13T00:49:49.710Z | 200 | `sha256:798b04b7ea2c52ccdcdd7332e00a74eee9d68a8b02078fece5d3f2b8478e35c0` |
-| global | `google-google-search` · Google Gemini API Grounding with Google Search 输入与响应 | https://aistudio.google.com/docs/google-search?generate-content=true&amp;hl=en | 2026-12-13T00:49:49.705Z | 200 | `sha256:59b19a5ba2045c701bbdbe5cbbdc8c5aee8519deca80e581e92104377626ea09` |
-| global | `google-google-maps` · Google Gemini API Grounding with Google Maps 输入与响应 | https://aistudio.google.com/docs/maps-grounding?generate-content=true&amp;hl=en | 2026-12-13T00:49:49.818Z | 200 | `sha256:9b6f6e3fa65b40a54448910d35dfed1d4f402e38616fc403b19820538fcc099a` |
-| global | `google-url-context` · Google Gemini API URL Context 输入与响应 | https://aistudio.google.com/docs/url-context?generate-content=true&amp;hl=en | 2026-12-13T00:49:49.824Z | 200 | `sha256:ca3d84719ecaeb5e5b48b225f010b579774c821c1e7ad9b6485d13ec1c07b697` |
-| global | `google-openai-compatibility` · Google Gemini API OpenAI 兼容接口 | https://aistudio.google.com/docs/openai?hl=en | 2026-12-13T00:49:49.900Z | 200 | `sha256:962c950c19ad7771b42571e884f6fb0d9f11922dd9ee5413fc9afca2a3ea4142` |
-| global | `google-live-api` · Google Gemini API Live WebSocket 接口参考 | https://aistudio.google.com/api-reference/live | 2026-12-13T00:49:49.902Z | 200 | `sha256:ad338af871d92cc4bbedd1484eb86434fb4d25fabd5109a93d210fcf157cc972` |
-| global | `google-billing` · Google Gemini API Free/Paid 层级与付款方式 | https://aistudio.google.com/docs/billing?hl=en | 2026-12-13T00:49:49.994Z | 200 | `sha256:54c2cd87f4193aace4401b0d0c19d216047fc5fe09e9f63bb7018f94b7c85d4f` |
-| global | `google-consumer-plans-us` · Google Google One 美国 Google AI 订阅计划 | https://one.google.com/about/plans?hl=en_US | 2026-12-13T00:49:50.147Z | 200 | `sha256:200ca88bac53b415fb10e5ade3b17cc80a3ff5a7a174ce62064ba24c06cfdde2` |
-| global | `google-files-api` · Google Gemini API Files 与 File Search API | https://aistudio.google.com/docs/file-search?hl=en | 2026-12-13T00:49:50.266Z | 200 | `sha256:0117b1b5e8259533fbdb544dea65e222db1485016958bd9505bc4832150b5ad0` |
+| global | `google-models` · Google Gemini API 模型指南 | https://aistudio.google.com/docs/models?hl=en | 2026-12-13T10:47:03.795Z | 200 | `sha256:907479aca8acf021c71f33e13e35f320f8d0f063137be778f293aefda9eb059e` |
+| global | `google-pricing` · Google Gemini Developer API 定价 | https://aistudio.google.com/docs/pricing?hl=en | 2026-12-13T10:47:03.743Z | 200 | `sha256:67972ed3c51956a349d29d6b90467f875a23e776657930753cd12a8b93bf6602` |
+| global | `google-models-api` · Google models.list / models.get API 参考（实际清单需 API Key） | https://aistudio.google.com/api-reference/models?hl=en | 2026-12-13T10:47:03.913Z | 200 | `sha256:9efb7213f63a02378f58945817a2e283cc785e3cd0eeaf8af2ad39f7b8e7c570` |
+| global | `google-api-overview` · Google Gemini API 通用端点与能力概览 | https://aistudio.google.com/api-reference?hl=en | 2026-12-13T10:47:03.913Z | 200 | `sha256:5cdb333d464a5471100e01f322d49161e3175f6cd08ed28f923146bc89ae014d` |
+| global | `google-generate-content-api` · Google Gemini GenerateContent 工具配置与 API Schema | https://aistudio.google.com/api-reference/generate-content?hl=en | 2026-12-13T10:47:04.123Z | 200 | `sha256:9e562c385c25f981c4c7250c2ad6da0b59e4f66f8137bd85a7694e7a52075033` |
+| global | `google-batch` · Google Gemini API Batch 模式与计费说明 | https://aistudio.google.com/docs/batch-api | 2026-12-13T10:47:04.120Z | 200 | `sha256:695b76c63a185fca90eabbdfb80f5f3013b864b0d9b148d94ddd09820cd377f3` |
+| global | `google-batch-api-schema` · Google Gemini API Batch 请求与响应 Schema | https://aistudio.google.com/api-reference/batch-api?hl=en | 2026-12-13T10:47:04.239Z | 200 | `sha256:c052556d20e3100f5fc339bcac92c5e0c0ecc54886e48bc0653b8125caf166a4` |
+| global | `google-tools` · Google Gemini API 内置工具与能力说明 | https://aistudio.google.com/docs/tools?hl=en | 2026-12-13T10:47:04.242Z | 200 | `sha256:e6044a8466e8d3ec140acb104c78dc41846fea15006246f7ce6229edde142cca` |
+| global | `google-code-execution` · Google Gemini API Code execution 输入与结果格式 | https://aistudio.google.com/docs/code-execution | 2026-12-13T10:47:04.377Z | 200 | `sha256:798b04b7ea2c52ccdcdd7332e00a74eee9d68a8b02078fece5d3f2b8478e35c0` |
+| global | `google-google-search` · Google Gemini API Grounding with Google Search 输入与响应 | https://aistudio.google.com/docs/google-search?generate-content=true&amp;hl=en | 2026-12-13T10:47:04.368Z | 200 | `sha256:59b19a5ba2045c701bbdbe5cbbdc8c5aee8519deca80e581e92104377626ea09` |
+| global | `google-google-maps` · Google Gemini API Grounding with Google Maps 输入与响应 | https://aistudio.google.com/docs/maps-grounding?generate-content=true&amp;hl=en | 2026-12-13T10:47:04.492Z | 200 | `sha256:9b6f6e3fa65b40a54448910d35dfed1d4f402e38616fc403b19820538fcc099a` |
+| global | `google-url-context` · Google Gemini API URL Context 输入与响应 | https://aistudio.google.com/docs/url-context?generate-content=true&amp;hl=en | 2026-12-13T10:47:04.491Z | 200 | `sha256:ca3d84719ecaeb5e5b48b225f010b579774c821c1e7ad9b6485d13ec1c07b697` |
+| global | `google-openai-compatibility` · Google Gemini API OpenAI 兼容接口 | https://aistudio.google.com/docs/openai?hl=en | 2026-12-13T10:47:04.610Z | 200 | `sha256:962c950c19ad7771b42571e884f6fb0d9f11922dd9ee5413fc9afca2a3ea4142` |
+| global | `google-live-api` · Google Gemini API Live WebSocket 接口参考 | https://aistudio.google.com/api-reference/live | 2026-12-13T10:47:04.609Z | 200 | `sha256:ad338af871d92cc4bbedd1484eb86434fb4d25fabd5109a93d210fcf157cc972` |
+| global | `google-billing` · Google Gemini API Free/Paid 层级与付款方式 | https://aistudio.google.com/docs/billing?hl=en | 2026-12-13T10:47:04.705Z | 200 | `sha256:54c2cd87f4193aace4401b0d0c19d216047fc5fe09e9f63bb7018f94b7c85d4f` |
+| global | `google-consumer-plans-us` · Google Google One 美国 Google AI 订阅计划 | https://one.google.com/about/plans?hl=en_US | 2026-12-13T10:47:04.816Z | 200 | `sha256:5fadfc31594f2d7a45e891cb18858ff713a2b3423d4a795de405f1e57f5f5ef9` |
+| global | `google-files-api` · Google Gemini API Files 与 File Search API | https://aistudio.google.com/docs/file-search?hl=en | 2026-12-13T10:47:04.922Z | 200 | `sha256:0117b1b5e8259533fbdb544dea65e222db1485016958bd9505bc4832150b5ad0` |
 
 ## google 专属证据与核对说明
 
