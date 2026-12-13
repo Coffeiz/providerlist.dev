@@ -124,3 +124,23 @@ value = "0.014"
 metric = "output"
 unit = "per_1m_tokens"
 value = "0.382"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.113"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.014"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.382"

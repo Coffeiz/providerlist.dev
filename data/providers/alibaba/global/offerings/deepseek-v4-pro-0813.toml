@@ -93,3 +93,18 @@ value = "0.636"
 metric = "output"
 unit = "per_1m_tokens"
 value = "3.816"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.636"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "3.816"

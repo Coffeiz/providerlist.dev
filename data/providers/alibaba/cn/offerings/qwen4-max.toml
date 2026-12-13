@@ -102,3 +102,20 @@ metric = "output"
 context = ">0 & <=1000000"
 unit = "per_1m_tokens"
 value = "30"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "10"
+
+[[pricing.rates]]
+metric = "output"
+context = ">0 & <=1000000"
+unit = "per_1m_tokens"
+value = "30"

@@ -14,3 +14,13 @@ deployment = "国际"
 metric = "input"
 unit = "per_1m_tokens"
 value = "0.07"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.069"

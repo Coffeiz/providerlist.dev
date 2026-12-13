@@ -1,6 +1,10 @@
 [
+  "antdigital/ling-3.2-air",
   "decision-model",
   "glm-5.4",
+  "happywan",
+  "happywan-prime",
+  "happywan-prime-us",
   "kimi-k3.1-pro",
   "kimi-k3.1-pro-prime",
   "kling/kling-v4-image-generation",
@@ -12,6 +16,7 @@
   "pixverse/pixverse-v6-max-t2v",
   "qwen-audio-3.1-captioner",
   "qwen-audio-3.1-live",
+  "qwen-audio-3.1-understanding",
   "qwen4-35b-a3b",
   "qwen4-max",
   "stepfun/step-5",

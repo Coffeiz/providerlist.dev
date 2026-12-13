@@ -90,3 +90,18 @@ value = "1.458"
 metric = "output"
 unit = "per_1m_tokens"
 value = "72.917"
+
+[[pricing]]
+currency = "CNY"
+deployment = "全球"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.3"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "68"

@@ -7,9 +7,9 @@
 | Provider | `alibaba` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | cn / global |
-| 观察时间（UTC） | 2026-12-06T04:50:40.842Z |
-| 前一候选指纹 | `sha256:41f9b975a652addd5c1bf628103c3d17e5c75b033a90c54b9f280624cc760421` |
-| 本次候选指纹 | `sha256:41f9b975a652addd5c1bf628103c3d17e5c75b033a90c54b9f280624cc760421` |
+| 观察时间（UTC） | 2026-12-13T00:50:16.516Z |
+| 前一候选指纹 | `sha256:6b8cee8ab48ba864ad0c6033daf0fb24359360679366d7e87a15c817896bff97` |
+| 本次候选指纹 | `sha256:6b8cee8ab48ba864ad0c6033daf0fb24359360679366d7e87a15c817896bff97` |
 | 来源快照 | 30 份 |
 
 ## 变更摘要
@@ -1903,36 +1903,36 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| cn | `alibaba-model-pricing` · 阿里云百炼 模型调用价格与公开价格表 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-pricing.md | 2026-12-06T04:50:26.395Z | 200 | `sha256:2f1905f115d9acafcb11c948ed7406cd11f926b6baa428cfe8171564c561cb7f` |
-| global | `alibaba-global-model-pricing` · 阿里云百炼 国际模型调用价格与公开价格表 | https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/model-pricing.md | 2026-12-06T04:50:27.224Z | 200 | `sha256:4df430399163ff10281d31c4bb1231c0358a991ad19bc946f0616bbc90d20f6f` |
-| global | `alibaba-global-model-catalog` · 阿里云百炼 国际推荐模型与能力分类 | https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/models.md | 2026-12-06T04:50:28.116Z | 200 | `sha256:4b49ec8a5a9f7e6254eeda4be2b414b422bd1fbb3b87a4c71d8ee061d82c738e` |
-| global | `alibaba-global-api-base-url` · 阿里云百炼 国际按量 API Base URL 与区域端点 | https://www.alibabacloud.com/help/en/model-studio/base-url | 2026-12-06T04:50:30.181Z | 200 | `sha256:87968d2fdee5448534968940fc272e29f498d1695ad0332a7f66db38d11b4740` |
-| 未分市场 | `alibaba-openai-chat-api` · 阿里云百炼 OpenAI 兼容 Chat API 请求路径与区域 | https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions | 2026-12-06T04:50:31.065Z | 200 | `sha256:32915e9ea4f824f2bad0a08228cbb8ff5735a5557126d05192e202973f7c3c89` |
-| 未分市场 | `alibaba-openai-responses-api` · 阿里云百炼 OpenAI 兼容 Responses API 请求路径与区域 | https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-responses | 2026-12-06T04:50:33.197Z | 200 | `sha256:5dc4f515c891123c694ebb6b90c3cdb3c264ac72868871edee9a9944fbaf5bfc` |
-| 未分市场 | `alibaba-anthropic-messages-api` · 阿里云百炼 Anthropic 兼容 Messages API 请求路径与区域 | https://www.alibabacloud.com/help/en/model-studio/anthropic-api-messages | 2026-12-06T04:50:33.764Z | 200 | `sha256:f385d46d55dc84aac60e79cd5eb2c6d36a27e2064733fc8a506359da2fb75538` |
-| global | `alibaba-global-coding-plan` · 阿里云百炼 国际 Coding Plan 套餐、额度与适用范围 | https://www.alibabacloud.com/help/en/model-studio/coding-plan | 2026-12-06T04:50:33.767Z | 200 | `sha256:268c6509e4b785da255d3aa5a7f1425575f1c6a4a6a717980e0865a404389740` |
-| global | `alibaba-global-token-plan` · 阿里云百炼 国际 Token Plan 个人版、团队版及套餐价格 | https://www.alibabacloud.com/help/en/model-studio/token-plan-overview | 2026-12-06T04:50:34.253Z | 200 | `sha256:1f64c6a137597b8c5d6b208087ea1d798ac85d751993618e8d3851410dd184ab` |
-| cn | `alibaba-models-gallery` · 阿里云百炼 模型大全与能力分类 | https://docs.bailian.console.aliyun.com/zh/model-studio/models.md | 2026-12-06T04:50:35.754Z | 200 | `sha256:657afd8d77fe8bc8b97bab32162546d3e8819fdbc8d50f7e1b856cf563f02123` |
-| cn | `alibaba-model-list-text-generation` · 阿里云百炼 文本生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-text-generation.md | 2026-12-06T04:50:35.010Z | 200 | `sha256:74fa2cf81f0c4f9819402208d2b8d532adc86ad3bf2060c78b138342ee4fcfc9` |
-| cn | `alibaba-model-list-visual-understanding` · 阿里云百炼 视觉理解模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-visual-understanding.md | 2026-12-06T04:50:35.986Z | 200 | `sha256:4cd4dc5f84f396ba8fd0856209606d2019201c88d18b2629c5a4ee2cafa4e3ec` |
-| cn | `alibaba-model-list-omni` · 阿里云百炼 全模态模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-omni.md | 2026-12-06T04:50:36.064Z | 200 | `sha256:6409e026f69d1756fded5f881ff49c6646e3e24e1f00974806e2d01d4fa4b47a` |
-| cn | `alibaba-model-list-image-generation` · 阿里云百炼 图像生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-image-generation.md | 2026-12-06T04:50:36.366Z | 200 | `sha256:1fc8f29eb284860da48bfc009b5b6cf58b237f07153be3665b175ebf5ab67e20` |
-| cn | `alibaba-model-list-video-generation` · 阿里云百炼 视频生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-video-generation.md | 2026-12-06T04:50:36.372Z | 200 | `sha256:f40716b298905ef9e38f6e22d10bd5e609c494c9e50c43cff0cd6d8bf22111f3` |
-| cn | `alibaba-model-list-world-model` · 阿里云百炼 世界模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-world-model.md | 2026-12-06T04:50:36.623Z | 200 | `sha256:ad20013f28bc0b05533c2383e7b38e3ddce4e26fd3abca9ec2a6efc0392adb9e` |
-| cn | `alibaba-model-list-3d-generation` · 阿里云百炼 3D生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-3d-generation.md | 2026-12-06T04:50:36.730Z | 200 | `sha256:4196b15bf2cbf56094312ded96790f317d6600067dacba07b5d465a05a134316` |
-| cn | `alibaba-model-list-speech-synthesis` · 阿里云百炼 语音合成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-synthesis.md | 2026-12-06T04:50:37.042Z | 200 | `sha256:c3461ab3b9b00af1ef8217dd18369135269bc467313b2323abbb235df75d7f63` |
-| cn | `alibaba-model-list-audio-generation` · 阿里云百炼 音频生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-audio-generation.md | 2026-12-06T04:50:37.322Z | 200 | `sha256:419588bf29a12b1f96ec3cf30bee5f98783eb303b598bfc18da319371d62fac6` |
-| cn | `alibaba-model-list-speech-recognition` · 阿里云百炼 语音识别模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-recognition.md | 2026-12-06T04:50:37.716Z | 200 | `sha256:94a2fc60deb3e10c84a6c5773cc14c4fef0d317cec8a0d23a94c778404d38b7f` |
-| cn | `alibaba-model-list-speech-to-speech` · 阿里云百炼 语音转语音模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-to-speech.md | 2026-12-06T04:50:37.603Z | 200 | `sha256:b611c728ab37284ff06fdd98a4ffb179619c215231c50226106a2d01cd78a04d` |
-| cn | `alibaba-model-list-embedding-reranking` · 阿里云百炼 向量与重排序模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-embedding-reranking.md | 2026-12-06T04:50:38.075Z | 200 | `sha256:68abe7f9288c03d78a22a88cbf2aab72f6096042930ab99c9bc15bf3f974de02` |
-| cn | `alibaba-model-list-decision` · 阿里云百炼 决策模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-decision.md | 2026-12-06T04:50:38.049Z | 200 | `sha256:82f9f137d5753cf447f65a99e059f6811361921285bab5e5572fe23af0f69cf9` |
-| cn | `alibaba-service-model-catalog` · 阿里云百炼 服务支持模型列表分类索引 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-studio-model-list.md | 2026-12-06T04:50:38.375Z | 200 | `sha256:fba27b26afcbb77d303e56b488b246077521813233ea9798e6b589c485cc7f36` |
-| cn | `alibaba-api-compatibility` · 阿里云百炼 按量计费兼容协议与 Base URL | https://docs.bailian.console.aliyun.com/zh/model-studio/more-tools.md | 2026-12-06T04:50:38.664Z | 200 | `sha256:e41f8f1cfb09ce4649dd42523a35f086dbc4eb99e36f585ec3834955efcd018d` |
-| cn | `alibaba-coding-plan` · 阿里云百炼 Coding Plan 套餐与模型范围 | https://docs.bailian.console.aliyun.com/zh/model-studio/coding-plan.md | 2026-12-06T04:50:39.074Z | 200 | `sha256:e3c55fd515d99719a3176003c776d2b900de45941e8e6706baf5785bc4b03f32` |
-| cn | `alibaba-token-plan-personal` · 阿里云百炼 Token Plan 个人版套餐与计量说明 | https://docs.bailian.console.aliyun.com/zh/model-studio/token-plan-personal-overview.md | 2026-12-06T04:50:39.337Z | 200 | `sha256:f1fc853c3c9923fda1a7b25a3a74befdf024f617036eaea53214748ca9603660` |
-| cn | `alibaba-token-plan` · 阿里云百炼 Token Plan 套餐说明 | https://docs.bailian.console.aliyun.com/zh/model-studio/token-plan-overview.md | 2026-12-06T04:50:39.310Z | 200 | `sha256:3f3f1f5cd575f20dc271c4a4584691b69ada86223b1684e85c4c43777f2f1b1d` |
-| cn | `alibaba-token-plan-team` · 阿里云百炼 Token Plan 团队版席位与共享用量包定价 | https://help.aliyun.com/zh/model-studio/token-plan-team-overview | 2026-12-06T04:50:40.842Z | 200 | `sha256:e1e250a02ec64891a544102e103cf8dbd4fc4f46f522b82daf85464177bc059c` |
-| 未分市场 | `alibaba-token-plan-ui-copy` · 阿里云百炼 Token Plan 控制台中英文档位原文 | https://g.alicdn.com/bailian-fe/bailian-tokenplan/0.0.125/app-tokenplan/js/app-tokenplan.js | 2026-12-06T04:50:39.581Z | 200 | `sha256:2a9d513181786ac5661eac3acb0c88a8befd8b92ad56b85a4f3918bfcd838407` |
+| cn | `alibaba-model-pricing` · 阿里云百炼 模型调用价格与公开价格表 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-pricing.md | 2026-12-13T00:50:03.162Z | 200 | `sha256:b28e54433b12d0d893e32db29655c99b9c88b02b9bcffdf9f76ff26adc45f3f3` |
+| global | `alibaba-global-model-pricing` · 阿里云百炼 国际模型调用价格与公开价格表 | https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/model-pricing.md | 2026-12-13T00:50:05.181Z | 200 | `sha256:637a0e21d454ac5bf151c7c9e998571424e24d8862fee8fd1fa2f65fde679695` |
+| global | `alibaba-global-model-catalog` · 阿里云百炼 国际推荐模型与能力分类 | https://docs.modelstudio.console.alibabacloud.com/zh/model-studio/models.md | 2026-12-13T00:50:05.706Z | 200 | `sha256:4b6cf41240434cb1aa8e4d12e49881e8c8d6f917fc40e4966ccf02b32b113528` |
+| global | `alibaba-global-api-base-url` · 阿里云百炼 国际按量 API Base URL 与区域端点 | https://www.alibabacloud.com/help/en/model-studio/base-url | 2026-12-13T00:50:07.249Z | 200 | `sha256:c9685b3bd071949ba3622e1db12c1b8d986e2f4ccfebfd3ffa49f70fd551c68f` |
+| 未分市场 | `alibaba-openai-chat-api` · 阿里云百炼 OpenAI 兼容 Chat API 请求路径与区域 | https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-chat-completions | 2026-12-13T00:50:07.810Z | 200 | `sha256:b92c5eebbdfaafa09ce77e88e56542e2c483940f04506ccf4919adb1f7723fd1` |
+| 未分市场 | `alibaba-openai-responses-api` · 阿里云百炼 OpenAI 兼容 Responses API 请求路径与区域 | https://www.alibabacloud.com/help/en/model-studio/qwen-api-via-openai-responses | 2026-12-13T00:50:08.021Z | 200 | `sha256:4f38b51a03eeaa655f5ecc7d35e16487f408573564da4efd567242fd102958a2` |
+| 未分市场 | `alibaba-anthropic-messages-api` · 阿里云百炼 Anthropic 兼容 Messages API 请求路径与区域 | https://www.alibabacloud.com/help/en/model-studio/anthropic-api-messages | 2026-12-13T00:50:08.694Z | 200 | `sha256:afa090594d188c467a90fbe6490cccb095c26801369ef8c7158b0d2a08f079e2` |
+| global | `alibaba-global-coding-plan` · 阿里云百炼 国际 Coding Plan 套餐、额度与适用范围 | https://www.alibabacloud.com/help/en/model-studio/coding-plan | 2026-12-13T00:50:08.666Z | 200 | `sha256:7f39785a091a4e9497e4f6d6dc85c90500b6107ee9d3280f2f4d5287edc7a05f` |
+| global | `alibaba-global-token-plan` · 阿里云百炼 国际 Token Plan 个人版、团队版及套餐价格 | https://www.alibabacloud.com/help/en/model-studio/token-plan-overview | 2026-12-13T00:50:09.389Z | 200 | `sha256:6598808b0fa280c73a90ef9a2edb86dd911659cb8f5b5d4337b0480513a8cc98` |
+| cn | `alibaba-models-gallery` · 阿里云百炼 模型大全与能力分类 | https://docs.bailian.console.aliyun.com/zh/model-studio/models.md | 2026-12-13T00:50:09.931Z | 200 | `sha256:8174a58fc5571cfce892a7a0face0c404a5038d90b8cc84923589d99eb998fca` |
+| cn | `alibaba-model-list-text-generation` · 阿里云百炼 文本生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-text-generation.md | 2026-12-13T00:50:09.860Z | 200 | `sha256:e7f8f36779837fa7745187b5797ef38aafe191f9c6bff5f995c6d37d778b615b` |
+| cn | `alibaba-model-list-visual-understanding` · 阿里云百炼 视觉理解模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-visual-understanding.md | 2026-12-13T00:50:10.342Z | 200 | `sha256:4cd4dc5f84f396ba8fd0856209606d2019201c88d18b2629c5a4ee2cafa4e3ec` |
+| cn | `alibaba-model-list-omni` · 阿里云百炼 全模态模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-omni.md | 2026-12-13T00:50:10.255Z | 200 | `sha256:6409e026f69d1756fded5f881ff49c6646e3e24e1f00974806e2d01d4fa4b47a` |
+| cn | `alibaba-model-list-image-generation` · 阿里云百炼 图像生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-image-generation.md | 2026-12-13T00:50:10.740Z | 200 | `sha256:1fc8f29eb284860da48bfc009b5b6cf58b237f07153be3665b175ebf5ab67e20` |
+| cn | `alibaba-model-list-video-generation` · 阿里云百炼 视频生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-video-generation.md | 2026-12-13T00:50:11.319Z | 200 | `sha256:0a258b0b1d52a70f67213fd0543d12bb92dcb02ae9a6a37d8fae7f287f008335` |
+| cn | `alibaba-model-list-world-model` · 阿里云百炼 世界模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-world-model.md | 2026-12-13T00:50:11.639Z | 200 | `sha256:ad20013f28bc0b05533c2383e7b38e3ddce4e26fd3abca9ec2a6efc0392adb9e` |
+| cn | `alibaba-model-list-3d-generation` · 阿里云百炼 3D生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-3d-generation.md | 2026-12-13T00:50:11.649Z | 200 | `sha256:4196b15bf2cbf56094312ded96790f317d6600067dacba07b5d465a05a134316` |
+| cn | `alibaba-model-list-speech-synthesis` · 阿里云百炼 语音合成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-synthesis.md | 2026-12-13T00:50:12.020Z | 200 | `sha256:c3461ab3b9b00af1ef8217dd18369135269bc467313b2323abbb235df75d7f63` |
+| cn | `alibaba-model-list-audio-generation` · 阿里云百炼 音频生成模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-audio-generation.md | 2026-12-13T00:50:12.042Z | 200 | `sha256:419588bf29a12b1f96ec3cf30bee5f98783eb303b598bfc18da319371d62fac6` |
+| cn | `alibaba-model-list-speech-recognition` · 阿里云百炼 语音识别模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-recognition.md | 2026-12-13T00:50:12.432Z | 200 | `sha256:94a2fc60deb3e10c84a6c5773cc14c4fef0d317cec8a0d23a94c778404d38b7f` |
+| cn | `alibaba-model-list-speech-to-speech` · 阿里云百炼 语音转语音模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-speech-to-speech.md | 2026-12-13T00:50:12.385Z | 200 | `sha256:b611c728ab37284ff06fdd98a4ffb179619c215231c50226106a2d01cd78a04d` |
+| cn | `alibaba-model-list-embedding-reranking` · 阿里云百炼 向量与重排序模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-embedding-reranking.md | 2026-12-13T00:50:12.868Z | 200 | `sha256:68abe7f9288c03d78a22a88cbf2aab72f6096042930ab99c9bc15bf3f974de02` |
+| cn | `alibaba-model-list-decision` · 阿里云百炼 决策模型目录 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-list-decision.md | 2026-12-13T00:50:12.772Z | 200 | `sha256:82f9f137d5753cf447f65a99e059f6811361921285bab5e5572fe23af0f69cf9` |
+| cn | `alibaba-service-model-catalog` · 阿里云百炼 服务支持模型列表分类索引 | https://docs.bailian.console.aliyun.com/zh/model-studio/model-studio-model-list.md | 2026-12-13T00:50:13.206Z | 200 | `sha256:0329b1fd24b9933466b460fe8edcce936080dedf6c191ba483a327d6b6223818` |
+| cn | `alibaba-api-compatibility` · 阿里云百炼 按量计费兼容协议与 Base URL | https://docs.bailian.console.aliyun.com/zh/model-studio/more-tools.md | 2026-12-13T00:50:13.608Z | 200 | `sha256:e41f8f1cfb09ce4649dd42523a35f086dbc4eb99e36f585ec3834955efcd018d` |
+| cn | `alibaba-coding-plan` · 阿里云百炼 Coding Plan 套餐与模型范围 | https://docs.bailian.console.aliyun.com/zh/model-studio/coding-plan.md | 2026-12-13T00:50:14.211Z | 200 | `sha256:e3c55fd515d99719a3176003c776d2b900de45941e8e6706baf5785bc4b03f32` |
+| cn | `alibaba-token-plan-personal` · 阿里云百炼 Token Plan 个人版套餐与计量说明 | https://docs.bailian.console.aliyun.com/zh/model-studio/token-plan-personal-overview.md | 2026-12-13T00:50:14.530Z | 200 | `sha256:1a25ab4f1431bfb07144cd280d1a31f3378b42a6993d4bcd254be1f1444433c1` |
+| cn | `alibaba-token-plan` · 阿里云百炼 Token Plan 套餐说明 | https://docs.bailian.console.aliyun.com/zh/model-studio/token-plan-overview.md | 2026-12-13T00:50:14.935Z | 200 | `sha256:3f3f1f5cd575f20dc271c4a4584691b69ada86223b1684e85c4c43777f2f1b1d` |
+| cn | `alibaba-token-plan-team` · 阿里云百炼 Token Plan 团队版席位与共享用量包定价 | https://help.aliyun.com/zh/model-studio/token-plan-team-overview | 2026-12-13T00:50:16.516Z | 200 | `sha256:ca9d921f9431686fcb0645b5e7d151f569f26b6e9594bab158b18bc35c996977` |
+| 未分市场 | `alibaba-token-plan-ui-copy` · 阿里云百炼 Token Plan 控制台中英文档位原文 | https://g.alicdn.com/bailian-fe/bailian-tokenplan/0.0.125/app-tokenplan/js/app-tokenplan.js | 2026-12-13T00:50:15.130Z | 200 | `sha256:2a9d513181786ac5661eac3acb0c88a8befd8b92ad56b85a4f3918bfcd838407` |
 
 ## alibaba 专属证据与核对说明
 
@@ -1940,7 +1940,7 @@
 
 - Endpoint：12 个
 - 已关联模型的 Route：0 个
-- 与精确示例模型关联的 Token 价格规则：1133 条
+- 与精确示例模型关联的 Token 价格规则：1152 条
 - 待核对项：19 条
 
 #### 核对边界
@@ -1962,8 +1962,8 @@
 - 官方文档列出 us-east-1 Route，但没有在同一区域的代码示例中找到精确 model ID；保留为未关联模型的 Route 线索。
 - 官方文档列出 eu-central-1 Route，但没有在同一区域的代码示例中找到精确 model ID；保留为未关联模型的 Route 线索。
 - 官方文档列出 ap-northeast-1 Route，但没有在同一区域的代码示例中找到精确 model ID；保留为未关联模型的 Route 线索。
-- 价格来源有 15 条 Token 价格行未迁入领域 IR。未迁入原因是型号尚未进入当前 Offering、属于限时促销，或输入 Token 范围无法解析；这是采集/转换覆盖缺口，不表示缺少区域价格，也不要求补 Route。
-- 价格来源有 18 条 Token 价格行未迁入领域 IR。未迁入原因是型号尚未进入当前 Offering、属于限时促销，或输入 Token 范围无法解析；这是采集/转换覆盖缺口，不表示缺少区域价格，也不要求补 Route。
+- 价格来源有 20 条 Token 价格行未迁入领域 IR。未迁入原因是型号尚未进入当前 Offering、属于限时促销，或输入 Token 范围无法解析；这是采集/转换覆盖缺口，不表示缺少区域价格，也不要求补 Route。
+- 价格来源有 23 条 Token 价格行未迁入领域 IR。未迁入原因是型号尚未进入当前 Offering、属于限时促销，或输入 Token 范围无法解析；这是采集/转换覆盖缺口，不表示缺少区域价格，也不要求补 Route。
 - 套餐价格与 Credits 已按明确档位写入 PlanFact；购买资格、促销期限、额度使用限制及团队席位变更规则仍需核对。
 - 套餐价格与 Credits 已按明确档位写入 PlanFact；购买资格、促销期限、额度使用限制及团队席位变更规则仍需核对。
 - 套餐价格与 Credits 已按明确档位写入 PlanFact；购买资格、促销期限、额度使用限制及团队席位变更规则仍需核对。
