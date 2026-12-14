@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, ref, watch } from 'vue';
 import { KNOWN_MODEL_TYPES } from '@providerlist/schema/model-types';
+import { offeringAnchor } from '@providerlist/shared/pricing/links';
 import { isTokenUnit } from '@providerlist/shared/pricing';
 import CopyButton from '../../../components/CopyButton.vue';
 import InputModalityList from '../../../components/InputModalityList.vue';
@@ -38,8 +39,7 @@ const activeService = computed(() => props.service);
 const activeServiceId = computed(() => props.service.id);
 
 function offeringAnchorId(offeringId: string): string {
-  const codePoints = Array.from(offeringId, (character) => character.codePointAt(0)!.toString(16));
-  return `offering-${codePoints.join('-')}`;
+  return offeringAnchor(offeringId, activeServiceId.value);
 }
 
 /** Offering 价格作为一个整体记录。 */
@@ -86,7 +86,7 @@ watch(
 const visibleOfferings = computed<Offering[]>(() => {
   const offerings = activeService.value?.offerings ?? [];
   if (props.focusedOfferingAnchor) {
-    const target = offerings.find((offering) => offeringAnchorId(offering.id) === props.focusedOfferingAnchor);
+    const target = offerings.find((offering) => offeringAnchorId(offering.id) === props.focusedOfferingAnchor || offeringAnchor(offering.id) === props.focusedOfferingAnchor);
     if (target) return [target];
   }
   return offerings.filter((offering) => {

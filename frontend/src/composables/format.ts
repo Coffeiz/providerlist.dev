@@ -1,3 +1,5 @@
+import { displayPriceAmount, pricingGroupConditions } from '@providerlist/shared/pricing/display';
+export { displayPriceAmount, pricingGroupConditions };
 /**
  * 展示层格式化助手。
  *
@@ -18,7 +20,7 @@ import {
   unitLabel as upstreamUnitLabel,
 } from '@providerlist/shared/pricing/units';
 import { buildFxIndex, convertWithFx } from '@providerlist/shared/pricing/fx';
-import { compareDecimal, roundDecimal } from '@providerlist/shared/pricing/decimal';
+import { compareDecimal } from '@providerlist/shared/pricing/decimal';
 import { isTokenUnit } from '@providerlist/shared/pricing/units';
 import { serviceCapabilityLabel as upstreamServiceCapabilityLabel } from '@providerlist/shared/capabilities/service-capabilities';
 import { modelTypeLabel as upstreamModelTypeLabel } from '@providerlist/schema/model-types';
@@ -230,18 +232,6 @@ export function fxStatus(nativeCurrency?: string): FxStatus {
   };
 }
 
-/**
- * 金额展示最多四舍五入到三位小数，并去除尾随零；内部和源数据仍保留完整精度。
- * 小于半毫单位的正数显示为 `<0.001`，避免把非零价格误显示成免费。
- */
-export function displayPriceAmount(value: string): string {
-  const rounded = roundDecimal(value, 3);
-  if (compareDecimal(value, '0') > 0 && compareDecimal(rounded, '0') === 0) return '<0.001';
-  const [integer = '0', fraction = ''] = rounded.split('.');
-  const significantFraction = fraction.replace(/0+$/, '');
-  return significantFraction ? `${integer}.${significantFraction}` : integer;
-}
-
 /** 金额的完整界面显示：确认免费不带币种符号，其余金额最多保留三位或显示小额标记。 */
 export function formatCurrencyAmount(value: string, currency: string): string {
   if (compareDecimal(value, '0') === 0) return t('免费');
@@ -338,18 +328,6 @@ export function formatRule(
     conditional: hasCondition(rule.conditions) ? t('条件价格') : undefined,
     ...(reference ? { reference } : {}),
   };
-}
-
-/** Combine group-level deployment region with the remaining rule conditions for display. */
-export function pricingGroupConditions(group: {
-  readonly deployment?: string;
-  readonly region?: string;
-  readonly conditions?: readonly unknown[];
-}): unknown[] | undefined {
-  const conditions = [...(group.conditions ?? [])];
-  if (group.deployment) conditions.unshift({ field: 'deployment.scope', value: group.deployment });
-  if (group.region) conditions.unshift({ field: 'deployment.region', value: group.region });
-  return conditions.length ? conditions : undefined;
 }
 
 /** 规则是否带有实际生效的条件。 */

@@ -6,8 +6,7 @@
  * - 展示币种只影响**参考换算视图**；原币价永远同时显示，静态 JSON 的原价不变。
  * - 主题是纯视觉。
  *
- * 偏好存在 localStorage：刷新后保持，但**不写进 URL**——
- * URL 里放的是「看哪一页、看哪条供应」，不是「我偏好什么」。
+ * 语言使用规范路径。币种和主题保存在 localStorage。
  */
 
 import { reactive, watch } from 'vue';
@@ -96,7 +95,8 @@ export const prefs = reactive<{
   currency: DisplayCurrency;
   theme: ThemeMode;
 }>({
-  lang: pickLang(stored.lang),
+  lang: typeof location === 'undefined' || location.pathname === '/' ? pickLang(stored.lang)
+    : location.pathname.startsWith('/zh/') ? 'zh' : 'en',
   currency: pickCurrency(stored.currency),
   theme: pickTheme(stored.theme),
 });

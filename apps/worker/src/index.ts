@@ -1,3 +1,4 @@
+import { serveDocument } from './markdown.ts';
 import { handleAnalytics } from './analytics.ts';
 import { handleCustomQuery } from './custom-query.ts';
 
@@ -31,6 +32,7 @@ import { handleCustomQuery } from './custom-query.ts';
  */
 
 export interface Env {
+  readonly GEO_NEGOTIATE?: string;
   /** 静态资源绑定。 */
   readonly ASSETS: { fetch(request: Request): Promise<Response> };
   readonly ProviderList?: { writeDataPoint(point: { indexes: string[]; blobs: string[]; doubles: number[] }): void };
@@ -61,7 +63,7 @@ export default {
 
     if (!WORKER_FIRST_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))) {
       // 站点路由：交给静态资源，缺失时走 SPA fallback
-      return env.ASSETS.fetch(request);
+      return serveDocument(request, env);
     }
 
     if (url.pathname.startsWith('/api/')) {

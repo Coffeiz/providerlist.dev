@@ -185,7 +185,7 @@ const officialBadge = computed(() => describeOfficial(doc.value?.provider.offici
       <RouterLink to="/providers" class="pl-text-sm">← {{ t('服务商') }}</RouterLink>
     </nav>
 
-    <header class="pl-stack detail-header">
+    <header class="pl-stack detail-header" :data-market="activeServiceId">
       <div class="pl-row-between pl-wrap detail-header-top">
         <div class="pl-row detail-identity">
           <ProviderLogo :name="displayProviderName" :src="doc.provider.logo" size="detail" />
@@ -245,6 +245,7 @@ const officialBadge = computed(() => describeOfficial(doc.value?.provider.offici
             {{ t('官方文档') }}
             <AppIcon name="external" />
           </a>
+          <a v-if="activeServiceId" class="pl-button" :href="(prefs.lang === 'zh' ? '/zh' : '') + '/providers/' + route.params.providerId + '/' + activeServiceId + '.md'">Markdown</a>
           <CopyButton
             :value="providerJsonUrl" analytics-kind="api_url"
             :label="t('复制 JSON 地址')"
