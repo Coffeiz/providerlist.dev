@@ -1,6 +1,6 @@
 {
   "provider_id": "minimax",
-  "candidate_hash": "sha256:1a80e4d54e18ba17849b044f873786493b4372175f6fcc42a67cc792fc91d3a9",
+  "candidate_hash": "sha256:30c990fcf309b0a1f7c273f56e3f98f576c49cd803ec9270ede0b17f30f1c141",
   "semantic_facts": [
     {
       "market": "cn",
@@ -1269,6 +1269,57 @@
                   "amount_decimal": "0.30",
                   "source_header": "缓存读取  元/百万 tokens",
                   "source_value": "0.30"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "model_id": "MiniMax-M4-Highspeed",
+          "source_category": "语言模型",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "语言模型",
+              "headers": [
+                "模型",
+                "输入价格  元/百万 tokens",
+                "输出价格  元/百万 tokens",
+                "缓存读取  元/百万 tokens"
+              ],
+              "values": [
+                "MiniMax-M4-Highspeed",
+                "10.00",
+                "40.00",
+                "0.60"
+              ],
+              "currency_code": "CNY",
+              "currency_symbol": "元",
+              "currency_evidence": "以下价格均以人民币计价。",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "10.00",
+                  "source_header": "输入价格  元/百万 tokens",
+                  "source_value": "10.00"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "40.00",
+                  "source_header": "输出价格  元/百万 tokens",
+                  "source_value": "40.00"
+                },
+                {
+                  "metric": "cache_read",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.60",
+                  "source_header": "缓存读取  元/百万 tokens",
+                  "source_value": "0.60"
                 }
               ]
             }
@@ -3649,6 +3700,57 @@
           ]
         },
         {
+          "model_id": "MiniMax-M4-Highspeed",
+          "source_category": "LLM",
+          "source_listing": "available",
+          "pricing_rows": [
+            {
+              "section": "LLM",
+              "headers": [
+                "Model",
+                "Input $ / M tokens",
+                "Output $ / M tokens",
+                "Prompt caching Read $ / M tokens"
+              ],
+              "values": [
+                "MiniMax-M4-Highspeed",
+                "$1.60",
+                "$6.20",
+                "$0.10"
+              ],
+              "currency_code": "USD",
+              "currency_symbol": "$",
+              "currency_evidence": "All prices are in USD.",
+              "normalized_rates": [
+                {
+                  "metric": "input",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "1.60",
+                  "source_header": "Input $ / M tokens",
+                  "source_value": "$1.60"
+                },
+                {
+                  "metric": "output",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "6.20",
+                  "source_header": "Output $ / M tokens",
+                  "source_value": "$6.20"
+                },
+                {
+                  "metric": "cache_read",
+                  "unit": "per_1m_tokens",
+                  "quantity": 1,
+                  "amount_decimal": "0.10",
+                  "source_header": "Prompt caching Read $ / M tokens",
+                  "source_value": "$0.10"
+                }
+              ]
+            }
+          ]
+        },
+        {
           "model_id": "Music-2.0",
           "source_category": "LLM",
           "source_listing": "historical",
@@ -4052,5 +4154,5 @@
       ]
     }
   ],
-  "review_markdown_file": "2026-12-11.md"
+  "review_markdown_file": "2026-12-14.md"
 }
