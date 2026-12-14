@@ -101,3 +101,22 @@ test('站点路由交给静态资源（SPA fallback 正常）', async () => {
   assert.equal(response.status, 200);
   assert.match(response.headers.get('content-type') ?? '', /text\/html/);
 });
+
+test('Markdown links preserve the selected market, HEAD semantics and real 404s', async () => {
+  const env = { ASSETS: fakeAssets({ '/providers/demo/cn.md': '# Demo' }), GEO_NEGOTIATE: 'true' };
+  const get = (path: string, accept = '*/*', method = 'GET') =>
+    worker.fetch(new Request(URL_BASE + path, { method, headers: { accept } }), env);
+  const path = '/providers/demo/?service=cn';
+  const direct = await get('/providers/demo/cn.md');
+  assert.equal(direct.headers.get('X-Robots-Tag'), 'noindex');
+  assert.match(direct.headers.get('Link')!, /demo\/\?service=cn/);
+  assert.equal(await (await get('/providers/demo/cn.md', '*/*', 'HEAD')).text(), '');
+  assert.equal((await get('/missing.md')).status, 404);
+  for (const accept of ['*/*','text/markdown;q=0','text/html,text/markdown']) {
+    assert.match((await get(path, accept)).headers.get('Content-Type')!, /html/);
+    const response = await get(path, 'text/markdown');
+    assert.match(response.headers.get('Vary')!, /Accept/);
+    assert.match(response.headers.get('Content-Type')!, /text\/markdown/);
+    assert.equal(await response.text(), '# Demo');
+  }
+});

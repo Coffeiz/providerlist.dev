@@ -46,7 +46,7 @@ pnpm build:catalog
 pnpm dev:frontend
 ```
 
-修改数据后重新运行 `pnpm build:catalog`，否则开发服务器仍会读取旧的 `/v1` 数据。完整构建使用 `pnpm build`。
+修改数据后运行 `pnpm build:catalog`，再重启 `pnpm dev:frontend` 生成对应的 Markdown 和索引文件。完整构建使用 `pnpm build`。
 
 ## 4. 数据修改要点
 

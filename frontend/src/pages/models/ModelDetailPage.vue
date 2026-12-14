@@ -1,21 +1,24 @@
 <script setup lang="ts">
+import { offeringAnchor } from '@providerlist/shared/pricing/links';
 import { computed } from 'vue';
 import { RouterLink, useRoute } from 'vue-router';
 import { getModel, getProviderDocument, getProviders, getState } from '../../composables/catalog';
-import { accountMarketLabel, describeStatus, formatNumber, modelTypeLabel, providerDisplayName } from '../../composables/format';
+import { describeCondition, formatCurrencyAmount, formatCurrencyReference, fxStatus, metricLabel, pricingGroupConditions, unitLabel, accountMarketLabel, describeStatus, formatNumber, modelTypeLabel, providerDisplayName } from '../../composables/format';
 import StatusBadge from '../../components/StatusBadge.vue';
 import ProviderLogo from '../../components/ProviderLogo.vue';
 import DataUnavailable from '../../components/DataUnavailable.vue';
 import DataLoading from '../../components/DataLoading.vue';
 import { t } from '../../i18n';
-import type { OfferingStatus } from '../../types';
+import { prefs } from '../../composables/prefs';
+import type { OfferingStatus, PricingGroup } from '../../types';
 
 const route = useRoute();
 const state = getState();
 const modelRef = computed(() => `${String(route.params.developerId)}/${String(route.params.modelSlug)}`);
 const model = computed(() => getModel(modelRef.value));
+const fx = computed(() => fxStatus());
 const supply = computed(() => {
-  const rows: Array<{ providerId: string; providerName: string; logo?: string; market: string; modelId: string; status: OfferingStatus | undefined }> = [];
+  const rows: Array<{ providerId: string; providerName: string; logo?: string; market: string; modelId: string; pricing: readonly PricingGroup[]; anchor: string; status: OfferingStatus | undefined }> = [];
   for (const provider of getProviders()) {
     const doc = getProviderDocument(provider.id);
     if (!doc) continue;
@@ -28,7 +31,9 @@ const supply = computed(() => {
           ...(provider.logo ? { logo: provider.logo } : {}),
           market: service.id,
           modelId: offering.id,
-        status: offering.status,
+          pricing: offering.pricing ?? [],
+          anchor: offeringAnchor(offering.id, service.id),
+          status: offering.status,
         });
       }
     }
@@ -50,6 +55,7 @@ const supply = computed(() => {
             <span class="pl-result-count">{{ model.developer_name }} · {{ modelTypeLabel(model.type ?? 'unknown') }}</span>
           </div>
           <code class="pl-mono pl-text-secondary">{{ model.id }}</code>
+          <a class="pl-button" :href="(prefs.lang === 'zh' ? '/zh' : '') + '/models/' + model.id + '.md'">Markdown</a>
         </div>
         <p v-if="model.family" class="pl-text-sm pl-text-secondary">{{ t('模型系列') }} · {{ model.family }}</p>
       </header>
@@ -68,15 +74,33 @@ const supply = computed(() => {
 
       <section class="pl-card model-supply-card">
         <div class="pl-content-head"><div class="pl-content-title"><h2>{{ t('当前供应') }}</h2><span class="pl-result-count">{{ supply.length }} {{ t('项') }}</span></div></div>
+        <p v-if="supply.length && fx.kind === 'available'" class="pl-text-xs pl-text-secondary">{{ t('参考汇率来源：{source} · 数据日期 {date} · 非结算汇率', { source: fx.source, date: fx.date }) }}</p>
         <div v-if="supply.length" class="model-supply-list">
-          <article v-for="(item, index) in supply" :key="`${item.providerId}-${item.market}-${item.modelId}-${index}`" class="model-supply-row">
-            <RouterLink :to="`/providers/${item.providerId}?service=${item.market}`" class="model-supply-provider">
+          <article v-for="(item, index) in supply" :key="`${item.providerId}-${item.market}-${item.modelId}-${index}`" class="model-supply-row" :id="item.providerId + '-' + item.anchor">
+            <RouterLink :to="`/providers/${item.providerId}?service=${item.market}#${item.anchor}`" class="model-supply-provider">
               <ProviderLogo :name="item.providerName" :src="item.logo" size="inline" />
               <span>{{ item.providerName }}</span>
               <span class="pl-badge pl-badge-neutral">{{ accountMarketLabel(item.market) }}</span>
             </RouterLink>
             <code class="pl-mono">{{ item.modelId }}</code>
             <StatusBadge :label="describeStatus(item.status).label" :tone="describeStatus(item.status).tone" />
+            <div v-for="(group, groupIndex) in item.pricing" :key="groupIndex" class="model-rate-group">
+              <p class="pl-text-sm pl-text-secondary">{{ group.currency }} <template v-if="pricingGroupConditions(group)">· {{ describeCondition(pricingGroupConditions(group)) }}</template></p>
+              <table class="pl-table">
+                <tbody>
+                  <tr v-for="(rate, rateIndex) in group.rates" :key="rateIndex">
+                    <th scope="row">{{ metricLabel(rate.metric) }}</th>
+                    <td>{{ rate.context }} {{ rate.ttl ? 'TTL ' + rate.ttl : '' }}</td>
+                    <td>{{ formatCurrencyAmount(rate.value, group.currency) }} <small v-if="formatCurrencyReference(rate.value, group.currency).native" class="pl-text-secondary">≈ {{ formatCurrencyReference(rate.value, group.currency).primary }}</small> <s v-if="rate.list_value">{{ formatCurrencyAmount(rate.list_value, group.currency) }}</s></td>
+                    <td>{{ rate.quantity }} {{ unitLabel(rate.unit) }}</td>
+                  </tr>
+                  <tr v-for="metric in group.unsupported_metrics" :key="metric">
+                    <th scope="row">{{ metricLabel(metric) }}</th><td colspan="3">{{ t('不支持') }}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <span v-if="!item.pricing.length" class="pl-text-secondary">{{ t('未知') }}</span>
           </article>
         </div>
         <p v-else class="pl-text-sm pl-text-tertiary">{{ t('当前没有已记录的供应项。') }}</p>
@@ -98,6 +122,7 @@ const supply = computed(() => {
 .model-supply-list { display: grid; gap: var(--pl-space-sm); }
 .model-supply-row { display: grid; grid-template-columns: minmax(180px, 1fr) minmax(180px, 1.5fr) auto; align-items: center; gap: var(--pl-space-md); padding: var(--pl-space-md); border: 1px solid var(--pl-glass-border); border-radius: var(--pl-radius-md); }
 .model-supply-provider { display: flex; align-items: center; gap: var(--pl-space-sm); min-width: 0; }
+.model-rate-group { grid-column: 1 / -1; overflow-x: auto; }
 .model-supply-row > code { overflow-wrap: anywhere; }
 @media (max-width: 640px) { .model-supply-row { grid-template-columns: 1fr auto; } .model-supply-row > code { grid-column: 1 / -1; grid-row: 2; } }
 </style>

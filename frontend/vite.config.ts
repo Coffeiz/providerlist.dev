@@ -1,7 +1,10 @@
+import { execFile } from 'node:child_process';
+import { promisify } from 'node:util';
 import { cpSync, existsSync, readFileSync, rmSync } from 'node:fs';
 import { resolve, sep } from 'node:path';
 import { fileURLToPath, URL } from 'node:url';
 import { defineConfig } from 'vite';
+import { geoDocuments } from './geo-middleware.ts';
 import vue from '@vitejs/plugin-vue';
 import { handleCustomQuery } from '../apps/worker/src/custom-query.ts';
 
@@ -44,7 +47,12 @@ export default defineConfig({
     },
     {
       name: 'providerlist-catalog-dev',
-      configureServer(server) {
+      configurePreviewServer(server) {
+        server.middlewares.use(geoDocuments(siteDist));
+      },
+      async configureServer(server) {
+        await promisify(execFile)(process.execPath, [resolve(repoRoot, 'scripts/prerender-seo.mjs'), '--dev']);
+        server.middlewares.use(geoDocuments(resolve(repoRoot, 'frontend/node_modules/.cache/providerlist-geo')));
         server.middlewares.use(async (req, res, next) => {
           const requestUrl = new URL(req.url ?? '/', `http://${req.headers.host ?? 'localhost'}`);
           if (requestUrl.pathname !== '/v1/providerlist.json') {
