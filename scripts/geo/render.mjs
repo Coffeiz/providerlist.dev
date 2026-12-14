@@ -137,3 +137,16 @@ export function chunks(blocks, limit = 62 * 1024) {
   }
   return parts;
 }
+
+// JSON-quoted scalar strings are valid YAML and keep dates, IDs and titles unambiguous.
+export function frontmatter(fields) {
+  const lines = Object.entries(fields)
+    .filter(([, value]) => value !== undefined)
+    .map(([key, value]) => {
+      const scalar = JSON.stringify(value).replace(/[\u007f-\u009f\u2028\u2029]/gu, (char) =>
+        '\\u' + char.charCodeAt(0).toString(16).padStart(4, '0'),
+      );
+      return key + ': ' + scalar;
+    });
+  return ['---', ...lines, '---', ''].join('\n');
+}

@@ -1,6 +1,6 @@
 # PRD-GEO-1：生成式搜索与页面引用
 
-> 状态：🟡 已完成本地构建与预览验证。生产发布、边缘缓存隔离和引用效果待验收。
+> 状态：🟡 16/17 项已验收。发布采用 Markdown 直链，GEO1-016 待上线后完成首个 28 天观测窗口。
 >
 > 创建：2026-12-14
 >
@@ -20,7 +20,7 @@
 | 多语言 | ✅ 本地通过 | 英文沿用原路径，中文使用 `/zh/`。HTML 与 Markdown 双语生成。 |
 | 抓取与引用 | 🔲 上线后验证 | 缺少边缘日志、搜索后台与引用基线，暂不能评估生产效果。 |
 
-本地隔离预览交替请求 HTML 与 Markdown，验证了同权重、q=0、市场参数、Vary 和 no-store。生产默认仅开直链。发布演练与回退流程见[运维指南](../guides/operations_cn.md)。
+上线前基线和回退结果见第 4.3 节。候选版默认仅提供 Markdown 直链。发布演练与回退流程见[运维指南](../guides/operations_cn.md)。
 
 ## 1. 背景与目标
 
@@ -69,6 +69,17 @@ Standard processing · USD per 1M tokens · input ≤ 100,000 tokens
 ### FR-GEO1-03：每个公开内容页有静态 Markdown
 
 规范 HTML 地址去掉结尾斜杠后追加 `.md`。每个文件首段给出标题、绝对原文链接、数据版本和内容范围。目录只列摘要与下级链接，详情保留事实与来源。链接使用可直接访问的绝对 HTTPS 地址。
+
+每份生成的 `.md` 都以 YAML frontmatter 开头，正文保留可读标题、原文和版本。构建时自动填写，贡献者无需维护。
+
+| 字段 | 含义 |
+|---|---|
+| `title`、`lang` | 正文标题和语言（`en` 或 `zh-CN`） |
+| `canonical`、`url` | HTML 原文和当前 Markdown 文件的绝对地址。市场原文保留 `service` 参数 |
+| `data_version`、`generated_at` | 同版目录的数据版本和生成时间 |
+| `updated_at` | 内容变更时间，无可靠记录时省略 |
+| `parts` | 分片总数，仅分片目录及其分片提供 |
+| `part`、`index_url` | 从 1 开始的序号和 Markdown 目录地址，仅分片提供 |
 
 | HTML | Markdown | 内容 |
 |---|---|---|
@@ -185,7 +196,59 @@ Standard processing · USD per 1M tokens · input ≤ 100,000 tokens
 
 第三方搜索表现不作为发布门槛。若抓取正常但引用错误，优先排查市场、计费条件、版本和锚点。若引用正确但覆盖低，根据实际问题补充独有比较内容。
 
-### 4.3 外部依据
+### 4.3 上线前基线与演练记录
+
+2026-12-14 08:09（北京时间）从本机访问生产域名。公开清单的数据版本为 `20261213.152098`。本次只测普通 HTTP 请求，没有模拟搜索爬虫。
+
+| 检查项 | 上线前观察 | 上线后复测标准 |
+|---|---|---|
+| `/robots.txt`、`/sitemap.xml` | 均为 200，允许通用抓取，地图中有 816 个地址 | 解析地图并对照当次构建，排除 Markdown 和查询参数页 |
+| `/providers/openai/`、`/models/openai/gpt-6-3-astra/` | 均为 200 HTML | 原始正文可读，含同版市场、费率和计费条件 |
+| `/models/openai/gpt-6-3-astra.md`、`/llms.txt` | 均返回同一份 892 字节的 HTML，两个入口均无效 | 分别为 Markdown 和纯文本，校验标题、版本及目录链接 |
+| `www.providerlist.dev/providers` | 301 至裸域同路径 | 保留永久跳转 |
+| Googlebot、Bingbot、OAI-SearchBot | 无已验证的边缘请求记录可供统计 | 分来源记录请求总数、成功数、403、429、5xx 与挑战次数 |
+| Google Search Console、Bing Webmaster Tools、站内引荐统计 | 本次无可用报表，曝光、引用、访问量均记为不可观测 | 分平台、语言和页面类型对照同长度窗口 |
+
+**回退演练。** 用 `20421d20` 和 `3544e42e` 分别构建独立发布目录，在同一回环地址依次启动各版本的 Wrangler 和静态资源。每次都校验 `/v1/manifest.json` 与模型 HTML 的响应字节和对应构建一致。
+
+| 步骤 | 核验结果 |
+|---|---|
+| 旧版 → 候选版 | GPT-6.3 Astra 的 `.md` 从 HTML 回退页变为 Markdown。中英文详情、大目录分片和 HEAD 可读，缺失的分片和 JSON 均为 404。 |
+| 候选版 → 隔离协商预览 | 在模型页、阿里云中国市场页和中文国际市场页各发 7 次请求。HTML → Markdown → Markdown → HTML、通配符、零权重和同权重共 21 次全部符合预期，市场匹配，均有 `Vary: Accept` 与 `private, no-store`。 |
+| 关闭协商 → 恢复旧版 | 关闭后普通页面即使收到 Markdown 偏好仍返回 HTML，直链保持可用。回退后旧版 HTML 逐字节一致，旧版不再提供新文档。 |
+
+本地预览没有经过生产 CDN，无法验证真实边缘缓存隔离。按 GEO1-017 的保守方案，发布时保持显式直链模式。若后续开启协商，须先在独立边缘预览中重复上述测试，确认同一节点和相同 URL 在两种访问顺序下均无串页。
+
+### 4.4 首个观测窗口
+
+以新版生产域名首次通过上表复测的日期为第 1 天。上线前 28 天与上线后 28 天分开统计。缺少历史数据时保留实际起始日，不能把本次单点检查当作历史均值。每周在相同联网设置下按下表各测一次，每个平台每种语言每个完整窗口计划 48 次。题目不指定引用来源。
+
+| 编号 | 中文 | English |
+|---|---|---|
+| P1 | GPT-6.3 Astra 标准服务的长短上下文输入价分别是多少？ | What are GPT-6.3 Astra’s short and long context input rates on the standard tier? |
+| P2 | GPT-6.2 Astra 和 GPT-6.3 Astra 同档输出价相差多少？ | How do GPT-6.2 Astra and GPT-6.3 Astra output rates differ at the same tier? |
+| C1 | Claude Sonnet 5.5 不同缓存写入时长各收费多少？ | What does each cache write duration cost for Claude Sonnet 5.5? |
+| C2 | GPT-6.3 Astra 读取缓存和写入缓存如何计费？ | How are cache reads and writes priced for GPT-6.3 Astra? |
+| M1 | 阿里云百炼中国站和国际站的 API 地址分别是什么？ | Which API endpoints serve Alibaba Cloud Bailian in China and globally? |
+| M2 | MiniMax 中国站和国际站的套餐分别用什么币种？ | Which currencies are used for MiniMax subscriptions in China and globally? |
+| L1 | GPT-6.3 Astra 的上下文和最大输出各是多少？ | What are the context and output limits of GPT-6.3 Astra? |
+| L2 | Claude Sonnet 5.5 支持哪些输入和输出模态？ | Which input and output modalities does Claude Sonnet 5.5 support? |
+| S1 | OpenAI 目前提供哪些 Astra 版本，调用 ID 分别是什么？ | Which Astra versions does OpenAI currently offer and what are their API IDs? |
+| S2 | 哪些服务商提供 Claude Sonnet 5.5，分别在哪些市场？ | Which providers offer Claude Sonnet 5.5 and in which markets? |
+| B1 | MiniMax 中国站 Go 套餐的月费和优惠条件是什么？ | What is the monthly price of MiniMax Go in China and what promotions apply? |
+| B2 | ChatGPT Plus 和 Go 的月费分别是多少？ | What are the monthly prices of ChatGPT Plus and Go? |
+
+只核对发布时有依据的事实。未声明的事实记为无法核实，不推断为免费。记录问题编号、日期、平台、语言、发布版本、页面类型、新旧页面、完成或失败、是否引用、可核实事实数、正确事实数及错误类别。仅保存合成题编号和聚合结果。
+
+| 平台 | 语言 | 完成 / 失败 | 引用 / 完成 | 正确 / 可核实 | 错误及可比基线 |
+|---|---|---|---|---|---|
+| Google AI 搜索 | 中文、英文分别记录 | 未开展 | 无样本 | 无样本 | 暂无历史样本 |
+| Bing Copilot | 中文、英文分别记录 | 未开展 | 无样本 | 无样本 | 暂无历史样本 |
+| ChatGPT 搜索 | 中文、英文分别记录 | 未开展 | 无样本 | 无样本 | 暂无历史样本 |
+
+上线前尚未启动首个发布后窗口。到期按平台、语言拆行，列出实际分子和分母、失败数及错价、错市场、错单位、漏条件和过时引用。只有同平台、同语言、同题和同设置的观测才参与前后比较。
+
+### 4.5 外部依据
 
 普通 HTML 的文字可见性和内容质量优先。Markdown 与目录用于直接读取，搜索产品对其支持程度各异。[Google 生成式搜索指南](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide) · [llms.txt 提案](https://llmstxt.org/)
 
@@ -211,7 +274,7 @@ Standard processing · USD per 1M tokens · input ≤ 100,000 tokens
 - [x] `GEO1-001` 数据层统一页面事实。验收为多市场、多档位和未知值样例逐项匹配同版目录。
 - [x] `GEO1-002` 预渲染补全价格与规格。验收为禁用脚本可读取全部条件，启用脚本无闪屏且锚点有效。
 - [x] `GEO1-003` 发布层补齐来源与时间。验收为调价影响关联页，空构建不改变事实日期。
-- [ ] `GEO1-004` 运维核验搜索访问并记录基线。验收为各来源有抓取结果或明确标出观测缺口。
+- [x] `GEO1-004` 运维核验搜索访问并记录基线。验收为各来源有抓取结果或明确标出观测缺口。
 
 ### Phase 2：逐页 Markdown（P0）
 
@@ -220,7 +283,7 @@ Standard processing · USD per 1M tokens · input ≤ 100,000 tokens
 - [x] `GEO1-007` 发布层生成机器发现入口。验收为 alternate、原文链接与 llms.txt 可互相导航，站点地图仅含规范 HTML。
 - [x] `GEO1-008` 边缘层保障文件直读。验收为 GET、HEAD、缺失路径和版本切换符合访问表。
 - [x] `GEO1-009` CI 校验最终发布目录。验收为漏价、断链、路径冲突及私有字段样例均能阻断发布。
-- [ ] `GEO1-010` 运维完成首版发布演练。验收为中英文运维说明与预览环境的发布、回退实测一致。
+- [x] `GEO1-010` 运维完成首版发布演练。验收为中英文运维说明与预览环境的发布、回退实测一致。
 
 ### Phase 3：双语与比较（P1）
 
@@ -232,5 +295,5 @@ Standard processing · USD per 1M tokens · input ≤ 100,000 tokens
 
 ### Phase 4：效果复盘与按需扩展（P2）
 
-- [ ] `GEO1-016` 产品侧完成首个观测窗口复盘。验收为按平台和语言列出样本量、引用率、错误及可比基线。
-- [ ] `GEO1-017` 边缘层评估并灰度内容协商。验收为双向缓存测试通过。无法隔离时记录验证结论并保持直链模式。
+- [ ] `GEO1-016` 产品侧完成首个观测窗口复盘。验收为按平台和语言列出样本量、引用率、错误及可比基线。题单及记录格式见第 4.4 节。
+- [x] `GEO1-017` 边缘层评估并灰度内容协商。验收为双向缓存测试通过。无法隔离时记录验证结论并保持直链模式。

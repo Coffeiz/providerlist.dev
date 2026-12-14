@@ -1,7 +1,7 @@
-import { assertPublic, assertRate } from './geo/verify.mjs';
+import { assertPublic, assertRate, checkFrontmatter } from './geo/verify.mjs';
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { chunks, link, rates, segment, table } from './geo/render.mjs';
+import { chunks, link, rates, segment, table, frontmatter } from './geo/render.mjs';
 
 test('Prices retain cash precision, TTLs, market conditions and unknown/free distinctions', () => {
   const t = (en) => en;
@@ -49,4 +49,20 @@ test('Public documents escape raw markup and reject unsafe paths and links', () 
 test('Release gates reject leaked evidence and incomplete rate groups', () => {
   assert.throws(() => assertPublic('review_items', 'demo.md'), /Private data/);
   assert.throws(() => assertRate('TTL 5min', 'TTL 5min\nTTL 1h', 'demo'), /Missing rate/);
+});
+
+test('Markdown metadata preserves quoted titles and cannot inject YAML keys or delimiters', () => {
+  const title = 'Demo: "测试" #1';
+  const catalog = { data_version: '001', generated_at: '2026-12-14T00:00:00Z' };
+  const canonical = 'https://providerlist.dev/models/';
+  const fields = { title, lang: 'en', canonical, url: 'https://providerlist.dev/models.md', ...catalog };
+  const body = '# ' + title + '\n\n[Original](' + canonical + ')\n\n001';
+  const text = frontmatter({ ...fields, updated_at: undefined }) + '\n' + body;
+  const parsed = checkFrontmatter(text, 'models.md', catalog);
+  assert.deepEqual({ ...parsed.fields }, fields);
+  assert.equal(parsed.body, body);
+  assert.equal(frontmatter({ title: 'a\n---\nkey: b\u2028' }).split('\n').length, 4);
+  assert.throws(() => checkFrontmatter(body, 'models.md', catalog), /Missing frontmatter/);
+  assert.throws(() => checkFrontmatter(text, 'zh/models.md', catalog), /Mismatched frontmatter/);
+  assert.throws(() => checkFrontmatter(text, 'models.md', { ...catalog, data_version: '002' }), /Mismatched/);
 });

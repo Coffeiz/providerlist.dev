@@ -2,7 +2,7 @@ import { gitFileTimestamps } from '../pipeline/src/compile/git-timestamps.ts';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { pagesFor } from './geo/pages.mjs';
-import { chunks, combine, escapeHtml as esc, origin, link, paragraph } from './geo/render.mjs';
+import { chunks, combine, escapeHtml as esc, origin, link, paragraph, frontmatter } from './geo/render.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
 const dev = process.argv.includes('--dev');
@@ -109,14 +109,31 @@ for (const prefix of ['', '/zh']) {
         .filter(Boolean)
         .join(' · '),
     );
+    const title = page.title.replace(/[\r\n<>]/g, ' ');
     const header = [
-      '# ' + page.title.replace(/[\r\n<>]/g, ' '),
+      '# ' + title,
       link(prefix ? '原文' : 'Original', canonical).md,
       info.md,
     ].join('\n\n');
     const document = combine(page.blocks);
     const blocks = page.summary ? page.blocks.filter((block) => !block.detailOnly) : page.blocks;
     const parts = chunks(blocks);
+    const indexPath = page.path + '.md';
+    const markdown = (name, body, part) => {
+      const metadata = frontmatter({
+        title,
+        lang: prefix ? 'zh-CN' : 'en',
+        canonical,
+        url: origin + name,
+        data_version: version,
+        generated_at: published,
+        updated_at: date || undefined,
+        parts: parts.length > 1 ? parts.length : undefined,
+        part,
+        index_url: part ? origin + indexPath : undefined,
+      });
+      return metadata + '\n' + header + '\n\n' + body + '\n';
+    };
     let body = combine(blocks).md;
     if (parts.length > 1) {
       const links = [];
@@ -125,16 +142,15 @@ for (const prefix of ['', '/zh']) {
         const name = page.path + '/part-' + (index + 1) + '.md';
         const range = `${start}–${start + part.length - 1} / ${blocks.length}`;
         const text = combine(part).md;
-        links.push(link(range + ' · ' + Buffer.byteLength(text) + ' B', name).md);
-        await write(
-          name,
-          [header, range, link(prefix ? '目录' : 'Index', page.path + '.md').md, text].join('\n\n'),
-        );
+        const contents = [range, link(prefix ? '目录' : 'Index', indexPath).md, text].join('\n\n');
+        const file = markdown(name, contents, index + 1);
+        links.push(link(range + ' · ' + Buffer.byteLength(file) + ' B', name).md);
+        await write(name, file);
         start += part.length;
       }
       body = links.join('\n\n');
     }
-    await write(page.path + '.md', header + '\n\n' + body + '\n');
+    await write(indexPath, markdown(indexPath, body));
     if (!page.canonical) {
       if (!dev || page.standalone) await write(page.path + '/index.html', html(page, prefix, canonical, info.html + document.html));
       urls.push(`<url><loc>${esc(canonical)}</loc>${date ? '<lastmod>' + date + '</lastmod>' : ''}</url>`);

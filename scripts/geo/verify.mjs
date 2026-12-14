@@ -16,6 +16,31 @@ export function assertRate(section, price, id) {
   if (!section?.includes(price)) throw Error('Missing rate for ' + id);
 }
 
+// Read only the flat, JSON-quoted YAML subset emitted by the renderer.
+export function checkFrontmatter(text, file, catalog) {
+  const match = /^---\n([\s\S]*?)\n---\n\n/.exec(text);
+  if (!match) throw Error('Missing frontmatter: ' + file);
+  const fields = Object.create(null);
+  for (const line of match[1].split('\n')) {
+    const pair = /^([a-z_]+): (.+)$/.exec(line);
+    if (!pair || pair[1] in fields) throw Error('Invalid frontmatter: ' + file);
+    fields[pair[1]] = JSON.parse(pair[2]);
+  }
+  const body = text.slice(match[0].length);
+  const lang = file.startsWith('zh/') ? 'zh-CN' : 'en';
+  const label = lang === 'en' ? 'Original' : '原文';
+  if (
+    fields.lang !== lang ||
+    fields.url !== origin + '/' + file ||
+    !fields.title || !fields.canonical?.startsWith(origin + '/') ||
+    !body.startsWith('# ' + fields.title + '\n\n[' + label + '](' + fields.canonical + ')\n\n') ||
+    fields.data_version !== catalog.data_version ||
+    fields.generated_at !== catalog.generated_at ||
+    (fields.updated_at !== undefined && !body.includes(fields.updated_at))
+  ) throw Error('Mismatched frontmatter: ' + file);
+  return { fields, body };
+}
+
 export async function verifyGeo(root) {
   const read = (path) => readFile(join(root, path), 'utf8');
   const dataset = async (name) => JSON.parse(await read('assets/datasets/' + name + '.json'));
@@ -25,11 +50,13 @@ export async function verifyGeo(root) {
   const catalog = await dataset('catalog-current');
   const models = await dataset('models');
   const documents = new Map();
+  const metadata = new Map();
   for (const file of files) {
     if (!file.endsWith('.md') && file !== 'llms.txt') continue;
-    const body = await read(file);
-    if (file !== 'llms.txt' && !body.includes(catalog.data_version)) throw Error('Mixed versions: ' + file);
-    assertPublic(body, file);
+    const text = await read(file);
+    assertPublic(text, file);
+    const { fields, body } = file === 'llms.txt' ? { body: text } : checkFrontmatter(text, file, catalog);
+    if (fields) metadata.set(file, fields);
     for (const [, href] of body.matchAll(/\]\((https:\/\/providerlist\.dev\/[^)\s]*)\)/g)) {
       const path = new URL(href).pathname.slice(1);
       if (!files.has(path.endsWith('/') ? path + 'index.html' : path))
@@ -40,10 +67,17 @@ export async function verifyGeo(root) {
   const parts = new Set();
   for (const [file, body] of documents) {
     const targets = [...body.matchAll(/\]\((https:\/\/providerlist\.dev\/[^)\s]+\/part-\d+\.md)\)/g)];
+    const index = metadata.get(file);
+    if (!/\/part-\d+\.md$/.test(file) && index?.parts !== (targets.length || undefined))
+      throw Error('Invalid part count ' + file);
     for (const [i, [, url]] of targets.entries()) {
       const expected = file.slice(0, -3) + '/part-' + (i + 1) + '.md';
       if (url !== origin + '/' + expected || parts.has(expected))
         throw Error('Invalid part sequence ' + file);
+      const part = metadata.get(expected);
+      if (part?.part !== i + 1 || part.parts !== targets.length || part.index_url !== index.url ||
+          part.canonical !== index.canonical || part.title !== index.title)
+        throw Error('Invalid part metadata ' + expected);
       parts.add(expected);
     }
   }
