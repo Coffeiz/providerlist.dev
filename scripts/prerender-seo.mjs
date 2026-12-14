@@ -5,10 +5,12 @@ import { pagesFor } from './geo/pages.mjs';
 import { chunks, combine, escapeHtml as esc, origin, link, paragraph } from './geo/render.mjs';
 
 const root = path.resolve(import.meta.dirname, '..');
-const out = path.join(root, 'frontend/dist');
+const dev = process.argv.includes('--dev');
+const out = path.join(root, dev ? 'frontend/node_modules/.cache/providerlist-geo' : 'frontend/dist');
+if (dev) await fs.rm(out, { recursive: true, force: true });
 const read = async (file) => JSON.parse(await fs.readFile(path.join(root, file), 'utf8'));
 const dataset = (file) => read('dist/assets/datasets/' + file + '.json');
-const template = await fs.readFile(path.join(out, 'index.html'), 'utf8');
+const template = await fs.readFile(path.join(dev ? path.join(root, 'frontend') : out, 'index.html'), 'utf8');
 const { models } = await dataset('models');
 const { data_version: version, generated_at: published } = await dataset('catalog-current');
 const { providers: index } = await dataset('providers');
@@ -76,6 +78,10 @@ function html(page, prefix, canonical, content) {
     .replace('</head>', () => meta.join('\n') + '</head>');
   if (page.standalone) {
     result = result.replace(/<script type="module"[^>]*><\/script>/g, '');
+    if (dev) {
+      const css = ['tokens', 'base', 'components', 'text'].map(name => `<link rel="stylesheet" href="/src/styles/${name}.css">`);
+      result = result.replace('</head>', css.join('') + '</head>');
+    }
     return result.replace('<div id="app"></div>', () => main);
   }
   return result.replace(
@@ -130,7 +136,7 @@ for (const prefix of ['', '/zh']) {
     }
     await write(page.path + '.md', header + '\n\n' + body + '\n');
     if (!page.canonical) {
-      await write(page.path + '/index.html', html(page, prefix, canonical, info.html + document.html));
+      if (!dev || page.standalone) await write(page.path + '/index.html', html(page, prefix, canonical, info.html + document.html));
       urls.push(`<url><loc>${esc(canonical)}</loc>${date ? '<lastmod>' + date + '</lastmod>' : ''}</url>`);
     }
   }

@@ -46,7 +46,7 @@ To preview the site locally:
 pnpm dev:frontend
 ```
 
-After changing data, run `pnpm build:catalog` again; otherwise the dev server will continue to use the previous `/v1` data. Use `pnpm build` for a full build.
+After changing data, run `pnpm build:catalog` and restart `pnpm dev:frontend` to regenerate Markdown and discovery files. Use `pnpm build` for a full build.
 
 ## 4. Data guidelines
 
