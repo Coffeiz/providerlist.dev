@@ -1,6 +1,7 @@
 [
   "antdigital/ling-3.2-air",
   "decision-model",
+  "deepseek-v4.1-flash-1214",
   "glm-5.4",
   "happywan",
   "happywan-prime",
@@ -14,6 +15,9 @@
   "MiniMax/MiniMax-M4",
   "pixverse/pixverse-v6-max-it2v",
   "pixverse/pixverse-v6-max-t2v",
+  "pixverse/pixverse-v7-it2v",
+  "pixverse/pixverse-v7-r2v",
+  "pixverse/pixverse-v7-t2v",
   "qwen-audio-3.1-captioner",
   "qwen-audio-3.1-live",
   "qwen-audio-3.1-understanding",
