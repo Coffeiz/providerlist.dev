@@ -129,7 +129,7 @@ documentation = "https://api-docs.deepseek.com/zh-cn/guides/search/"
 name = "query"
 kind = "text"
 required = true
-description = "搜索词，1～128 个 Unicode 字符，不能全为空白，支持下方列出的搜索语法。"
+description = "搜索词，1～10000 个 Unicode 字符，不能全为空白，支持下方列出的搜索语法。"
 
 [[capabilities.output]]
 kind = "structured"

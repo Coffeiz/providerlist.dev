@@ -141,7 +141,7 @@ documentation = "https://api-docs.deepseek.com/guides/search/"
 name = "query"
 kind = "text"
 required = true
-description = "The search query must contain 1 to 128 Unicode characters, cannot be all whitespace, and supports the query operators listed below."
+description = "The search query must contain 1 to 10000 Unicode characters, cannot be all whitespace, and supports the query operators listed below."
 
 [[capabilities.output]]
 kind = "structured"
