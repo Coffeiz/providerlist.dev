@@ -36,7 +36,6 @@
 | 新增 | /plans | — | <code>[]</code>  | 未关联本轮字段证据 |
 | 新增 | /provider/sources | — | <code>[<br>  "deepseek-pricing",<br>  "deepseek-models-api",<br>  "deepseek-chat-api",<br>  "deepseek-responses-api",<br>  "deepseek-anthropic-api",<br>  "deepseek-search-pricing",<br>  "deepseek-cn-pricing",<br>  "deepseek-cn-models-api",<br>  "deepseek-cn-chat-api",<br>  "deepseek-cn-responses-api",<br>  "deepseek-cn-anthropic-api",<br>  "deepseek-cn-search-guide"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/capabilities/0/evidence_refs | — | <code>[<br>  "ir-evidence-6fdc6a750f40"<br>]</code>  | 未关联本轮字段证据 |
-| 更新 | /services/cn/capabilities/0/input/query/description | <code>"搜索词，1～128 个 Unicode 字符，不能全为空白，支持下方列出的搜索语法。"</code> | <code>"搜索词，1～10000 个 Unicode 字符，不能全为空白，支持下方列出的搜索语法。"</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/capabilities/1/evidence_refs | — | <code>[<br>  "ir-evidence-584b94b3e0bf"<br>]</code>  | 未关联本轮字段证据 |
 | 更新 | /services/cn/name | <code>"中国市场"</code> | <code>"中国区"</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/offerings/deepseek-flash/evidence_refs | — | <code>[<br>  "ir-evidence-808b4819650f"<br>]</code>  | 未关联本轮字段证据 |
@@ -47,7 +46,6 @@
 | 新增 | /services/cn/offerings/deepseek-v4-pro/pricing/1/evidence_refs | — | <code>[<br>  "ir-evidence-f3a1a064c5c8"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/sources | — | <code>[<br>  "deepseek-cn-pricing",<br>  "deepseek-cn-search-guide",<br>  "deepseek-cn-anthropic-api",<br>  "deepseek-cn-models-api"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/global/capabilities/0/evidence_refs | — | <code>[<br>  "ir-evidence-21b126d59e27"<br>]</code>  | 未关联本轮字段证据 |
-| 更新 | /services/global/capabilities/0/input/query/description | <code>"The search query must contain 1 to 128 Unicode characters, cannot be all whitespace, and supports the query operators listed below."</code> | <code>"The search query must contain 1 to 10000 Unicode characters, cannot be all whitespace, and supports the query operators listed below."</code>  | 未关联本轮字段证据 |
 | 新增 | /services/global/capabilities/1/evidence_refs | — | <code>[<br>  "ir-evidence-013edf424fd5"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/global/offerings/deepseek-flash/evidence_refs | — | <code>[<br>  "ir-evidence-e740e40e7c29"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/global/offerings/deepseek-flash/pricing/0/evidence_refs | — | <code>[<br>  "ir-evidence-ebaf99e1e923"<br>]</code>  | 未关联本轮字段证据 |
