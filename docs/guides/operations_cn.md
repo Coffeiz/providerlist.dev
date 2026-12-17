@@ -53,7 +53,8 @@ Sync 报告会显示采集器提供的失败原因。若某个 Provider 的基�
 1. 禁用脚本打开中英文模型页，对照公开 JSON 检查多市场服务商和两档缓存 TTL。启用脚本后验证指定市场的供应锚点。
 2. 对 `/llms.txt`、`/models.md`、`/zh/providers/alibaba/cn.md` 和编号分片分别发送 GET 和 HEAD。入口应为纯文本，文档应返回 Markdown、原文 Link 和 noindex，缺失分片返回 404。检查两种语言的跳转，包括反向对比地址。
 3. 仅在独立预览环境设置 `GEO_NEGOTIATE=true`，将要测的 HTML 路径及中文版本加入 `assets.run_worker_first`。对同一地址正反交替请求 HTML 与 Markdown。检查市场映射、同权重、q=0、Vary 和 no-store。确认边缘缓存隔离前，生产环境保持关闭。
-4. 通过受保护的 Publish 工作流发布。上线复查裸域、www 跳转、站点地图、文件类型和 ETag。若发现错价、字段泄露或版本混用，恢复上一版完整产物并清理相关缓存。格式混用可单独关闭协商。
+4. 检查页面地址契约：`curl -sSI` 请求 `/providers` 应返回 `301` 到 `/providers/`；`/providers/<id>/<market>/` 应返回 `301` 到 `/providers/<id>/`；未知地址应返回 `404`；`/providers/<id>/?service=<market>` 应返回 `200` 并带 `X-Robots-Tag: noindex`。`sitemap.xml` 里的每个地址都应返回 `200` 且 canonical 指向自己，页面里不应再出现带查询参数的链接。参见 ADR 0055。
+5. 通过受保护的 Publish 工作流发布。上线复查裸域、www 跳转、站点地图、文件类型和 ETag。若发现错价、字段泄露或版本混用，恢复上一版完整产物并清理相关缓存。格式混用可单独关闭协商。
 
 回退演练时，分别在独立目录构建上一稳定版和候选版。每轮先停止 Wrangler，再切换目录并复用同一本地端口。依次验证旧版、候选版、隔离协商预览、关闭协商的候选版，最后恢复旧版。每次逐字节比对预览响应与对应构建的清单及模型页，并确认恢复后没有候选版文档残留。生产 CDN 的缓存隔离需在边缘环境另行验证。
 

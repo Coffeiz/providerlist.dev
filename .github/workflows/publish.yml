@@ -164,9 +164,32 @@ jobs:
             *) echo "✗ JSON MIME 错误：$ctype（被 SPA fallback 成 HTML 了）"; exit 1 ;;
           esac
 
-          # 首页路由
-          curl -fsS "$base/" -o /dev/null
-          echo "✓ 首页可访问"
+          # 首页路由：根地址规范化到服务商目录
+          home=$(curl -sSI -o /dev/null -w '%{http_code} %{redirect_url}' "$base/")
+          case "$home" in
+            "301 $base/providers/"*) echo "✓ 首页规范化正常：$home" ;;
+            *) echo "✗ 首页规范化错误：$home"; exit 1 ;;
+          esac
+
+          # 页面地址唯一化：尾斜杠 301、旧市场地址 301、未知地址 404、查询参数变体 noindex
+          slash=$(curl -sSI -o /dev/null -w '%{http_code} %{redirect_url}' "$base/providers")
+          case "$slash" in
+            "301 $base/providers/"*) echo "✓ 尾斜杠规范化正常：$slash" ;;
+            *) echo "✗ 尾斜杠规范化错误：$slash"; exit 1 ;;
+          esac
+          market=$(curl -sSI -o /dev/null -w '%{http_code} %{redirect_url}' "$base/providers/deepseek/cn/")
+          case "$market" in
+            "301 $base/providers/deepseek/"*) echo "✓ 旧市场地址规范化正常：$market" ;;
+            *) echo "✗ 旧市场地址规范化错误：$market"; exit 1 ;;
+          esac
+          missing=$(curl -sS -o /dev/null -w '%{http_code}' "$base/zzz-not-found/")
+          test "$missing" = "404" || { echo "✗ 未知地址应返回 404，实际 $missing"; exit 1; }
+          robots=$(curl -sSI "$base/providers/deepseek/?service=cn" | grep -i '^x-robots-tag:' | tr -d '\r')
+          case "$robots" in
+            *noindex*) echo "✓ 查询参数变体不进入索引" ;;
+            *) echo "✗ 查询参数变体缺少 noindex：$robots"; exit 1 ;;
+          esac
+          echo "✓ 页面地址规范化正常"
 
           # Static SEO files and generated landing pages.
           curl -fsS "$base/sitemap.xml" -o /tmp/sitemap.xml

@@ -5,7 +5,8 @@ import { handleCustomQuery } from './custom-query.ts';
 /**
  * ProviderList 静态托管 Worker。
  *
- * Worker handles read-only data routes, JSON 404 responses and anonymous usage events.
+ * Worker handles read-only data routes, JSON 404 responses, page URL normalization
+ * and anonymous usage events.
  *
  * ## 为什么需要它
  *
@@ -17,6 +18,22 @@ import { handleCustomQuery } from './custom-query.ts';
  * - 消费者请求一个不存在的 `/v1/foo.json`，拿到 200 + HTML，
  *   `JSON.parse` 抛出的错误与「接口坏了」无法区分。
  * - 缓存层会把这些 HTML 当成 JSON 缓存起来。
+ *
+ * 现在 `not_found_handling` 改为 `404-page`：找不到的路径回答真正的 404，
+ * Worker 负责把**页面 URL** 规范化，并保证查询参数变体不被当成独立页面。
+ *
+ * ## 页面 URL 的三条规则
+ *
+ * 1. **尾斜杠**：页面地址一律带尾斜杠。静态托管默认的 `auto-trailing-slash`
+ *    用的是 **307**（临时重定向）——临时重定向不传递链接信号，
+ *    搜索引擎只能把目标页当成另一个页面。这里先统一成 **301**。
+ * 2. **旧市场路径**：`/providers/<id>/<market>/` 与
+ *    `/providers/<id>/<market>/capabilities/<kind>/` 是市场维度曾经独立成页时的地址。
+ *    内容并入服务商页后它们不再有页面，留着只会变成空壳（软 404）
+ *    或与服务商页重复（备用页）。统一 301 到内容现在所在的位置。
+ * 3. **查询参数变体**：`?service=`、`?type=` 是同一页面的筛选视图，不是独立页面。
+ *    页面本身已经在 HTML 里声明 canonical，这里再加 `X-Robots-Tag: noindex`，
+ *    避免它们以「重复页面」的身份继续消耗抓取预算。
  *
  * ## 边界
  *
@@ -51,6 +68,44 @@ function jsonResponse(body: unknown, status: number): Response {
   });
 }
 
+function redirect(url: URL, location: string, status: 301 | 302 | 307 | 308): Response {
+  return new Response(null, { status, headers: { location: new URL(location, url).toString() } });
+}
+
+/**
+ * 是不是页面路径。
+ *
+ * 页面地址没有扩展名；静态文件有（.js/.css/.svg/.png/.json/.md…）。
+ * 尾斜杠是页面地址的一部分，所以目录形式（最后一段为空）也算页面。
+ */
+function isPagePath(pathname: string): boolean {
+  const last = pathname.slice(pathname.lastIndexOf('/') + 1);
+  return !last.includes('.');
+}
+
+/**
+ * 旧市场路径 → 内容现在所在的位置。
+ *
+ * - `/providers/<id>/<market>/` → `/providers/<id>/`
+ * - `/providers/<id>/<market>/capabilities/<kind>/` → `/providers/<id>/capabilities/<kind>/`
+ *
+ * `capabilities` 是保留段（`/providers/<id>/capabilities/<kind>/` 是真实页面），
+ * 不参与市场路径判定。
+ */
+function marketRedirect(pathname: string): string | undefined {
+  const segments = pathname.split('/').filter(Boolean);
+  const offset = segments[0] === 'zh' ? 1 : 0;
+  if (segments[offset] !== 'providers') return undefined;
+  const provider = segments[offset + 1];
+  const market = segments[offset + 2];
+  if (!provider || !market || market === 'capabilities') return undefined;
+  const base = '/' + segments.slice(0, offset + 2).join('/') + '/';
+  const rest = segments.slice(offset + 3);
+  if (rest.length === 0) return base;
+  if (rest.length === 2 && rest[0] === 'capabilities') return base + 'capabilities/' + rest[1] + '/';
+  return undefined;
+}
+
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
@@ -62,8 +117,52 @@ export default {
     }
 
     if (!WORKER_FIRST_PREFIXES.some((prefix) => url.pathname.startsWith(prefix))) {
-      // 站点路由：交给静态资源，缺失时走 SPA fallback
-      return serveDocument(request, env);
+      // 站点路由：先规范化地址，再交给静态资源。
+      // 只有页面路径（末段没有扩展名）参与规范化；
+      // `.md` 文档、`/v1/**` 契约文件与静态资源各有各的寻址规则。
+      if (isPagePath(url.pathname)) {
+        if (url.pathname === '/') return redirect(url, '/providers/', 301);
+        if (url.pathname === '/zh' || url.pathname === '/zh/') {
+          return redirect(url, '/zh/providers/', 301);
+        }
+
+        const market = marketRedirect(url.pathname);
+        if (market) return redirect(url, market, 301);
+
+        // `/models/<type>/` 是前端保留的客户端路由，没有独立页面。
+        // 已知模型类型改指到真正的模型目录页，未知类型照常 404。
+        const typeMatch = url.pathname.match(/^\/(zh\/)?models\/([^/]+)\/$/);
+        if (typeMatch) {
+          const type = typeMatch[2] ?? '';
+          // 用目录形式探测：静态托管对显式的 `index.html` 会先做一次
+          // 尾斜杠规范化（307），拿到的不是资源本身。
+          const known = await env.ASSETS.fetch(
+            new Request(new URL('/types/' + type + '/', url).toString(), request),
+          );
+          if (known.status === 200) {
+            // `typeMatch[1]` 带尾斜杠（"zh/"），这里统一成根路径前缀。
+            const prefix = typeMatch[1] ? '/' + typeMatch[1].replace(/\/$/, '') : '';
+            return redirect(url, prefix + '/models/?type=' + encodeURIComponent(type), 301);
+          }
+        }
+
+        if (!url.pathname.endsWith('/')) {
+          return redirect(url, url.pathname + '/' + url.search, 301);
+        }
+      }
+
+      const response = await serveDocument(request, env);
+
+      // 查询参数变体是同一页面的筛选视图，不是独立页面。
+      if (url.search && !response.headers.has('x-robots-tag')) {
+        const headers = new Headers(response.headers);
+        headers.set('X-Robots-Tag', 'noindex');
+        return new Response(request.method === 'HEAD' ? null : response.body, {
+          status: response.status,
+          headers,
+        });
+      }
+      return response;
     }
 
     if (url.pathname.startsWith('/api/')) {

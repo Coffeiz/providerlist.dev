@@ -3,15 +3,20 @@
   //
   // 部署根目录是仓库的 `dist/`——网站文件在根，公开 JSON 在 `/v1/`。
   //
-  // `run_worker_first` 的两项是**必须的**：
-  // 静态托管的 `not_found_handling: single-page-application` 会把**任何**找不到的
-  // 路径错返回 `index.html`（200 HTML）。对 `/v1/*.json` 来说这会破坏契约——
-  // 消费者拿到 HTML 却以为是 JSON，或把 404 当成有效响应。
+  // 两条配置各管一件事：
   //
-  // 所以 `/v1/*` 与 `/api/*` 由 Worker 先处理：存在则原样返回，
-  // 不存在则返回标准 JSON 404 / 501。**不允许** SPA fallback 成 200 HTML。
+  // 1. `not_found_handling: "404-page"`——未知地址必须真的返回 404。
+  //    之前用 `single-page-application`，任何找不到的路径都被错返回
+  //    `index.html`（200 HTML）：对 `/v1/*.json` 来说这会破坏契约
+  //    （消费者拿到 HTML 却以为是 JSON），对页面来说那是「软 404」——
+  //    搜索引擎看到一堆看起来存在、实际什么也没有的地址。
+  //    404 页由 `scripts/prerender-seo.mjs` 生成。
   //
-  // 详见 docs/guides/operations.md §4.4「SPA fallback 陷阱」。
+  // 2. `run_worker_first`——`/v1/*`、`/api/*` 与页面路径交给 Worker 先处理：
+  //    契约文件要么是 JSON，要么明确不存在；页面 URL 由 Worker 规范化
+  //    （尾斜杠 301、旧市场地址 301、查询参数变体 noindex）。
+  //
+  // 详见 docs/adr/0055 与 docs/guides/operations.md。
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "providerlist",
   "compatibility_date": "2026-10-23",
@@ -22,7 +27,18 @@
   "assets": {
     "directory": "./dist",
     "binding": "ASSETS",
-    "not_found_handling": "single-page-application",
-    "run_worker_first": ["/v1/*", "/api/*", "/*.md"]
+    // `404-page`：**未知地址必须真的返回 404**。
+    // 之前的 `single-page-application` 会把任何不存在的路径回答成 200 + index.html，
+    // 搜索引擎据此判为「软 404」——那不是页面，只是没有内容的壳。
+    // 404 页由 `scripts/prerender-seo.mjs` 生成。
+    "not_found_handling": "404-page",
+    // 页面路径交给 Worker 先处理：尾斜杠规范化（301）、旧市场路径 301、
+    // 查询参数变体标记 noindex。`.md` 与 `/v1/**` 的理由见上。
+    "run_worker_first": [
+      "/v1/*", "/api/*", "/*.md",
+      "/", "/providers", "/providers/*", "/models", "/models/*", "/types", "/types/*",
+      "/capabilities", "/capabilities/*", "/topics", "/topics/*", "/compare", "/compare/*",
+      "/docs", "/docs/*", "/zh", "/zh/*"
+    ]
   }
 }
