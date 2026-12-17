@@ -1,13 +1,19 @@
 /**
  * Worker 行为测试。
  *
- * 重点保护一件事：**SPA fallback 不得破坏 JSON 契约**。
- * 静态托管会把找不到的路径返回 `index.html`（200 text/html），
- * Worker 必须把它识别出来，改成标准 JSON 404。
+ * 重点保护两件事：
+ *
+ * 1. **SPA fallback 不得破坏 JSON 契约**。
+ *    静态托管曾把找不到的路径返回 `index.html`（200 text/html），
+ *    Worker 必须把它识别出来，改成标准 JSON 404。
+ *
+ * 2. **地址规范化**。页面路径必须指向唯一正式地址：
+ *    无尾斜杠 → 301；旧市场路径 → 301 到服务商页；
+ *    查询参数变体 → noindex；不存在的地址 → 404。
  *
  * 这些测试用假的 ASSETS 绑定模拟静态托管的两种行为：
  * - 命中资源 → 原样返回
- * - 未命中 → 返回 index.html（200 text/html），即 SPA fallback
+ * - 未命中 → 返回 404（`not_found_handling: "404-page"`）或 index.html（SPA fallback）
  */
 
 import assert from 'node:assert/strict';
@@ -15,14 +21,42 @@ import test from 'node:test';
 
 import worker, { type Env } from './index.ts';
 
-/** 模拟静态托管：命中返回资源，未命中返回 index.html（SPA fallback）。 */
+const contentType = (path: string): string => {
+  if (path.endsWith('.json')) return 'application/json; charset=utf-8';
+  if (path.endsWith('.md')) return 'text/markdown; charset=utf-8';
+  if (path.endsWith('.html')) return 'text/html; charset=utf-8';
+  return 'application/octet-stream';
+};
+
+/** 模拟静态托管（`not_found_handling: "404-page"`）：命中返回资源，未命中返回 404。 */
 function fakeAssets(files: Record<string, string>): Env['ASSETS'] {
+  return {
+    async fetch(request: Request): Promise<Response> {
+      const path = new URL(request.url).pathname;
+      // 静态托管把目录请求映射到 <dir>/index.html。
+      const key = path.endsWith('/') ? path + 'index.html' : path;
+      const body = files[key];
+      if (body === undefined) {
+        return new Response('Not found', {
+          status: 404,
+          headers: { 'content-type': 'text/plain;charset=UTF-8' },
+        });
+      }
+      return new Response(body, {
+        status: 200,
+        headers: { 'content-type': contentType(key) },
+      });
+    },
+  };
+}
+
+/** 模拟旧的 SPA fallback：找不到就返回 index.html（200 text/html）。 */
+function spaFallbackAssets(files: Record<string, string>): Env['ASSETS'] {
   return {
     async fetch(request: Request): Promise<Response> {
       const path = new URL(request.url).pathname;
       const body = files[path];
       if (body === undefined) {
-        // SPA fallback：找不到就返回 index.html，200 text/html
         return new Response('<!doctype html><html></html>', {
           status: 200,
           headers: { 'content-type': 'text/html; charset=utf-8' },
@@ -30,7 +64,7 @@ function fakeAssets(files: Record<string, string>): Env['ASSETS'] {
       }
       return new Response(body, {
         status: 200,
-        headers: { 'content-type': 'application/json; charset=utf-8' },
+        headers: { 'content-type': contentType(path) },
       });
     },
   };
@@ -66,16 +100,7 @@ test('不存在的 /v1 JSON 返回标准 JSON 404，而不是 index.html', async
 
 test('SPA fallback 返回的 HTML 被识别并改判为 404', async () => {
   // ASSETS 永远返回 index.html（模拟 fallback 发生的情形）
-  const env: Env = {
-    ASSETS: {
-      async fetch(): Promise<Response> {
-        return new Response('<!doctype html><html></html>', {
-          status: 200,
-          headers: { 'content-type': 'text/html; charset=utf-8' },
-        });
-      },
-    },
-  };
+  const env: Env = { ASSETS: spaFallbackAssets({}) };
   const response = await worker.fetch(new Request(`${URL_BASE}/v1/manifest.json`), env);
 
   assert.equal(response.status, 404, 'HTML 冒充 JSON 必须被判为 404');
@@ -94,22 +119,80 @@ test('/api/* 返回 501 并说明尚未启用', async () => {
   assert.equal(body.error.code, 'not_implemented');
 });
 
-test('站点路由交给静态资源（SPA fallback 正常）', async () => {
+test('无尾斜杠的页面地址 301 到正式地址', async () => {
   const env: Env = { ASSETS: fakeAssets({}) };
   const response = await worker.fetch(new Request(`${URL_BASE}/providers`), env);
 
+  assert.equal(response.status, 301, '临时重定向不传递链接信号，必须是 301');
+  assert.equal(response.headers.get('location'), `${URL_BASE}/providers/`);
+});
+
+test('根地址指向服务商目录', async () => {
+  const env: Env = { ASSETS: fakeAssets({}) };
+  const response = await worker.fetch(new Request(`${URL_BASE}/`), env);
+
+  assert.equal(response.status, 301);
+  assert.equal(response.headers.get('location'), `${URL_BASE}/providers/`);
+});
+
+test('旧市场路径 301 到服务商页', async () => {
+  const env: Env = { ASSETS: fakeAssets({}) };
+  const market = await worker.fetch(new Request(`${URL_BASE}/providers/demo/cn/`), env);
+  assert.equal(market.status, 301);
+  assert.equal(market.headers.get('location'), `${URL_BASE}/providers/demo/`);
+
+  const capability = await worker.fetch(
+    new Request(`${URL_BASE}/providers/demo/cn/capabilities/web_search/`),
+    env,
+  );
+  assert.equal(capability.status, 301);
+  assert.equal(
+    capability.headers.get('location'),
+    `${URL_BASE}/providers/demo/capabilities/web_search/`,
+  );
+});
+
+test('不存在的页面返回 404', async () => {
+  const env: Env = { ASSETS: fakeAssets({}) };
+  const response = await worker.fetch(new Request(`${URL_BASE}/providers/missing/`), env);
+
+  assert.equal(response.status, 404, '不存在的地址不能返回 200（软 404）');
+});
+
+test('查询参数变体不进入索引', async () => {
+  const env: Env = { ASSETS: fakeAssets({ '/providers/demo/index.html': '<!doctype html>' }) };
+  const response = await worker.fetch(new Request(`${URL_BASE}/providers/demo/?service=cn`), env);
+
   assert.equal(response.status, 200);
-  assert.match(response.headers.get('content-type') ?? '', /text\/html/);
+  assert.equal(response.headers.get('X-Robots-Tag'), 'noindex');
+});
+
+test('模型类型地址改指到模型目录页，未知类型照常 404', async () => {
+  const env: Env = { ASSETS: fakeAssets({ '/types/chat/index.html': '<!doctype html><html></html>' }) };
+  const en = await worker.fetch(new Request(`${URL_BASE}/models/chat/`), env);
+  assert.equal(en.status, 301);
+  assert.equal(en.headers.get('location'), `${URL_BASE}/models/?type=chat`);
+  const zh = await worker.fetch(new Request(`${URL_BASE}/zh/models/chat/`), env);
+  assert.equal(zh.status, 301);
+  assert.equal(zh.headers.get('location'), `${URL_BASE}/zh/models/?type=chat`);
+  const unknown = await worker.fetch(new Request(`${URL_BASE}/models/nosuchtype/`), env);
+  assert.equal(unknown.status, 404);
 });
 
 test('Markdown links preserve the selected market, HEAD semantics and real 404s', async () => {
-  const env = { ASSETS: fakeAssets({ '/providers/demo/cn.md': '# Demo' }), GEO_NEGOTIATE: 'true' };
+  const env = {
+    ASSETS: fakeAssets({
+      '/providers/demo/cn.md': '# Demo',
+      '/providers/demo/index.html': '<!doctype html>',
+    }),
+    GEO_NEGOTIATE: 'true',
+  };
   const get = (path: string, accept = '*/*', method = 'GET') =>
     worker.fetch(new Request(URL_BASE + path, { method, headers: { accept } }), env);
   const path = '/providers/demo/?service=cn';
   const direct = await get('/providers/demo/cn.md');
   assert.equal(direct.headers.get('X-Robots-Tag'), 'noindex');
-  assert.match(direct.headers.get('Link')!, /demo\/\?service=cn/);
+  assert.match(direct.headers.get('Link')!, /providers\/demo\//);
   assert.equal(await (await get('/providers/demo/cn.md', '*/*', 'HEAD')).text(), '');
   assert.equal((await get('/missing.md')).status, 404);
   for (const accept of ['*/*','text/markdown;q=0','text/html,text/markdown']) {

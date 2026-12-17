@@ -157,6 +157,36 @@ for (const prefix of ['', '/zh']) {
     }
   }
 }
+/**
+ * 静态 404 页。
+ *
+ * 静态托管的 `not_found_handling` 改成 `404-page` 后，未知地址必须真的返回 404：
+ * 之前的 SPA fallback 会把任何不存在的路径回答成 200 + index.html，
+ * 那是给搜索引擎看的「软 404」——页面看起来存在，实际什么也没有。
+ *
+ * 这份页面复用应用外壳：脚本启动后由前端路由接管，渲染成带语言切换的 404；
+ * 没有脚本时看到的是下面这段静态文案。
+ */
+const notFoundBody = `<main class="pl-container pl-page not-found-page">
+      <section class="not-found-panel pl-card" aria-labelledby="not-found-title">
+        <p class="not-found-code pl-mono" aria-hidden="true">404</p>
+        <div class="not-found-copy">
+          <p class="not-found-label">Page not found</p>
+          <h1 id="not-found-title">这个页面不存在</h1>
+          <p class="not-found-description">链接可能已失效，或地址输入有误。</p>
+          <nav class="not-found-actions" aria-label="可前往的页面">
+            <a class="pl-button pl-button-primary" href="/providers">返回服务商目录</a>
+            <a class="pl-button" href="/models">浏览模型</a>
+          </nav>
+        </div>
+      </section>
+    </main>`;
+const notFoundPage = template
+  .replace(/<title>[\s\S]*?<\/title>/, '<title>404 — ProviderList</title>')
+  .replace(/<meta\s+name="description"[\s\S]*?\/>/, '<meta name="description" content="页面不存在 · Page not found" />')
+  .replace('<div id="app"></div>', () => `<div id="app">${notFoundBody}</div>`);
+await write('/404.html', notFoundPage);
+
 if (redirects.length) await write('/_redirects', redirects.join('\n') + '\n');
 await write(
   '/sitemap.xml',
