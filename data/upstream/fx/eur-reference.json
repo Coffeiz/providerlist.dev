@@ -4,15 +4,15 @@
   "quotes": [
     {
       "currency": "EUR",
-      "rate_decimal": "0.93170595"
+      "rate_decimal": "0.93423019"
     },
     {
       "currency": "CNY",
-      "rate_decimal": "6.69859312"
+      "rate_decimal": "6.71178999"
     }
   ],
-  "as_of_date": "2026-12-15",
-  "retrieved_at": "2026-12-16T10:36:32.425Z",
+  "as_of_date": "2026-12-16",
+  "retrieved_at": "2026-12-17T03:55:45.975Z",
   "source": {
     "publisher": "European Central Bank",
     "dataset": "Euro foreign exchange reference rates (USD, CNY against EUR)",
@@ -21,8 +21,8 @@
       "R7",
       "R8"
     ],
-    "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+CNY.EUR.SP00.A?startPeriod=2026-12-06&format=csvdata",
-    "content_hash": "sha256:b8460f40ff5865eaac3d3613d51f52bdd54c4ca81b310931e316f2e4f7fba321"
+    "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+CNY.EUR.SP00.A?startPeriod=2026-12-07&format=csvdata",
+    "content_hash": "sha256:dfcfcd86c4bd1c30e4f95398ae0460f60ce4a9e2d160784509a917057de1513f"
   },
   "derivation": {
     "formula": "EUR_per_USD = 1 / (EUR/USD); CNY_per_USD = (EUR/CNY) / (EUR/USD)",

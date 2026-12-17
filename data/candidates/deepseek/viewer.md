@@ -8,7 +8,7 @@
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | global / cn |
 | 观察时间（UTC） | 2026-12-16T10:34:52.071Z |
-| 前一候选指纹 | `sha256:05b315be8049d52abc107a2751d042ec96a0b47e97f413ec32e7fd139a31c0e4` |
+| 前一候选指纹 | `sha256:8c87ff97f3381d105a35dbb5fd952ca8e688833dc40d0cbe26aee99e3b4dc599` |
 | 本次候选指纹 | `sha256:8c87ff97f3381d105a35dbb5fd952ca8e688833dc40d0cbe26aee99e3b4dc599` |
 | 来源快照 | 12 份 |
 
@@ -16,17 +16,11 @@
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 8 项，更新 2 项，缺席待核实 0 项。
+变更统计：新增 8 项，更新 0 项，缺席待核实 0 项。
 
 ## 字段变化
 
 ### 市场 / cn
-
-#### Capability / cn-web-search › Operation / search
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| 输入（input） › 记录 query › 说明（description） | 更新 | 搜索词，1～128 个 Unicode 字符，不能全为空白，支持下方列出的搜索语法。 | 搜索词，1～10000 个 Unicode 字符，不能全为空白，支持下方列出的搜索语法。 |
 
 #### Model / deepseek-flash
 
@@ -43,12 +37,6 @@
 | prices › 记录 deepseek-v4-pro › operation ref | 新增 | 未记录 | 未记录 |
 
 ### 市场 / global
-
-#### Capability / global-web-search › Operation / search
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| 输入（input） › 记录 query › 说明（description） | 更新 | The search query must contain 1 to 128 Unicode characters, cannot be all whitespace, and supports the query operators listed below. | The search query must contain 1 to 10000 Unicode characters, cannot be all whitespace, and supports the query operators listed below. |
 
 #### Model / deepseek-flash
 
