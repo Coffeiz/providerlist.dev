@@ -36,8 +36,6 @@
 | 新增 | /plans | — | <code>[]</code>  | 未关联本轮字段证据 |
 | 新增 | /provider/sources | — | <code>[<br>  "deepseek-pricing",<br>  "deepseek-models-api",<br>  "deepseek-chat-api",<br>  "deepseek-responses-api",<br>  "deepseek-anthropic-api",<br>  "deepseek-search-pricing",<br>  "deepseek-cn-pricing",<br>  "deepseek-cn-models-api",<br>  "deepseek-cn-chat-api",<br>  "deepseek-cn-responses-api",<br>  "deepseek-cn-anthropic-api",<br>  "deepseek-cn-search-guide"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/capabilities/0/evidence_refs | — | <code>[<br>  "ir-evidence-6fdc6a750f40"<br>]</code>  | 未关联本轮字段证据 |
-| 更新 | /services/cn/capabilities/0/parameters/ori_question/description | <code>"触发搜索的用户原始问题，1～128 个字符，有助于更好地理解搜索意图，传 null 视为未提供。"</code> | <code>"触发搜索的用户原始问题，1～10000 个字符，有助于更好地理解搜索意图，传 null 视为未提供。"</code>  | 未关联本轮字段证据 |
-| 更新 | /services/cn/capabilities/0/parameters/ori_question/max | <code>128</code> | <code>10000</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/capabilities/1/evidence_refs | — | <code>[<br>  "ir-evidence-584b94b3e0bf"<br>]</code>  | 未关联本轮字段证据 |
 | 更新 | /services/cn/name | <code>"中国市场"</code> | <code>"中国区"</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/offerings/deepseek-flash/evidence_refs | — | <code>[<br>  "ir-evidence-808b4819650f"<br>]</code>  | 未关联本轮字段证据 |
@@ -48,8 +46,6 @@
 | 新增 | /services/cn/offerings/deepseek-v4-pro/pricing/1/evidence_refs | — | <code>[<br>  "ir-evidence-f3a1a064c5c8"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/cn/sources | — | <code>[<br>  "deepseek-cn-pricing",<br>  "deepseek-cn-search-guide",<br>  "deepseek-cn-anthropic-api",<br>  "deepseek-cn-models-api"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/global/capabilities/0/evidence_refs | — | <code>[<br>  "ir-evidence-21b126d59e27"<br>]</code>  | 未关联本轮字段证据 |
-| 更新 | /services/global/capabilities/0/parameters/ori_question/description | <code>"The user's original question that triggered the search, between 1 and 128 characters, to improve query understanding, with null treated as not provided."</code> | <code>"The user's original question that triggered the search, between 1 and 10000 characters, to improve query understanding, with null treated as not provided."</code>  | 未关联本轮字段证据 |
-| 更新 | /services/global/capabilities/0/parameters/ori_question/max | <code>128</code> | <code>10000</code>  | 未关联本轮字段证据 |
 | 新增 | /services/global/capabilities/1/evidence_refs | — | <code>[<br>  "ir-evidence-013edf424fd5"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/global/offerings/deepseek-flash/evidence_refs | — | <code>[<br>  "ir-evidence-e740e40e7c29"<br>]</code>  | 未关联本轮字段证据 |
 | 新增 | /services/global/offerings/deepseek-flash/pricing/0/evidence_refs | — | <code>[<br>  "ir-evidence-ebaf99e1e923"<br>]</code>  | 未关联本轮字段证据 |
@@ -87,9 +83,9 @@
 
 | Service / Provider Model ID | Model ID | 命中方式 | 说明 |
 |---|---|---|---|
-| global/deepseek-flash | deepseek/deepseek-flash | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-flash」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
+| global/deepseek-flash | deepseek/deepseek-v4-1-flash-1214 | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-v4-1-flash-1214」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
 | global/deepseek-v4-pro | deepseek/deepseek-v4-pro | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-v4-pro」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
-| cn/deepseek-flash | deepseek/deepseek-flash | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-flash」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
+| cn/deepseek-flash | deepseek/deepseek-v4-1-flash-1214 | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-v4-1-flash-1214」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
 | cn/deepseek-v4-pro | deepseek/deepseek-v4-pro | preserved_existing | 沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-v4-pro」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。 |
 
 ## 阻止自动写入的项目
@@ -98,11 +94,11 @@
 
 ## 采集评审备注
 
-- global/deepseek-flash → deepseek/deepseek-flash（preserved_existing）：沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-flash」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。
+- global/deepseek-flash → deepseek/deepseek-v4-1-flash-1214（preserved_existing）：沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-v4-1-flash-1214」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。
 - global/deepseek-flash 供应观察 priced_current，不代表账号资格或实际调用状态。
 - global/deepseek-v4-pro → deepseek/deepseek-v4-pro（preserved_existing）：沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-v4-pro」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。
 - global/deepseek-v4-pro 供应观察 priced_current，不代表账号资格或实际调用状态。
-- cn/deepseek-flash → deepseek/deepseek-flash（preserved_existing）：沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-flash」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。
+- cn/deepseek-flash → deepseek/deepseek-v4-1-flash-1214（preserved_existing）：沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-v4-1-flash-1214」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。
 - cn/deepseek-flash 供应观察 priced_current，不代表账号资格或实际调用状态。
 - cn/deepseek-v4-pro → deepseek/deepseek-v4-pro（preserved_existing）：沿用上一版 Provider 数据中已登记的规范 Model 关联「deepseek/deepseek-v4-pro」；该 Model 仍存在于当前注册表，因此本次未覆盖既有关联。
 - cn/deepseek-v4-pro 供应观察 priced_current，不代表账号资格或实际调用状态。
