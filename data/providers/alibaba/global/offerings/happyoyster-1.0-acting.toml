@@ -1,3 +1,4 @@
 id = "happyoyster-1.0-acting"
 model_ref = "alibaba/happyoyster-1-0-acting"
 status = "active"
+pricing = []
