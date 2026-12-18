@@ -63,7 +63,6 @@ export const STEPFUN_INGEST_SOURCES: readonly IngestSource[] = [
     ['asr-stream-api', 'Bidirectional Streaming Speech Recognition API', '/docs/en/api-reference/audio/asr-stream.md', 'api'],
     ['models-list-api', 'List Models API', '/docs/en/api-reference/models/list.md', 'api'],
     ['files-create-api', 'Upload File API', '/docs/en/api-reference/files/create.md', 'api'],
-    ['files-list-api', 'List Files API', '/docs/en/api-reference/files/list.md', 'api'],
     ['files-retrieve-api', 'Retrieve File API', '/docs/en/api-reference/files/retrieve.md', 'api'],
     ['files-content-api', 'Retrieve File Content API', '/docs/en/api-reference/files/retrieve-content.md', 'api'],
     ['files-delete-api', 'Delete File API', '/docs/en/api-reference/files/delete.md', 'api'],
