@@ -2,7 +2,7 @@ website = "https://console.x.ai/"
 
 [[endpoints]]
 id = "global"
-base_url = "https://api.x.ai/v1"
+base_url = "https://api.grok.com/v1"
 api_region = "Global"
 documentation = "https://docs.x.ai/developers/pricing"
 
@@ -293,9 +293,51 @@ path = "/tts"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech"
 
+[[endpoints.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/tools/code-execution"
+
+[[endpoints.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/tools/collections-search"
+
+[[endpoints.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/tools/web-search"
+
+[[endpoints.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/tools/x-search"
+
+[[endpoints.routes]]
+protocol = "rest-json"
+method = "POST"
+path = "/stt"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text"
+
+[[endpoints.routes]]
+protocol = "https"
+method = "POST"
+path = "/tts"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/model-capabilities/audio/text-to-speech"
+
 [[endpoints]]
 id = "global-wss"
-base_url = "https://api.x.ai/v1"
+base_url = "https://api.grok.com/v1"
 api_region = "Global"
 documentation = "https://docs.x.ai/developers/model-capabilities/audio/voice"
 
@@ -320,9 +362,16 @@ path = "/stt"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text"
 
+[[endpoints.routes]]
+protocol = "websocket"
+method = "GET"
+path = "/stt"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text"
+
 [[endpoints]]
 id = "us-regional"
-base_url = "https://us.api.x.ai/v1"
+base_url = "https://us.api.grok.com/v1"
 api_region = "United States"
 documentation = "https://docs.x.ai/developers/pricing"
 
@@ -887,6 +936,55 @@ path = "/collections/{collection_id}/documents/{file_id}"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/rest-api-reference/collections/collection"
 
+[[capabilities.routes]]
+protocol = "rest-json"
+method = "POST"
+path = "/collections"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/rest-api-reference/collections/collection"
+
+[[capabilities.routes]]
+protocol = "rest-json"
+method = "GET"
+path = "/collections"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/rest-api-reference/collections/collection"
+
+[[capabilities.routes]]
+protocol = "rest-json"
+method = "GET"
+path = "/collections/{collection_id}"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/rest-api-reference/collections/collection"
+
+[[capabilities.routes]]
+protocol = "rest-json"
+method = "PUT"
+path = "/collections/{collection_id}"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/rest-api-reference/collections/collection"
+
+[[capabilities.routes]]
+protocol = "rest-json"
+method = "DELETE"
+path = "/collections/{collection_id}"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/rest-api-reference/collections/collection"
+
+[[capabilities.routes]]
+protocol = "rest-json"
+method = "POST"
+path = "/collections/{collection_id}/documents/{file_id}"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/rest-api-reference/collections/collection"
+
+[[capabilities.routes]]
+protocol = "rest-json"
+method = "DELETE"
+path = "/collections/{collection_id}/documents/{file_id}"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/rest-api-reference/collections/collection"
+
 [[capabilities.pricing]]
 currency = "USD"
 
@@ -904,7 +1002,7 @@ unit = "per_gib_download"
 value = "0.20"
 
 [capabilities.links]
-documentation = "https://docs.x.ai/developers/rest-api-reference/collections/collection"
+documentation = "https://docs.grok.com/developers/rest-api-reference/collections/collection"
 
 [[capabilities.input]]
 name = "document"
@@ -946,8 +1044,22 @@ path = "/stt"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text"
 
+[[capabilities.routes]]
+protocol = "rest-json"
+method = "POST"
+path = "/stt"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text"
+
+[[capabilities.routes]]
+protocol = "websocket"
+method = "GET"
+path = "/stt"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text"
+
 [capabilities.links]
-documentation = "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text"
+documentation = "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text"
 
 [[capabilities.input]]
 name = "audio"
@@ -1037,7 +1149,7 @@ route_mappings = [ "/stt:body.diarize", "/stt:query.diarize" ]
 name = "keyterm"
 type = "string"
 required = false
-description = "A key term to bias transcription toward (e.g. product names, proper nouns). Repeat the field for multiple terms (e.g. `keyterm=Understand+The+Universe`). Max 100 terms, each up to 50 characters."
+description = "A key term to bias transcription toward (e.g. product names, proper nouns). Repeat the field for multiple terms (e.g. `keyterm=Understand The Universe`). Max 100 terms, each up to 50 characters."
 route_mappings = [ "/stt:body.keyterm", "/stt:query.keyterm" ]
 
 [[capabilities.parameters]]
@@ -1052,8 +1164,24 @@ default = false
 name = "vad_threshold"
 type = "number"
 required = false
-description = "Speech-probability threshold for the voice-activity gate (0.0–1.0). Audio segments scoring below the threshold are treated as non-speech and skipped for transcription. Lower values transcribe quieter or noisier speech (e.g. narrowband telephony) but may produce spurious text for background noise. `0` disables the gate."
+description = "Speech-probability threshold for the voice-activity gate (0.0–1.0). Disabled by default (`0`), so all audio segments are transcribed. Set a higher value to skip non-speech segments (e.g. noisy background audio); lower values preserve quieter or noisier speech (e.g. narrowband telephony)."
 route_mappings = [ "/stt:body.vad_threshold", "/stt:query.vad_threshold" ]
+default = 0
+
+[[capabilities.parameters]]
+name = "redact"
+type = "string"
+required = false
+description = "Types of sensitive data to replace with tags: `pii`, `pci`, `phi`, or a single type such as `ssn`. Repeat the field for multiple values. See [Redaction](#redaction)."
+route_mappings = [ "/stt:body.redact", "/stt:query.redact" ]
+
+[[capabilities.parameters]]
+name = "show_redacted_text"
+type = "boolean"
+required = false
+description = "When `true`, each redacted word in the response includes a `redacted_text` field with the original words. Only applies with `redact`."
+route_mappings = [ "/stt:body.show_redacted_text" ]
+default = false
 
 [[capabilities.parameters]]
 name = "encoding"
@@ -1171,6 +1299,13 @@ path = "/tts"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech"
 
+[[capabilities.routes]]
+protocol = "https"
+method = "POST"
+path = "/tts"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/model-capabilities/audio/text-to-speech"
+
 [[capabilities.pricing]]
 currency = "USD"
 
@@ -1181,7 +1316,7 @@ quantity = 1000000
 value = "15.00"
 
 [capabilities.links]
-documentation = "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech"
+documentation = "https://docs.grok.com/developers/model-capabilities/audio/text-to-speech"
 
 [[capabilities.input]]
 name = "text"
@@ -1260,8 +1395,15 @@ path = "/responses"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/tools/web-search"
 
+[[capabilities.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/tools/web-search"
+
 [capabilities.links]
-documentation = "https://docs.x.ai/developers/tools/web-search"
+documentation = "https://docs.grok.com/developers/tools/web-search"
 
 [[capabilities]]
 kind = "x_search"
@@ -1333,8 +1475,15 @@ path = "/responses"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/tools/x-search"
 
+[[capabilities.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/tools/x-search"
+
 [capabilities.links]
-documentation = "https://docs.x.ai/developers/tools/x-search"
+documentation = "https://docs.grok.com/developers/tools/x-search"
 
 [[capabilities]]
 kind = "code_execution"
@@ -1369,8 +1518,15 @@ path = "/responses"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/tools/code-execution"
 
+[[capabilities.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/tools/code-execution"
+
 [capabilities.links]
-documentation = "https://docs.x.ai/developers/tools/code-execution"
+documentation = "https://docs.grok.com/developers/tools/code-execution"
 
 [[capabilities]]
 kind = "file_search"
@@ -1424,8 +1580,15 @@ path = "/responses"
 callability = "documented_only"
 documentation = "https://docs.x.ai/developers/tools/collections-search"
 
+[[capabilities.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://docs.grok.com/developers/tools/collections-search"
+
 [capabilities.links]
-documentation = "https://docs.x.ai/developers/tools/collections-search"
+documentation = "https://docs.grok.com/developers/tools/collections-search"
 
 [docs]
 overview = "https://docs.x.ai/developers/models"
