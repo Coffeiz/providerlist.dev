@@ -57,11 +57,11 @@ export const TENCENT_INGEST_SOURCES: readonly IngestSource[] = [
     extraction: 'docs',
   },
   ...([
-    ['global-product-overview', 'TokenHub Product Overview (Global)', 'https://intl.cloud.tencent.com/document/product/1300/78933', 'documentation'],
+    ['global-product-overview', 'TokenHub Product Overview (Global)', 'https://www.tencentcloud.com/document/product/1300/78933', 'documentation'],
     ['global-model-list', 'TokenHub Model List (Global)', 'https://www.tencentcloud.com/document/product/1300/78934', 'model_catalog'],
-    ['global-model-pricing', 'TokenHub Model Pricing (Global)', 'https://intl.cloud.tencent.com/document/product/1300/78937', 'pricing'],
-    ['global-api-usage', 'TokenHub API Usage Instructions (Global)', 'https://intl.cloud.tencent.com/document/product/1300/78941', 'api'],
-    ['global-language-api', 'TokenHub Language Model API Overview (Global)', 'https://intl.cloud.tencent.com/document/product/1300/80632', 'api'],
+    ['global-model-pricing', 'TokenHub Model Pricing (Global)', 'https://www.tencentcloud.com/document/product/1300/78937', 'pricing'],
+    ['global-api-usage', 'TokenHub API Usage Instructions (Global)', 'https://www.tencentcloud.com/document/product/1300/78941', 'api'],
+    ['global-language-api', 'TokenHub Language Model API Overview (Global)', 'https://www.tencentcloud.com/document/product/1300/80632', 'api'],
   ] as const).map(([suffix, name, url, scope]) => ({
     id: `tencent-${suffix}`,
     provider_id: 'tencent-tokenhub',

@@ -7,11 +7,10 @@ import path from 'node:path';
 import { INGEST_SOURCES } from '../../registry.ts';
 import { renderCandidateReview } from '../../candidate-review.ts';
 import { datedReviewMarkdownPath } from '../../review-path.ts';
-import { captureSnapshot } from '../../snapshot.ts';
 import type { CandidateEnvelope, IngestSource, SnapshotMetadata } from '../../types.ts';
 import type { CapabilityInput, CapabilityOutput, ParameterSpec } from '@providerlist/schema/types';
 import { buildDocumentObservationIR } from '../document-observation.ts';
-import { latestSnapshotRetrievedAt, writeProviderCollectionCandidate, type CapturedDocument, type DocumentSetResult } from '../document-set.ts';
+import { captureDocumentSet, latestSnapshotRetrievedAt, writeProviderCollectionCandidate, type CapturedDocument, type DocumentSetResult } from '../document-set.ts';
 import type { ProviderCollectionIR, ReviewItem } from '../../ir/provider-collection.ts';
 
 export interface MiniMaxModelFact {
@@ -938,11 +937,7 @@ export async function collectMiniMax(options: { readonly repoRoot: string }): Pr
     throw new Error('MiniMax 中英文站来源配置不完整');
   }
 
-  const captured: CapturedDocument[] = await Promise.all(sources.map(async (source) => {
-    const snapshot = await captureSnapshot(source, options);
-    const body = await readFile(path.join(options.repoRoot, 'data/upstream/snapshots', source.id, snapshot.metadata.body_file), 'utf8');
-    return { source, metadata: snapshot.metadata, body };
-  }));
+  const captured = await captureDocumentSet(options.repoRoot, sources);
   const docs = new Map(captured.map(({ source, body }) => [source.id, body]));
   const metadata: SnapshotMetadata[] = captured.map(({ metadata: snapshotMetadata }) => snapshotMetadata);
 

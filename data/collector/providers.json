@@ -912,7 +912,7 @@
           "last_collected_at": "2026-11-04T00:21:41.551Z"
         },
         {
-          "url": "https://intl.cloud.tencent.com/document/product/1300/78933",
+          "url": "https://www.tencentcloud.com/document/product/1300/78933",
           "last_collected_at": "2026-11-04T00:21:45.232Z"
         },
         {
@@ -920,15 +920,15 @@
           "last_collected_at": "2026-11-04T00:21:58.169Z"
         },
         {
-          "url": "https://intl.cloud.tencent.com/document/product/1300/78937",
+          "url": "https://www.tencentcloud.com/document/product/1300/78937",
           "last_collected_at": "2026-11-04T00:22:00.898Z"
         },
         {
-          "url": "https://intl.cloud.tencent.com/document/product/1300/78941",
+          "url": "https://www.tencentcloud.com/document/product/1300/78941",
           "last_collected_at": "2026-11-04T00:22:02.656Z"
         },
         {
-          "url": "https://intl.cloud.tencent.com/document/product/1300/80632",
+          "url": "https://www.tencentcloud.com/document/product/1300/80632",
           "last_collected_at": "2026-11-04T00:22:03.941Z"
         },
         {
@@ -1084,99 +1084,99 @@
     "xai": {
       "sources": [
         {
-          "url": "https://docs.x.ai/developers/advanced-api-usage/batch-api",
+          "url": "https://docs.grok.com/developers/advanced-api-usage/batch-api",
           "last_collected_at": "2026-11-04T00:22:28.837Z"
         },
         {
-          "url": "https://docs.x.ai/developers/advanced-api-usage/regions",
+          "url": "https://docs.grok.com/developers/advanced-api-usage/regions",
           "last_collected_at": "2026-11-04T00:22:31.566Z"
         },
         {
-          "url": "https://docs.x.ai/developers/files/managing-files",
+          "url": "https://docs.grok.com/developers/files/managing-files",
           "last_collected_at": "2026-11-04T00:22:29.295Z"
         },
         {
-          "url": "https://docs.x.ai/developers/model-capabilities/audio/speech-to-speech",
+          "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-speech",
           "last_collected_at": "2026-11-04T00:22:30.827Z"
         },
         {
-          "url": "https://docs.x.ai/developers/model-capabilities/audio/speech-to-text",
+          "url": "https://docs.grok.com/developers/model-capabilities/audio/speech-to-text",
           "last_collected_at": "2026-11-04T00:22:31.290Z"
         },
         {
-          "url": "https://docs.x.ai/developers/model-capabilities/audio/text-to-speech",
+          "url": "https://docs.grok.com/developers/model-capabilities/audio/text-to-speech",
           "last_collected_at": "2026-11-04T00:22:31.944Z"
         },
         {
-          "url": "https://docs.x.ai/developers/model-capabilities/audio/voice",
+          "url": "https://docs.grok.com/developers/model-capabilities/audio/voice",
           "last_collected_at": "2026-11-04T00:22:30.623Z"
         },
         {
-          "url": "https://docs.x.ai/developers/model-capabilities/imagine",
+          "url": "https://docs.grok.com/developers/model-capabilities/imagine",
           "last_collected_at": "2026-11-04T00:22:32.229Z"
         },
         {
-          "url": "https://docs.x.ai/developers/models",
+          "url": "https://docs.grok.com/developers/models",
           "last_collected_at": "2026-11-04T00:22:26.941Z"
         },
         {
-          "url": "https://docs.x.ai/developers/models/speech-to-text",
+          "url": "https://docs.grok.com/developers/models/speech-to-text",
           "last_collected_at": "2026-11-04T00:22:31.097Z"
         },
         {
-          "url": "https://docs.x.ai/developers/pricing",
+          "url": "https://docs.grok.com/developers/pricing",
           "last_collected_at": "2026-11-04T00:22:27.216Z"
         },
         {
-          "url": "https://docs.x.ai/developers/rest-api-reference/collections/collection",
+          "url": "https://docs.grok.com/developers/rest-api-reference/collections/collection",
           "last_collected_at": "2026-11-04T00:22:29.115Z"
         },
         {
-          "url": "https://docs.x.ai/developers/rest-api-reference/inference/batches",
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/batches",
           "last_collected_at": "2026-11-04T00:22:28.838Z"
         },
         {
-          "url": "https://docs.x.ai/developers/rest-api-reference/inference/chat-completions",
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/chat-completions",
           "last_collected_at": "2026-11-04T00:22:27.858Z"
         },
         {
-          "url": "https://docs.x.ai/developers/rest-api-reference/inference/images",
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/images",
           "last_collected_at": "2026-11-04T00:22:28.374Z"
         },
         {
-          "url": "https://docs.x.ai/developers/rest-api-reference/inference/models",
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/models",
           "last_collected_at": "2026-11-04T00:22:27.398Z"
         },
         {
-          "url": "https://docs.x.ai/developers/rest-api-reference/inference/responses",
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/responses",
           "last_collected_at": "2026-11-04T00:22:27.876Z"
         },
         {
-          "url": "https://docs.x.ai/developers/rest-api-reference/inference/videos",
+          "url": "https://docs.grok.com/developers/rest-api-reference/inference/videos",
           "last_collected_at": "2026-11-04T00:22:28.149Z"
         },
         {
-          "url": "https://docs.x.ai/developers/tools/code-execution",
+          "url": "https://docs.grok.com/developers/tools/code-execution",
           "last_collected_at": "2026-11-04T00:22:30.311Z"
         },
         {
-          "url": "https://docs.x.ai/developers/tools/collections-search",
+          "url": "https://docs.grok.com/developers/tools/collections-search",
           "last_collected_at": "2026-11-04T00:22:29.858Z"
         },
         {
-          "url": "https://docs.x.ai/developers/tools/overview",
+          "url": "https://docs.grok.com/developers/tools/overview",
           "last_collected_at": "2026-11-04T00:22:29.577Z"
         },
         {
-          "url": "https://docs.x.ai/developers/tools/streaming-and-sync",
+          "url": "https://docs.grok.com/developers/tools/streaming-and-sync",
           "last_collected_at": "2026-11-04T00:22:30.361Z"
         },
         {
-          "url": "https://docs.x.ai/developers/tools/web-search",
+          "url": "https://docs.grok.com/developers/tools/web-search",
           "last_collected_at": "2026-11-04T00:22:29.577Z"
         },
         {
-          "url": "https://docs.x.ai/developers/tools/x-search",
+          "url": "https://docs.grok.com/developers/tools/x-search",
           "last_collected_at": "2026-11-04T00:22:30.036Z"
         },
         {
