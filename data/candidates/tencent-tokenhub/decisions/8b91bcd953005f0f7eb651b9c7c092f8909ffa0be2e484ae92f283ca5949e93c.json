@@ -1,0 +1,9 @@
+{
+  "provider_id": "tencent-tokenhub",
+  "candidate_hash": "sha256:8b91bcd953005f0f7eb651b9c7c092f8909ffa0be2e484ae92f283ca5949e93c",
+  "decision": "accepted",
+  "decided_at": "2026-12-18T13:03:48Z",
+  "reviewed_by": "Coffeiz",
+  "reason": "聚合采集 PR #49 在该 reviewer 对当前 head 批准后合并；此记录不代表候选字段已写入正式目录。",
+  "reference": "https://github.com/Coffeiz/providerlist.dev/pull/49"
+}
