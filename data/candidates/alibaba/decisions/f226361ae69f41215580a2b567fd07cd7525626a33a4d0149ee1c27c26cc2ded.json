@@ -1,0 +1,9 @@
+{
+  "provider_id": "alibaba",
+  "candidate_hash": "sha256:f226361ae69f41215580a2b567fd07cd7525626a33a4d0149ee1c27c26cc2ded",
+  "decision": "accepted",
+  "decided_at": "2026-12-18T12:36:33Z",
+  "reviewed_by": "Coffeiz",
+  "reason": "聚合采集 PR #47 在该 reviewer 对当前 head 批准后合并；此记录不代表候选字段已写入正式目录。",
+  "reference": "https://github.com/Coffeiz/providerlist.dev/pull/47"
+}

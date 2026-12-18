@@ -1,0 +1,9 @@
+{
+  "provider_id": "volcengine",
+  "candidate_hash": "sha256:e5bd6ba207ad00fe96ccbdda2e4d844a19d5cd99c62e6bb783c9b266bace10a5",
+  "decision": "accepted",
+  "decided_at": "2026-12-18T12:36:33Z",
+  "reviewed_by": "Coffeiz",
+  "reason": "聚合采集 PR #47 在该 reviewer 对当前 head 批准后合并；此记录不代表候选字段已写入正式目录。",
+  "reference": "https://github.com/Coffeiz/providerlist.dev/pull/47"
+}
