@@ -7,7 +7,7 @@
 | Provider | `meta` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | global |
-| 观察时间（UTC） | 2026-12-18T12:37:25.357Z |
+| 观察时间（UTC） | 2026-12-18T12:51:50.871Z |
 | 前一候选指纹 | `sha256:2e8efefe1c2fe4f45361899935ece6ebf9779cb9a817796a0a7db43528edcc21` |
 | 本次候选指纹 | `sha256:2e8efefe1c2fe4f45361899935ece6ebf9779cb9a817796a0a7db43528edcc21` |
 | 来源快照 | 18 份 |
@@ -50,24 +50,24 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| global | `meta-models` · Meta Model API 通用模型目录与规格 | https://dev.meta.ai/docs/models | 2026-12-18T12:37:15.918Z | 200 | `sha256:0aaad022a8b33895cdaa108295bafd09f04f34cdc0efdf21dbbc9e0a71be4714` |
-| global | `meta-pricing` · Meta Model API 按量定价与限额 | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-18T12:37:16.160Z | 200 | `sha256:3ce50949dd701419a9f878ba72a378622f23c0f7828184c7fd9a3c93e831672e` |
-| global | `meta-subscriptions` · Muse Code 订阅计划与权益 | https://dev.meta.ai/docs/muse-code/subscriptions | 2026-12-18T12:37:16.598Z | 200 | `sha256:4f063ce8ed5df00337b3beffcec73905cd4117b6b79ffac42a2f251ff9b0e858` |
-| global | `meta-models-list` · Meta models.list 账号可用目录 API 参考（实际调用需 Key） | https://dev.meta.ai/docs/api-reference/models/list-models | 2026-12-18T12:37:17.540Z | 200 | `sha256:30f7508476c1cc02232117461f6c89a8dde488ce04a76d003124c1311a591d64` |
-| global | `meta-api-reference` · Meta Model API 通用 API 参考 | https://dev.meta.ai/docs/api-reference | 2026-12-18T12:37:18.461Z | 200 | `sha256:2aeea05d263c204d6b684518095d91702c35884dae68083d126afb3428ad9cb3` |
-| global | `meta-files-upload-api` · Files API 上传文件参考 | https://dev.meta.ai/docs/api-reference/files/upload-file | 2026-12-18T12:37:18.578Z | 200 | `sha256:6dd6d81d1f8d9be08dfb7900e5610a3c0fe52eb3b709987b73705993d5cdb656` |
-| global | `meta-files-list-api` · Files API 列表参考 | https://dev.meta.ai/docs/api-reference/files/list-files | 2026-12-18T12:37:19.344Z | 200 | `sha256:b8b47253fb2a555f55709e4b39bd9d5a3d3d967f9063652b795e5e40ab407dbc` |
-| global | `meta-files-retrieve-api` · Files API 读取文件参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file | 2026-12-18T12:37:19.054Z | 200 | `sha256:b320dce5cb2fbb65b159316d2d49ea7bea9cc0b29828df4f61d9570a808050c9` |
-| global | `meta-files-content-api` · Files API 下载文件内容参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file-content | 2026-12-18T12:37:20.312Z | 200 | `sha256:3ee048b266ae2fb19d57e8672096e6f85d71b0e54a1fb9bded5dff6f23ba6b1f` |
-| global | `meta-files-delete-api` · Files API 删除文件参考 | https://dev.meta.ai/docs/api-reference/files/delete-file | 2026-12-18T12:37:20.391Z | 200 | `sha256:b2386e31e6244a0992c2c51644caec6f9e7532f9aee32f038dc649b46088b4b7` |
-| global | `meta-files-schemas` · Files API 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/files/schemas | 2026-12-18T12:37:20.891Z | 200 | `sha256:ab8df861d2627ed9c84cab505564725ee10b91de830941b0d3ca82d503ca65f4` |
-| global | `meta-protocols` · Responses、Chat Completions 与 Messages 协议 | https://dev.meta.ai/docs/protocols | 2026-12-18T12:37:21.472Z | 200 | `sha256:7fd23090dfdf89b80aed7f0f26e396e9f8a8879b6f235a7d22cd638404753676` |
-| global | `meta-search-grounding` · Meta Model API 网页搜索工具 | https://dev.meta.ai/docs/search-grounding | 2026-12-18T12:37:22.039Z | 200 | `sha256:0495472a6fbfdd06d45771ed19416186c45ea55d7bb95e449b40c7a61f3aab9b` |
-| global | `meta-image-create-api` · Muse Image 图片生成 API 参考 | https://dev.meta.ai/docs/api-reference/images/create-image | 2026-12-18T12:37:22.832Z | 200 | `sha256:b27e64d572789b3516103d93921fcbcaaadeae9a7ce9dd44d543794bff30319c` |
-| global | `meta-image-edit-api` · Muse Image 图片编辑 API 参考 | https://dev.meta.ai/docs/api-reference/images/edit-image | 2026-12-18T12:37:24.322Z | 200 | `sha256:f535475bc6f67d046e3d37de3e8d66273c08de21a1e758e4b4dc528a56706225` |
-| global | `meta-image-schemas` · Muse Image 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/images/schemas | 2026-12-18T12:37:23.636Z | 200 | `sha256:d005dfed619f804fc98f58984218613d3e53850e67f98654175fe07ad359115f` |
-| global | `meta-voice-transcribe-api` · Muse Voice Transcribe 文件转录 API 参考 | https://dev.meta.ai/docs/api-reference/voice/transcribe | 2026-12-18T12:37:25.357Z | 200 | `sha256:ed3ca0b69166b237ec9aa445199de70c1a19c319b5144dc927f63e09f0f7e438` |
-| global | `meta-voice-realtime-api` · Muse Voice Transcribe 实时 WebSocket API 参考 | https://dev.meta.ai/docs/api-reference/voice/realtime | 2026-12-18T12:37:25.275Z | 200 | `sha256:49106eeb7d51cfe07dc9eff13d2d66b7359c2b01d959499e9954fae215c33a95` |
+| global | `meta-models` · Meta Model API 通用模型目录与规格 | https://dev.meta.ai/docs/models | 2026-12-18T12:51:43.209Z | 200 | `sha256:0e23cd522e07313eb35d456b9a9b5cf2cb16e3dc35b160c4fc4b4e015e32db12` |
+| global | `meta-pricing` · Meta Model API 按量定价与限额 | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-18T12:51:43.621Z | 200 | `sha256:6b8fab87819d656ac51ee6b9b0a07fca14d36ce4579fce90d6949eb65a5f172c` |
+| global | `meta-subscriptions` · Muse Code 订阅计划与权益 | https://dev.meta.ai/docs/muse-code/subscriptions | 2026-12-18T12:51:44.320Z | 200 | `sha256:ae4763079bc86b9b600202547e8f8cd1b105bdc462b32023ecdf288987349894` |
+| global | `meta-models-list` · Meta models.list 账号可用目录 API 参考（实际调用需 Key） | https://dev.meta.ai/docs/api-reference/models/list-models | 2026-12-18T12:51:44.091Z | 200 | `sha256:53df5aa1a6dcf055b2b826f6bf2e2062c4ea7759ee2c0ced03de60e2a7b26c66` |
+| global | `meta-api-reference` · Meta Model API 通用 API 参考 | https://dev.meta.ai/docs/api-reference | 2026-12-18T12:51:45.559Z | 200 | `sha256:0049b089a411b4065cc4aa251e9d8d12b63224565e838bdaa236a45c28241fea` |
+| global | `meta-files-upload-api` · Files API 上传文件参考 | https://dev.meta.ai/docs/api-reference/files/upload-file | 2026-12-18T12:51:44.876Z | 200 | `sha256:6fa6231074313c7225a036b967bd43010d273b21a030eb421ac654cd7394ece8` |
+| global | `meta-files-list-api` · Files API 列表参考 | https://dev.meta.ai/docs/api-reference/files/list-files | 2026-12-18T12:51:46.676Z | 200 | `sha256:a5eaf0b00dd864ddda52b6f33f580e41f78dd97b20b582c8ada2a2cccfe6bbb0` |
+| global | `meta-files-retrieve-api` · Files API 读取文件参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file | 2026-12-18T12:51:46.154Z | 200 | `sha256:aa9f95410dec35dd044944d38d0764c0378c671e2286dcb0011f6fc0484ea8b0` |
+| global | `meta-files-content-api` · Files API 下载文件内容参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file-content | 2026-12-18T12:51:47.608Z | 200 | `sha256:144de29278fe175dd847e31bfb472d029a753bc4cfd1572cdf9287f921670ebe` |
+| global | `meta-files-delete-api` · Files API 删除文件参考 | https://dev.meta.ai/docs/api-reference/files/delete-file | 2026-12-18T12:51:47.498Z | 200 | `sha256:de7423c60f9ee38fc82af0f37fd93eb8a33b4853c15df3bb37c29916307651b1` |
+| global | `meta-files-schemas` · Files API 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/files/schemas | 2026-12-18T12:51:48.144Z | 200 | `sha256:bf9d2eaced7b3c0e321fcc4b1be1aa6c8668a6703bc981f9694f4e301cd8c599` |
+| global | `meta-protocols` · Responses、Chat Completions 与 Messages 协议 | https://dev.meta.ai/docs/protocols | 2026-12-18T12:51:48.516Z | 200 | `sha256:86f8b0a3c7978b8f4acd029f18c4e75014e81684d53f7b69748b238bd6b11969` |
+| global | `meta-search-grounding` · Meta Model API 网页搜索工具 | https://dev.meta.ai/docs/search-grounding | 2026-12-18T12:51:49.058Z | 200 | `sha256:42dc14a1e7f28ec898dd2ed63166cd1e27a280c315d3b8696350a94eb000e408` |
+| global | `meta-image-create-api` · Muse Image 图片生成 API 参考 | https://dev.meta.ai/docs/api-reference/images/create-image | 2026-12-18T12:51:49.044Z | 200 | `sha256:0abd9af73fd682206344dc34e525922dad7fa9dfe8dadfc2f6569374bbecff69` |
+| global | `meta-image-edit-api` · Muse Image 图片编辑 API 参考 | https://dev.meta.ai/docs/api-reference/images/edit-image | 2026-12-18T12:51:49.806Z | 200 | `sha256:7118180d6f9150ae24a89f2efff6bbad651694791a5c9c596f72ccb9820f91d1` |
+| global | `meta-image-schemas` · Muse Image 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/images/schemas | 2026-12-18T12:51:49.770Z | 200 | `sha256:341cea29cd009739d2556245e2ec9645ac8c481d92bb1c729f353aa1b3a7f673` |
+| global | `meta-voice-transcribe-api` · Muse Voice Transcribe 文件转录 API 参考 | https://dev.meta.ai/docs/api-reference/voice/transcribe | 2026-12-18T12:51:50.514Z | 200 | `sha256:09629e906815f162ecf1915453943d8f9bb7d4a71a62f7d3b6fbe64efab1b147` |
+| global | `meta-voice-realtime-api` · Muse Voice Transcribe 实时 WebSocket API 参考 | https://dev.meta.ai/docs/api-reference/voice/realtime | 2026-12-18T12:51:50.871Z | 200 | `sha256:04c1014124329dc717bd8354b5ee11a01bb30c11d606b20a1949a6ec4f0e6ed2` |
 
 ## meta 专属证据与核对说明
 
