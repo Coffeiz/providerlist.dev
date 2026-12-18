@@ -1,0 +1,77 @@
+id = "deepseek-v4.1-flash-1214"
+model_ref = "deepseek/deepseek-v4-1-flash-1214"
+status = "active"
+
+[[pricing]]
+currency = "USD"
+deployment = "国际"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.15"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.2"
+
+[[pricing]]
+currency = "USD"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.141"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.131"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "德国（法兰克福）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.141"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.131"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "美国（弗吉尼亚）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.141"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.131"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "日本（东京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.141"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.131"

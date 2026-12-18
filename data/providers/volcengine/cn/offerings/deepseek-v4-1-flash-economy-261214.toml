@@ -1,0 +1,3 @@
+id = "deepseek-v4-1-flash-economy-261214"
+model_ref = "deepseek/deepseek-v4-1-flash-1214"
+status = "active"

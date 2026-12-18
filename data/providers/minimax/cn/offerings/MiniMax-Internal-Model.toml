@@ -1,0 +1,24 @@
+id = "MiniMax-Internal-Model"
+model_ref = "minimax/minimax-internal-model"
+status = "active"
+
+[links]
+pricing = "https://platform.minimax.cn/docs/pricing/overview#models/text"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "5.00"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "20.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.30"

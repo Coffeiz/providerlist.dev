@@ -169,3 +169,27 @@ test('MiniMax IR 按市场保留目录与价格观察，不将混合来源直接
   assert.ok(ir.review_items.some(({ id }) => id === 'minimax-observations-await-complete-domain-mapping'));
   assert.deepEqual(validateProviderCollectionIR(ir, documents.map(({ metadata }) => metadata)), []);
 });
+
+test('current FAQ and third-party pricing retain one API ID and separate price observations', () => {
+  const catalog = `## Available Models
+### LLM
+#### Official Models
+| Model | Description |
+| --- | --- |
+| [MiniMax-M4](https://example.com/m4) | Standard |
+| [MiniMax-M4](https://example.com/m4) US Hosting (by partners) | US |
+## Retired & Closed-Enrollment Models
+`;
+  const pricing = `All prices are in USD.
+### Third-Party Models
+| Model | Input $ / M tokens | Output $ / M tokens | Prompt caching Read $ / M tokens |
+| --- | --- | --- | --- |
+| **DeepSeek-Flash** (Peak) | $0.30 | $1.20 | $0.006 |
+| **DeepSeek-Flash** (Off-peak) | $0.15 | $0.60 | $0.003 |
+`;
+  const facts = parseMiniMaxMarketFacts('global', docs(catalog, pricing, ''));
+  assert.deepEqual(facts.models.map(({ model_id }) => model_id), ['DeepSeek-Flash', 'MiniMax-M4']);
+  assert.deepEqual(facts.models[0]?.pricing_rows.map(({ values }) => values[0]), [
+    'DeepSeek-Flash (Peak)', 'DeepSeek-Flash (Off-peak)',
+  ]);
+});

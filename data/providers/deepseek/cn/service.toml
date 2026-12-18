@@ -79,8 +79,8 @@ name = "ori_question"
 type = "string"
 required = false
 min = 1
-max = 128
-description = "触发搜索的用户原始问题，1～128 个字符，有助于更好地理解搜索意图，传 null 视为未提供。"
+max = 10000
+description = "触发搜索的用户原始问题，1～10000 个字符，有助于更好地理解搜索意图，传 null 视为未提供。"
 route_mappings = [ "ori_question" ]
 
 [[capabilities.parameters]]
@@ -129,7 +129,7 @@ documentation = "https://api-docs.deepseek.com/zh-cn/guides/search/"
 name = "query"
 kind = "text"
 required = true
-description = "搜索词，1～128 个 Unicode 字符，不能全为空白，支持下方列出的搜索语法。"
+description = "搜索词，1～10000 个 Unicode 字符，不能全为空白，支持下方列出的搜索语法。"
 
 [[capabilities.output]]
 kind = "structured"

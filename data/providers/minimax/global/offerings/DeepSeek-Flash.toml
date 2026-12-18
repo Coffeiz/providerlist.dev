@@ -1,0 +1,50 @@
+id = "DeepSeek-Flash"
+model_ref = "deepseek/deepseek-v4-1-flash-1214"
+status = "active"
+
+[links]
+pricing = "https://platform.minimax.io/docs/pricing/overview#models/text"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.conditions]]
+field = "time_period"
+value = "peak"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.30"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.20"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.006"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.conditions]]
+field = "time_period"
+value = "off_peak"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.15"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.60"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.003"

@@ -12,7 +12,7 @@ region = "华北2（北京）"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "1"
+value = "2"
 
 [[pricing.rates]]
 metric = "output"

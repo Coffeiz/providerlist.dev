@@ -3,7 +3,7 @@ import type { IngestSource } from '../../types.ts';
 /** xAI 全球 API 的模型列表、价格、Route 与多模态能力文档。 */
 export const XAI_INGEST_SOURCES: readonly IngestSource[] = [
   ...([
-    ['subscription-pricing', 'X Subscription 套餐周期、价格与用量倍率', 'https://docs.x.ai/x-subscription/pricing', 'plan', 'public'],
+    ['subscription-pricing', 'X Subscription 套餐周期、价格与用量倍率', 'https://docs.grok.com/x-subscription/pricing', 'plan', 'public'],
     ['models', 'Grok 与多模态模型目录', 'https://docs.x.ai/developers/models', 'model_catalog', 'public'],
     ['pricing', 'xAI API 模型与功能定价', 'https://docs.x.ai/developers/pricing', 'pricing', 'public'],
     ['models-api', 'Inference API 模型清单端点（调用需账号 API Key）', 'https://docs.x.ai/developers/rest-api-reference/inference/models', 'api', 'account_scoped'],

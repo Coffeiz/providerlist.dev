@@ -1,0 +1,45 @@
+id = "MiniMax-M4-Highspeed"
+model_ref = "minimax/minimax-m4-highspeed"
+status = "active"
+
+[links]
+pricing = "https://platform.minimax.io/docs/pricing/overview#models/text"
+
+[[pricing]]
+currency = "USD"
+region = "global"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.60"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "6.20"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.10"
+
+# Partner hosting uses api-us.minimax.io.
+[[pricing]]
+currency = "USD"
+region = "us"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "2.40"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "9.30"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.15"

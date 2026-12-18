@@ -1,0 +1,32 @@
+id = "kimi-k3.1-pro-prime"
+model_ref = "moonshotai/kimi-k3-1-pro-prime"
+status = "active"
+
+[[pricing]]
+currency = "USD"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.184"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "19.222"
+
+[[pricing]]
+currency = "USD"
+deployment = "国际"
+region = "新加坡"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.2"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "20"
