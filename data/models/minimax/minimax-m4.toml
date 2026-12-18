@@ -1,6 +1,15 @@
-name = "minimax-m4"
+# Source: https://platform.minimax.cn/docs/guides/text-models-matrix
+name = "MiniMax-M4"
 type = "chat"
 release_date = "2026-12-03"
 
 [limits]
 context = 1000000
+output = 256000
+
+[modalities]
+input = ["text", "image", "video"]
+output = ["text"]
+
+[capabilities]
+reasoning = ["low", "medium", "high", "xhigh", "max"]

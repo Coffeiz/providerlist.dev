@@ -1,4 +1,4 @@
 id = "deepseek-v4-1-flash-261214"
-model_ref = "unknown"
+model_ref = "deepseek/deepseek-v4-1-flash-1214"
 status = "active"
 pricing = []

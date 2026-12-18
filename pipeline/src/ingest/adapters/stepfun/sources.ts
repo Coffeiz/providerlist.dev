@@ -43,7 +43,7 @@ export const STEPFUN_INGEST_SOURCES: readonly IngestSource[] = [
     ['video-guide', 'Video Understanding Guide', '/docs/en/guides/developer/video-chat.md', 'capability'],
     ['voice-guide', 'Voice Interaction Guide', '/docs/en/guides/developer/tts.md', 'capability'],
     ['step-plan-overview', 'Step Plan Overview', '/docs/en/step-plan/overview.md', 'plan'],
-    ['step-plan-upgrade', 'Step Plan Upgrade Notice', '/docs/en/step-plan/upgrade-notice.md', 'plan'],
+    ['step-plan-upgrade', 'Step Plan Upgrade Notice', '/docs/en/announcements/step-plan-upgrade.md', 'plan'],
     ['step-plan-quickstart', 'Step Plan Quickstart', '/docs/en/step-plan/quick-start.md', 'plan'],
     ['step-plan-reasoning', 'Step Plan Reasoning API', '/docs/en/step-plan/integrations/reasoning-api.md', 'api'],
     ['step-plan-tools', 'Step Plan Tool Integrations', '/docs/en/step-plan/tool-integrations.md', 'capability'],

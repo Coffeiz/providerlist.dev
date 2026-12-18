@@ -3,11 +3,11 @@ model_ref = "minimax/minimax-m4"
 status = "active"
 
 [links]
-pricing = "https://platform.minimax.io/docs/pricing/overview"
-documentation = "https://platform.minimax.io/docs/guides/text-generation"
+pricing = "https://platform.minimax.io/docs/pricing/overview#models/text"
 
 [[pricing]]
 currency = "USD"
+region = "global"
 
 [[pricing.rates]]
 metric = "input"
@@ -23,3 +23,23 @@ value = "3.10"
 metric = "cache_read"
 unit = "per_1m_tokens"
 value = "0.05"
+
+# Partner hosting uses api-us.minimax.io.
+[[pricing]]
+currency = "USD"
+region = "us"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.20"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "4.65"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.075"

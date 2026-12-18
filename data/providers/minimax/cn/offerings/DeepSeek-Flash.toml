@@ -1,0 +1,50 @@
+id = "DeepSeek-Flash"
+model_ref = "deepseek/deepseek-v4-1-flash-1214"
+status = "active"
+
+[links]
+pricing = "https://platform.minimax.cn/docs/pricing/overview#models/text"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.conditions]]
+field = "time_period"
+value = "peak"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "2.00"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "8.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.04"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.conditions]]
+field = "time_period"
+value = "off_peak"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.00"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "4.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.02"

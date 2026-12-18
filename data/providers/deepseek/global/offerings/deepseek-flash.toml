@@ -1,5 +1,5 @@
 id = "deepseek-flash"
-model_ref = "deepseek/deepseek-flash"
+model_ref = "deepseek/deepseek-v4-1-flash-1214"
 status = "active"
 
 [links]

@@ -118,7 +118,7 @@ interface MarkdownTable {
 }
 
 const AVAILABLE_HEADING = /^##\s+(可用模型|Available Models)\s*$/i;
-const HISTORICAL_HEADING = /^##\s+(历史模型|Retired Models|Historical Models)\s*$/i;
+const HISTORICAL_HEADING = /^##\s+(历史模型|已下线与停开模型|Retired Models|Historical Models|Retired & Closed-Enrollment Models)\s*$/i;
 
 function cellsFor(line: string): string[] | null {
   const trimmed = line.trim();
@@ -183,6 +183,8 @@ function parseCatalogRows(
       if (!inTable) headers = cells.map(cleanCell);
       continue;
     }
+    // Partner hosting reuses the same API ID. Its separate rate remains in the pricing observations.
+    if (/\bUS Hosting \(by partners\)/i.test(cells[0] ?? '')) continue;
     const id = modelIdFromCell(cells[0] ?? '');
     if (!id) continue;
     const item: CatalogModel = {
@@ -559,7 +561,14 @@ export function parseMiniMaxMarketFacts(
   const musicModelOverview = documents.music_model_overview
     ? parseMusicModelOverview(documents.music_model_overview)
     : { current_model_ids: [], legacy_model_ids: [] };
-  const modelIds = [...new Set([...models.map((model) => model.model_id), ...pricingIds, ...musicPricingIds])];
+  // Current text pricing can list API IDs absent from the FAQ catalog.
+  const textPricingIds = parseMarkdownTables(documents.pricing)
+    .filter(({ section }) => /^(?:官方模型|三方模型|first-party models|official models|third-party models)$/i.test(section))
+    .flatMap(({ rows }) => rows.flatMap(([label]) => {
+      const id = label?.match(/^(?:[^\s(（]+-[^\s(（]+)/)?.[0];
+      return id ? [id] : [];
+    }));
+  const modelIds = [...new Set([...models.map((model) => model.model_id), ...pricingIds, ...musicPricingIds, ...textPricingIds])];
   const prices = pricingRows(documents.pricing, modelIds);
   const serviceCapabilities: MiniMaxMarketFacts['capabilities'][number][] = [];
   const planMultipliers: MiniMaxMarketFacts['plan_multipliers'][number][] = [];
