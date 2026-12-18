@@ -79,8 +79,8 @@ name = "ori_question"
 type = "string"
 required = false
 min = 1
-max = 128
-description = "触发搜索的用户原始问题，1～128 个字符，有助于更好地理解搜索意图，传 null 视为未提供。"
+max = 10000
+description = "触发搜索的用户原始问题，1～10000 个字符，有助于更好地理解搜索意图，传 null 视为未提供。"
 route_mappings = [ "ori_question" ]
 
 [[capabilities.parameters]]
