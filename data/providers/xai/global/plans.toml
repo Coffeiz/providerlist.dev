@@ -12,7 +12,7 @@ billing_period = "year"
 price = "0"
 
 [plans.links]
-official = "https://docs.x.ai/x-subscription/pricing"
+official = "https://docs.grok.com/x-subscription/pricing"
 
 [[plans]]
 id = "xai-global-subscription-plus"
@@ -28,7 +28,7 @@ billing_period = "year"
 price = "80"
 
 [plans.links]
-official = "https://docs.x.ai/x-subscription/pricing"
+official = "https://docs.grok.com/x-subscription/pricing"
 
 [[plans]]
 id = "xai-global-subscription-premium"
@@ -45,7 +45,7 @@ billing_period = "year"
 price = "300"
 
 [plans.links]
-official = "https://docs.x.ai/x-subscription/pricing"
+official = "https://docs.grok.com/x-subscription/pricing"
 
 [[plans]]
 id = "xai-global-subscription-super"
@@ -62,7 +62,7 @@ billing_period = "year"
 price = "1000"
 
 [plans.links]
-official = "https://docs.x.ai/x-subscription/pricing"
+official = "https://docs.grok.com/x-subscription/pricing"
 
 [[plans]]
 id = "xai-global-subscription-ultra"
@@ -79,7 +79,7 @@ billing_period = "year"
 price = "2000"
 
 [plans.links]
-official = "https://docs.x.ai/x-subscription/pricing"
+official = "https://docs.grok.com/x-subscription/pricing"
 
 [[plans]]
 id = "xai-global-teams-premium"
@@ -92,7 +92,7 @@ billing_period = "month"
 price = "30"
 
 [plans.links]
-official = "https://docs.x.ai/x-subscription/pricing"
+official = "https://docs.grok.com/x-subscription/pricing"
 
 [[plans]]
 id = "xai-global-teams-super"
@@ -105,7 +105,7 @@ billing_period = "month"
 price = "100"
 
 [plans.links]
-official = "https://docs.x.ai/x-subscription/pricing"
+official = "https://docs.grok.com/x-subscription/pricing"
 
 [[plans]]
 id = "xai-global-teams-ultra"
@@ -130,4 +130,4 @@ billing_period = "month"
 price = "200"
 
 [plans.links]
-official = "https://docs.x.ai/x-subscription/pricing"
+official = "https://docs.grok.com/x-subscription/pricing"
