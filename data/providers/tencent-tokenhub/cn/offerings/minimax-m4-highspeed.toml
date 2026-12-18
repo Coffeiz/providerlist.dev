@@ -1,3 +1,4 @@
 id = "minimax-m4-highspeed"
 model_ref = "minimax/minimax-m4-highspeed"
 status = "active"
+pricing = []

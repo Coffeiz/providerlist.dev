@@ -934,16 +934,17 @@ function mapXaiProviderFacts(documents: readonly CapturedDocument[], ir: Provide
   const endpointHeader = endpointTable?.headers ?? [];
   const baseUrlRow = endpointTable?.rows.find(([label]) => label?.trim().toLowerCase() === 'base url') ?? [];
   const tableGlobalBaseUrl = baseUrlRow[endpointHeader.findIndex((header) => header.includes('global endpoint'))]?.replaceAll('`', '').trim();
-  const globalApiDocument = [chatDoc, responsesDoc, byId.get('xai-models-api')]
-    .find((document) => /https:\/\/api\.x\.ai\/v1(?:[\s"'\x60/]|$)/.test(document?.body ?? ''));
-  const globalBaseUrl = tableGlobalBaseUrl ?? (globalApiDocument ? 'https://api.x.ai/v1' : undefined);
+  const globalApiPattern = /https:\/\/api\.(?:grok\.com|x\.ai)\/v1(?=[\s"'\x60/]|$)/;
+  const globalApiDocument = [byId.get('xai-quickstart'), chatDoc, responsesDoc, byId.get('xai-models-api')]
+    .find((document) => globalApiPattern.test(document?.body ?? ''));
+  const globalBaseUrl = tableGlobalBaseUrl || globalApiDocument?.body.match(globalApiPattern)?.[0];
   const usBaseUrl = baseUrlRow[endpointHeader.findIndex((header) => header.includes('us regional endpoint'))]?.replaceAll('`', '').trim();
-  const realtimeUrl = voiceDoc?.body.match(/wss:\/\/api\.x\.ai\/v1\/realtime/i)?.[0];
+  const realtimeUrl = voiceDoc?.body.match(/wss:\/\/api\.(?:grok\.com|x\.ai)\/v1\/realtime/i)?.[0];
   const realtimeBaseUrl = realtimeUrl?.replace(/\/realtime$/i, '');
   const endpointDefinitions = [
-    ...(globalBaseUrl && /^https:\/\/api\.x\.ai\/v1$/.test(globalBaseUrl) ? [{ id: 'global', base_url: globalBaseUrl, api_region: 'Global', ref: tableGlobalBaseUrl ? pricing.source.id : globalApiDocument!.source.id }] : []),
-    ...(realtimeBaseUrl && /^wss:\/\/api\.x\.ai\/v1$/.test(realtimeBaseUrl) ? [{ id: 'global-wss', base_url: 'https://api.x.ai/v1', api_region: 'Global', ref: voiceDoc!.source.id }] : []),
-    ...(usBaseUrl && /^https:\/\/us\.api\.x\.ai\/v1$/.test(usBaseUrl) ? [{ id: 'us-regional', base_url: usBaseUrl, api_region: 'United States', region_code: 'US', ref: pricing.source.id }] : []),
+    ...(globalBaseUrl && /^https:\/\/api\.(?:grok\.com|x\.ai)\/v1$/.test(globalBaseUrl) ? [{ id: 'global', base_url: globalBaseUrl, api_region: 'Global', ref: tableGlobalBaseUrl ? pricing.source.id : globalApiDocument!.source.id }] : []),
+    ...(realtimeBaseUrl && /^wss:\/\/api\.(?:grok\.com|x\.ai)\/v1$/.test(realtimeBaseUrl) ? [{ id: 'global-wss', base_url: realtimeBaseUrl.replace(/^wss:/, 'https:'), api_region: 'Global', ref: voiceDoc!.source.id }] : []),
+    ...(usBaseUrl && /^https:\/\/us\.api\.(?:grok\.com|x\.ai)\/v1$/.test(usBaseUrl) ? [{ id: 'us-regional', base_url: usBaseUrl, api_region: 'United States', region_code: 'US', ref: pricing.source.id }] : []),
     ...(byId.has('xai-collections-api') && /https:\/\/management-api\.x\.ai\/v1\/?/.test(byId.get('xai-collections-api')!.body) ? [{ id: 'management', base_url: 'https://management-api.x.ai/v1', api_region: 'Global', ref: 'xai-collections-api' }] : []),
   ];
   const endpoints = endpointDefinitions.map(({ id, base_url, api_region, region_code, ref }) => {

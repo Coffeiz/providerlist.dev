@@ -1,3 +1,4 @@
 id = "cloudcomputer-appuse"
 model_ref = "unknown"
 status = "active"
+pricing = []

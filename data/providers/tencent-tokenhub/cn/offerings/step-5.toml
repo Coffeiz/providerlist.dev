@@ -1,3 +1,4 @@
 id = "step-5"
 model_ref = "stepfun/step-5"
 status = "active"
+pricing = []
