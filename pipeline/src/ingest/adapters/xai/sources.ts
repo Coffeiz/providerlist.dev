@@ -4,6 +4,7 @@ import type { IngestSource } from '../../types.ts';
 export const XAI_INGEST_SOURCES: readonly IngestSource[] = [
   ...([
     ['subscription-pricing', 'X Subscription 套餐周期、价格与用量倍率', 'https://docs.grok.com/x-subscription/pricing', 'plan', 'public'],
+    ['quickstart', 'Grok API Quickstart', 'https://docs.grok.com/developers/quickstart', 'api', 'public'],
     ['models', 'Grok 与多模态模型目录', 'https://docs.grok.com/developers/models', 'model_catalog', 'public'],
     ['pricing', 'xAI API 模型与功能定价', 'https://docs.grok.com/developers/pricing', 'pricing', 'public'],
     ['models-api', 'Inference API 模型清单端点（调用需账号 API Key）', 'https://docs.grok.com/developers/rest-api-reference/inference/models', 'api', 'account_scoped'],

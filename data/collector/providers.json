@@ -648,26 +648,6 @@
           "last_collected_at": "2026-11-03T21:30:36.843Z"
         },
         {
-          "url": "https://platform.stepfun.ai/docs/en/api-reference/files/create.md",
-          "last_collected_at": "2026-11-03T21:30:34.378Z"
-        },
-        {
-          "url": "https://platform.stepfun.ai/docs/en/api-reference/files/delete.md",
-          "last_collected_at": "2026-11-03T21:30:35.426Z"
-        },
-        {
-          "url": "https://platform.stepfun.ai/docs/en/api-reference/files/object.md",
-          "last_collected_at": "2026-11-03T21:30:35.858Z"
-        },
-        {
-          "url": "https://platform.stepfun.ai/docs/en/api-reference/files/retrieve-content.md",
-          "last_collected_at": "2026-11-03T21:30:35.400Z"
-        },
-        {
-          "url": "https://platform.stepfun.ai/docs/en/api-reference/files/retrieve.md",
-          "last_collected_at": "2026-11-03T21:30:34.977Z"
-        },
-        {
           "url": "https://platform.stepfun.ai/docs/en/api-reference/models/list.md",
           "last_collected_at": "2026-11-03T21:30:33.918Z"
         },
