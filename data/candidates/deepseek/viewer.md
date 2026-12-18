@@ -8,7 +8,7 @@
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | global / cn |
 | 观察时间（UTC） | 2026-12-18T03:11:15.919Z |
-| 前一候选指纹 | `sha256:8c87ff97f3381d105a35dbb5fd952ca8e688833dc40d0cbe26aee99e3b4dc599` |
+| 前一候选指纹 | `sha256:b5bfb953804574aaa69644836fe7c94e05841c4d7da3b122a50784715bc19657` |
 | 本次候选指纹 | `sha256:b5bfb953804574aaa69644836fe7c94e05841c4d7da3b122a50784715bc19657` |
 | 来源快照 | 12 份 |
 
@@ -16,18 +16,11 @@
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 8 项，更新 4 项，缺席待核实 0 项。
+变更统计：新增 8 项，更新 0 项，缺席待核实 0 项。
 
 ## 字段变化
 
 ### 市场 / cn
-
-#### Capability / cn-web-search › Operation / search
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| 参数（parameters） › 记录 ori_question › 说明（description） | 更新 | 触发搜索的用户原始问题，1～128 个字符，有助于更好地理解搜索意图，传 null 视为未提供。 | 触发搜索的用户原始问题，1～10000 个字符，有助于更好地理解搜索意图，传 null 视为未提供。 |
-| 参数（parameters） › 记录 ori_question › 最大值（max） | 更新 | 128 | 10,000 |
 
 #### Model / deepseek-flash
 
@@ -44,13 +37,6 @@
 | prices › 记录 deepseek-v4-pro › operation ref | 新增 | 未记录 | 未记录 |
 
 ### 市场 / global
-
-#### Capability / global-web-search › Operation / search
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| 参数（parameters） › 记录 ori_question › 说明（description） | 更新 | The user's original question that triggered the search, between 1 and 128 characters, to improve query understanding, with null treated as not provided. | The user's original question that triggered the search, between 1 and 10000 characters, to improve query understanding, with null treated as not provided. |
-| 参数（parameters） › 记录 ori_question › 最大值（max） | 更新 | 128 | 10,000 |
 
 #### Model / deepseek-flash
 

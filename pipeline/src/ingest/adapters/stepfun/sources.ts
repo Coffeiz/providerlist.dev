@@ -83,6 +83,7 @@ export const STEPFUN_INGEST_SOURCES: readonly IngestSource[] = [
     url: `https://platform.stepfun.ai${pathname}`,
     enabled: true,
     accept: 'text/markdown, text/plain;q=0.9',
+    ...(suffix === 'messages-api' ? { timeout_ms: 30_000 } : {}),
     max_bytes: 2 * 1024 * 1024,
     adapter_id: 'stepfun',
   })),
