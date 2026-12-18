@@ -1,0 +1,9 @@
+{
+  "provider_id": "zhipu",
+  "candidate_hash": "sha256:e10f93167fb62d2be995709478bb2f5e7d9bd9b349cde195e23c8678f438fa2c",
+  "decision": "accepted",
+  "decided_at": "2026-12-18T12:05:29Z",
+  "reviewed_by": "Coffeiz",
+  "reason": "聚合采集 PR #44 在该 reviewer 对当前 head 批准后合并；此记录不代表候选字段已写入正式目录。",
+  "reference": "https://github.com/Coffeiz/providerlist.dev/pull/44"
+}

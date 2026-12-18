@@ -1,0 +1,9 @@
+{
+  "provider_id": "xiaomi",
+  "candidate_hash": "sha256:e79ed122f0bc4f1740dc3f0223183d0d4b5867dc9d7abe559fef61c9f057b2a1",
+  "decision": "accepted",
+  "decided_at": "2026-12-18T12:05:29Z",
+  "reviewed_by": "Coffeiz",
+  "reason": "聚合采集 PR #44 在该 reviewer 对当前 head 批准后合并；此记录不代表候选字段已写入正式目录。",
+  "reference": "https://github.com/Coffeiz/providerlist.dev/pull/44"
+}
