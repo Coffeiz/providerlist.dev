@@ -13,10 +13,17 @@ function prefersMarkdown(accept: string): boolean {
   );
 }
 
+/**
+ * Markdown 文档的正式地址。
+ *
+ * 市场维度没有独立地址：市场内容并入服务商页（能力页同理），
+ * 所以 `/providers/<id>/<market>.md` 指向服务商页，
+ * `/providers/<id>/<market>/capabilities/<kind>.md` 指向该能力页。
+ */
 function canonicalFor(path: string): string {
   const base = path.replace(/(?:\/part-\d+)?\.md$/, '');
   const match = base.match(/^(.*\/providers\/[^/]+)\/([\w-]+)(\/capabilities\/[^/]+)?$/);
-  if (match) return match[1] + (match[3] ?? '') + '/?service=' + match[2];
+  if (match) return match[1] + (match[3] ?? '') + '/';
   return base + '/';
 }
 
@@ -57,10 +64,9 @@ export async function serveDocument(request: Request, env: Env): Promise<Respons
     if (!result.ok && result.status !== 304) return result;
     headers.set('Content-Type', 'text/markdown; charset=utf-8');
     headers.set('Link', '<https://providerlist.dev' + canonicalFor(url.pathname) + '>; rel="canonical"');
-    if (direct) {
-      headers.set('X-Robots-Tag', 'noindex');
-      headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
-    }
+    // Markdown 是同一页面的另一种表示，不是独立页面：两种取法都不进索引。
+    headers.set('X-Robots-Tag', 'noindex');
+    if (direct) headers.set('Cache-Control', 'public, max-age=0, must-revalidate');
   }
   return new Response(request.method === 'HEAD' ? null : result.body, { status: result.status, headers });
 }

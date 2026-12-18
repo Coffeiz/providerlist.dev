@@ -42,9 +42,17 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
   add(
     '/providers',
     t('AI providers', 'AI 服务商'),
-    providers.map(({ provider, services }) =>
-      go([provider.name, ...services.map((s) => s.id)].join(' · '), '/providers/' + segment(provider.id)),
-    ),
+    [
+      paragraph(
+        t(
+          'Every provider is recorded per market: what it offers now, how it is called and how it is priced. Prices keep their original currency and their conditions.',
+          '每个服务商都按市场记录：当前供应什么、如何调用、如何定价。价格保留原始币种与生效条件。',
+        ),
+      ),
+      ...providers.map(({ provider, services }) =>
+        go([provider.name, ...services.map((s) => s.id)].join(' · '), '/providers/' + segment(provider.id)),
+      ),
+    ],
     { entity: dataset },
   );
 
@@ -61,7 +69,10 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
       const market = segment(service.id);
       if (market === 'capabilities') throw Error('Reserved market path');
       const marketPath = root + '/' + market;
-      const canonical = prefix + root + '/?service=' + market;
+      // 市场维度不再是独立地址：市场内容并入服务商页，正式地址只保留服务商页。
+      // 市场小节用页内锚点定位，能力页同理。
+      const canonical = prefix + root + '/';
+      const marketHref = prefix + root + '/#' + market;
       const label = provider.name + ' · ' + market;
       const intro = [
         heading(label, market),
@@ -102,7 +113,7 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
       for (const cap of service.capabilities ?? []) {
         const kind = segment(cap.kind);
         const target = root + '/capabilities/' + kind;
-        const href = prefix + target + '/?service=' + market;
+        const href = prefix + target + '/';
         const entry = link(label + ' · ' + kind, href, prefix + marketPath + '/capabilities/' + kind + '.md');
         const blocks = [
           heading(label + ' · ' + kind),
@@ -176,7 +187,7 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
         if (active && cached.length) cache.push(combine([detail, modelLink(model), rates(cached, t)]));
       }
       overview.push(
-        link(label, canonical, prefix + marketPath + '.md'),
+        link(label, marketHref, prefix + marketPath + '.md'),
         ...intro,
         ...entries.map((entry) => ({ ...entry, detailOnly: true })),
       );
@@ -189,7 +200,15 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
       summary: true,
     });
   }
-  add('/capabilities', t('Service capabilities', '服务能力'), capabilityLinks);
+  add('/capabilities', t('Service capabilities', '服务能力'), [
+    paragraph(
+      t(
+        'Service capabilities are independent of models: web search, file processing and batch jobs belong to a provider and a market, and carry their own prices.',
+        '服务能力独立于模型：网页搜索、文件处理与批量任务归属于某个服务商与市场，并单独计价。',
+      ),
+    ),
+    ...capabilityLinks,
+  ]);
   const types = [...new Set(models.map((model) => model.type ?? 'unknown'))].sort();
   const comparisons = [];
   for (const [a, b] of pairs) {
@@ -202,6 +221,12 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
       path,
       title,
       [
+        paragraph(
+          t(
+            'Context window, maximum output and current supply of both models side by side. Only matching currencies, units, markets and terms are comparable.',
+            '两个模型的上下文窗口、最大输出与当前供应对照。只有币种、单位、市场与条件一致时才可比。',
+          ),
+        ),
         table(
           [t('Model', '模型'), t('Released', '发布'), t('Context', '上下文'), t('Max output', '最大输出')],
           pair.map((m) => [modelLink(m), m.release_date, m.limits?.context, m.limits?.output]),
@@ -229,21 +254,48 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
     add(
       '/types/' + segment(type),
       type + t(' models', ' 模型'),
-      models.filter((m) => (m.type ?? 'unknown') === type).map(modelLink),
+      [
+        paragraph(
+          t(
+            'Models of this type with their release dates and specifications. Registration does not imply current supply — check each model page.',
+            '该类型的模型及其发布日期与规格。收录不代表当前有供应，请查看各模型页。',
+          ),
+        ),
+        ...models.filter((m) => (m.type ?? 'unknown') === type).map(modelLink),
+      ],
     );
   }
   add(
     '/topics/latest',
     t('Latest models by release date', '按发布日期排列的新模型'),
-    models
-      .filter((m) => m.release_date)
-      .sort((a, b) => b.release_date.localeCompare(a.release_date))
-      .map((m) => go(m.release_date + ' · ' + m.name, modelPath(m))),
+    [
+      paragraph(
+        t(
+          'Models ordered by release date, newest first. A release date records when a model appeared, not whether a provider offers it today.',
+          '按发布日期排序的模型，最新在前。发布日期只说明模型何时出现，不代表今天有服务商在供应。',
+        ),
+      ),
+      ...models
+        .filter((m) => m.release_date)
+        .sort((a, b) => b.release_date.localeCompare(a.release_date))
+        .map((m) => go(m.release_date + ' · ' + m.name, modelPath(m))),
+    ],
     { standalone: true },
   );
-  add('/topics/cache', t('Active cache rates by market and TTL', '在供缓存费率 · 按市场和 TTL 区分'), cache, {
-    standalone: true,
-  });
+  add(
+    '/topics/cache',
+    t('Active cache rates by market and TTL', '在供缓存费率 · 按市场和 TTL 区分'),
+    [
+      paragraph(
+        t(
+          'Cache read and cache write rates for models that are currently listed as available, separated by market and TTL. Compare the same currency, unit and conditions before drawing conclusions.',
+          '当前在供模型的缓存读取与缓存写入费率，按市场与 TTL 区分。请先对齐币种、单位与条件再下结论。',
+        ),
+      ),
+      ...cache,
+    ],
+    { standalone: true },
+  );
   for (const model of models) {
     const rows = supply.get(model.id) ?? [];
     const facts = [
