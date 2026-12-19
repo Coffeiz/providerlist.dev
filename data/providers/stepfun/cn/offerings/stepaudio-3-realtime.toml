@@ -1,3 +1,4 @@
 id = "stepaudio-3-realtime"
 model_ref = "stepfun/stepaudio-3-realtime"
 status = "active"
+pricing = []
