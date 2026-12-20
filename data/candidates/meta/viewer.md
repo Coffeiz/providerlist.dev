@@ -7,8 +7,8 @@
 | Provider | `meta` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | global |
-| 观察时间（UTC） | 2026-12-19T03:04:56.852Z |
-| 前一候选指纹 | `sha256:2e8efefe1c2fe4f45361899935ece6ebf9779cb9a817796a0a7db43528edcc21` |
+| 观察时间（UTC） | 2026-12-20T02:50:12.030Z |
+| 前一候选指纹 | `sha256:c0ef883666651c55583d79373a2a82c35b8ef08ff3a940458eda31c068aac8a3` |
 | 本次候选指纹 | `sha256:c0ef883666651c55583d79373a2a82c35b8ef08ff3a940458eda31c068aac8a3` |
 | 来源快照 | 18 份 |
 
@@ -16,137 +16,9 @@
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 6 项，更新 36 项，缺席待核实 0 项。
+变更统计：新增 6 项，更新 0 项，缺席待核实 0 项。
 
 ## 字段变化
-
-### 文档观察
-
-#### 来源 / meta-api-reference
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| api mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：Containers : GET /v1/containers (list), GET /v1/containers/{container_id} (retrieve), and /v1/containers/{container_id}/files to upload, list, retrieve, download and delete files — manage the containers and files that code execution uses. |
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-files-content-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-files-delete-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-files-list-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-files-retrieve-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-files-schemas
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-files-upload-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-image-create-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-image-edit-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-image-schemas
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-models-list
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-models
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-pricing
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-protocols
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-search-grounding
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-subscriptions
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-voice-realtime-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
-
-#### 来源 / meta-voice-transcribe-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Error handling<br>Responses | 差异片段（新增；相同内容已省略）：Muse Inference<br>Recommended settings |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：muse-inference |
 
 ### 市场 / global
 
@@ -178,24 +50,24 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| global | `meta-models` · Meta Model API 通用模型目录与规格 | https://dev.meta.ai/docs/models | 2026-12-19T03:04:48.969Z | 200 | `sha256:dbae9c53af6ffe8072b613fb661b3e6e229c5b03e0903825533195863dd761c4` |
-| global | `meta-pricing` · Meta Model API 按量定价与限额 | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-19T03:04:48.773Z | 200 | `sha256:a54f65f9ba2d236e85f6a46be2251a215f723b73839be884f248f385ed1a928a` |
-| global | `meta-subscriptions` · Muse Code 订阅计划与权益 | https://dev.meta.ai/docs/muse-code/subscriptions | 2026-12-19T03:04:49.992Z | 200 | `sha256:23825924803043a4cfe7f0435e285883f00acf2802d592e4e52a044a1f907e2e` |
-| global | `meta-models-list` · Meta models.list 账号可用目录 API 参考（实际调用需 Key） | https://dev.meta.ai/docs/api-reference/models/list-models | 2026-12-19T03:04:50.032Z | 200 | `sha256:4739e40cdf3def01a5f5545eb4271539401df4048fca9b715c3933fcd22c4833` |
-| global | `meta-api-reference` · Meta Model API 通用 API 参考 | https://dev.meta.ai/docs/api-reference | 2026-12-19T03:04:51.076Z | 200 | `sha256:bc9b0a9f9addbfaad1dfc4589a22f7fed4a180a9d34450053e03ed7886d152e7` |
-| global | `meta-files-upload-api` · Files API 上传文件参考 | https://dev.meta.ai/docs/api-reference/files/upload-file | 2026-12-19T03:04:50.866Z | 200 | `sha256:9669ba92ad05ae5a96584200333b7677701cf2ed186b4fae4aed6f9a67ef9802` |
-| global | `meta-files-list-api` · Files API 列表参考 | https://dev.meta.ai/docs/api-reference/files/list-files | 2026-12-19T03:04:52.010Z | 200 | `sha256:5d4b4ef05fc54ec6bbf237c6e029555117ac91a45d0e489e4bf6b0955b8d41ce` |
-| global | `meta-files-retrieve-api` · Files API 读取文件参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file | 2026-12-19T03:04:52.511Z | 200 | `sha256:55c237ca6603ef30bd1aaf42ffce12420baf544c5d8b0c718597e06ca6ca33ae` |
-| global | `meta-files-content-api` · Files API 下载文件内容参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file-content | 2026-12-19T03:04:53.333Z | 200 | `sha256:3ee82dd22d2c91cc6700b804dd68e4b3400c60763bfa124ebbc35daf4011a51c` |
-| global | `meta-files-delete-api` · Files API 删除文件参考 | https://dev.meta.ai/docs/api-reference/files/delete-file | 2026-12-19T03:04:53.350Z | 200 | `sha256:5ff37116c2a3b82066e5b121b5ce4be74b09cdbdb3363ff40d8a6009c5651f61` |
-| global | `meta-files-schemas` · Files API 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/files/schemas | 2026-12-19T03:04:54.117Z | 200 | `sha256:e0f6aa89e9cae84edd9d7f832077a1e6db8ea4abd4058c9ee61639ed036c31fd` |
-| global | `meta-protocols` · Responses、Chat Completions 与 Messages 协议 | https://dev.meta.ai/docs/protocols | 2026-12-19T03:04:53.891Z | 200 | `sha256:4ac0802e8ab86c7913467d9a21afe979bdb0e22235047d41823a883cbdee42d6` |
-| global | `meta-search-grounding` · Meta Model API 网页搜索工具 | https://dev.meta.ai/docs/search-grounding | 2026-12-19T03:04:54.822Z | 200 | `sha256:308a1035e6ef4c29526cbcaf605ce6f60775c41cf10cb6b0b898cf2e32305ece` |
-| global | `meta-image-create-api` · Muse Image 图片生成 API 参考 | https://dev.meta.ai/docs/api-reference/images/create-image | 2026-12-19T03:04:54.820Z | 200 | `sha256:f52ec9a1718da4b45a59db404ca354c40980a8032432655c2a85a0b17b7a4a8e` |
-| global | `meta-image-edit-api` · Muse Image 图片编辑 API 参考 | https://dev.meta.ai/docs/api-reference/images/edit-image | 2026-12-19T03:04:55.580Z | 200 | `sha256:76fbd8c8846d3058d407abb30211ee02a37e5e21e0120654e825187e4883583b` |
-| global | `meta-image-schemas` · Muse Image 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/images/schemas | 2026-12-19T03:04:55.806Z | 200 | `sha256:f07a40e6f8d6e1981ccef6a3af4218f9416f3ac368630b062b3a0ab5de61a397` |
-| global | `meta-voice-transcribe-api` · Muse Voice Transcribe 文件转录 API 参考 | https://dev.meta.ai/docs/api-reference/voice/transcribe | 2026-12-19T03:04:56.713Z | 200 | `sha256:7a16ac01aca580d7e4ee722ce33914395ce7f9ba4b990336e1d1df87765e58cd` |
-| global | `meta-voice-realtime-api` · Muse Voice Transcribe 实时 WebSocket API 参考 | https://dev.meta.ai/docs/api-reference/voice/realtime | 2026-12-19T03:04:56.852Z | 200 | `sha256:8fca46f15c9a0d213271aa7a1ee15073d53b9a99c32acb44f58e2a3b1d809e6d` |
+| global | `meta-models` · Meta Model API 通用模型目录与规格 | https://dev.meta.ai/docs/models | 2026-12-20T02:50:03.360Z | 200 | `sha256:87f7ec29fefc5ac7b699687faaecf362c7fa2aac1fc85e8a5246d026b3e3c665` |
+| global | `meta-pricing` · Meta Model API 按量定价与限额 | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-20T02:50:03.305Z | 200 | `sha256:2f2e0333aed62f24048fb0cddeb75ca01227093b79ff6a93cb94fc676d515ae7` |
+| global | `meta-subscriptions` · Muse Code 订阅计划与权益 | https://dev.meta.ai/docs/muse-code/subscriptions | 2026-12-20T02:50:04.936Z | 200 | `sha256:2617572a5c1eaa096eeb322b1b3a35ce9d6e45de4c1f996871b77ac4ae111285` |
+| global | `meta-models-list` · Meta models.list 账号可用目录 API 参考（实际调用需 Key） | https://dev.meta.ai/docs/api-reference/models/list-models | 2026-12-20T02:50:04.839Z | 200 | `sha256:cecace2b586c7fdf71fc2c569b118378306b3fbc7f9d7b29df350478850f3e07` |
+| global | `meta-api-reference` · Meta Model API 通用 API 参考 | https://dev.meta.ai/docs/api-reference | 2026-12-20T02:50:05.648Z | 200 | `sha256:86ced9c47151cc58c1bef1870d47fecf66fd7382ac1db0fad758542e75403eef` |
+| global | `meta-files-upload-api` · Files API 上传文件参考 | https://dev.meta.ai/docs/api-reference/files/upload-file | 2026-12-20T02:50:05.629Z | 200 | `sha256:82573fa36ca003fa77198ec1b98182e7dca2e80cc82aceedcf64bf2a3cdd6930` |
+| global | `meta-files-list-api` · Files API 列表参考 | https://dev.meta.ai/docs/api-reference/files/list-files | 2026-12-20T02:50:06.489Z | 200 | `sha256:3ab6a4a1c697d1aacad37753e4e3eccd0dbcbe227f090d3c84c4c4b4d340cf2d` |
+| global | `meta-files-retrieve-api` · Files API 读取文件参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file | 2026-12-20T02:50:06.718Z | 200 | `sha256:6fab65dd9e17b25b4379d675a61c720b3be139d91180e31cf28b26c29e7c03b9` |
+| global | `meta-files-content-api` · Files API 下载文件内容参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file-content | 2026-12-20T02:50:07.375Z | 200 | `sha256:9ed55c6039c7ba1ec379f28576f6bd81294f76a4c104fa2cc37b6d1486e0b4c9` |
+| global | `meta-files-delete-api` · Files API 删除文件参考 | https://dev.meta.ai/docs/api-reference/files/delete-file | 2026-12-20T02:50:07.963Z | 200 | `sha256:302090287ac7c927baf5f1c843410fbeaff593e13410499234f6c60f3b263884` |
+| global | `meta-files-schemas` · Files API 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/files/schemas | 2026-12-20T02:50:08.783Z | 200 | `sha256:6097dfc1700ba3db8d394835c239b96d8bb2ce4ba5c51d99d592c06f168415ae` |
+| global | `meta-protocols` · Responses、Chat Completions 与 Messages 协议 | https://dev.meta.ai/docs/protocols | 2026-12-20T02:50:08.713Z | 200 | `sha256:06bd967ae45e102233a291a85a2108dd84dbf64ed65d7e0fe8ea8643de7a6b73` |
+| global | `meta-search-grounding` · Meta Model API 网页搜索工具 | https://dev.meta.ai/docs/search-grounding | 2026-12-20T02:50:09.539Z | 200 | `sha256:710403e7ba521c963e904ae644c4aad1c4b4ec2e6e4136ec1eaae949ff2ecec8` |
+| global | `meta-image-create-api` · Muse Image 图片生成 API 参考 | https://dev.meta.ai/docs/api-reference/images/create-image | 2026-12-20T02:50:09.693Z | 200 | `sha256:6b152b327762a5b9782984561f29fee6e086ed5cdb3375c7a67872d97211c248` |
+| global | `meta-image-edit-api` · Muse Image 图片编辑 API 参考 | https://dev.meta.ai/docs/api-reference/images/edit-image | 2026-12-20T02:50:10.847Z | 200 | `sha256:6b591efc5780f0eafa9f14167a65cfdab6a7469f3bee8fe49ac0b8c5ebfa43d8` |
+| global | `meta-image-schemas` · Muse Image 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/images/schemas | 2026-12-20T02:50:10.549Z | 200 | `sha256:8a8af8f02bfc1ccedc285d7748f92a6c6a3a6ae937f63d6e2f67b98233e22a70` |
+| global | `meta-voice-transcribe-api` · Muse Voice Transcribe 文件转录 API 参考 | https://dev.meta.ai/docs/api-reference/voice/transcribe | 2026-12-20T02:50:12.030Z | 200 | `sha256:3031263fca25be2534e3d93e3fd261a7222525cb3d2221b7d2c6204d44273ad1` |
+| global | `meta-voice-realtime-api` · Muse Voice Transcribe 实时 WebSocket API 参考 | https://dev.meta.ai/docs/api-reference/voice/realtime | 2026-12-20T02:50:11.713Z | 200 | `sha256:b5a2b762d3cf72c0d7d063bde5b5e45b8c991e66dd38d36ac8f306c0da09b932` |
 
 ## meta 专属证据与核对说明
 
