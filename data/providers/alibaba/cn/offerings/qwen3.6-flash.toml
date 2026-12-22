@@ -127,7 +127,7 @@ value = "1.87355"
 metric = "output"
 context = ">0 & <=256000"
 unit = "per_1m_tokens"
-value = "11.2413"
+value = "7.2"
 
 [[pricing]]
 currency = "CNY"
