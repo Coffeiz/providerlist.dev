@@ -1,3 +1,4 @@
 id = "gpt-6.2-cyber"
 model_ref = "unknown"
 status = "active"
+pricing = []

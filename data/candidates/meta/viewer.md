@@ -7,16 +7,16 @@
 | Provider | `meta` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | global |
-| 观察时间（UTC） | 2026-12-22T04:51:09.013Z |
-| 前一候选指纹 | `sha256:c0ef883666651c55583d79373a2a82c35b8ef08ff3a940458eda31c068aac8a3` |
-| 本次候选指纹 | `sha256:d187522dae23fadaf52ddc3cd9263217631ab0d7866d47ecca865922bea19c19` |
+| 观察时间（UTC） | 2026-12-23T03:59:54.124Z |
+| 前一候选指纹 | `sha256:d187522dae23fadaf52ddc3cd9263217631ab0d7866d47ecca865922bea19c19` |
+| 本次候选指纹 | `sha256:09c391bd42828cba3eeb26c8323c82786d7e5b99631030856ea79f5c9f442bad` |
 | 来源快照 | 18 份 |
 
 ## 变更摘要
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 6 项，更新 21 项，缺席待核实 0 项。
+变更统计：新增 6 项，更新 17 项，缺席待核实 0 项。
 
 ## 字段变化
 
@@ -26,107 +26,103 @@
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：API reference — Meta Model API - Meta Model API<br>Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：API reference - Meta Model API<br>Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
-| title | 更新 | API reference — Meta Model API - Meta Model API | API reference - Meta Model API |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-files-content-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-files-delete-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-files-list-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-files-retrieve-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-files-schemas
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-files-upload-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-image-create-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-image-edit-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-image-schemas
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-models-list
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-pricing
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| capability mentions | 更新 | 差异项（删除；相同内容已省略）：SAM 3.1 is billed per image or frame and Muse Image is priced per image , so neither has a TPM limit. | 差异项（新增；相同内容已省略）：muse-image-2.0 150 None<br>muse-video-2.0 20 None<br>SAM 3.1 is billed per image or frame , Muse Image is priced per image and Muse Video is priced per second of video , so none of them has a TPM limit. |
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
-| tables | 更新 | 列表（11 项）<details><summary>展开完整内容</summary><ul><li>heading：Muse Wonder<br>headers：• Usage<br>• Standard mode (per 1M tokens)<br>rows：• • Cached input<br>• $0.20<br>• • Input<br>• $4.00<br>• • Output<br>• $20.00</li><li>heading：Muse Spark<br>headers：• Usage<br>• Standard mode (per 1M tokens)<br>rows：• • Cached input<br>• $0.15<br>• • Input<br>• $1.25<br>• • Output<br>• $4.25</li><li>heading：Muse Ember<br>headers：• Usage<br>• Standard mode (per 1M tokens)<br>rows：• • Cached input<br>• $0.002<br>• • Input<br>• $0.07<br>• • Output<br>• $0.35</li><li>heading：Muse Ember<br>headers：• Usage<br>• Up to 200K input tokens (per 1M tokens)<br>• Over 200K input tokens (per 1M tokens)<br>rows：• • Cached input<br>• $0.004<br>• $0.012<br>• • Input<br>• $0.10<br>• $0.30<br>• • Output<br>• $0.50<br>• $1.50</li><li>heading：Muse Image<br>headers：• Model<br>• Usage<br>• Price<br>rows：• • muse-image-2.0<br>• Generated image<br>• $0.01 per image<br>• • muse-image-1.0<br>• Generated image<br>• $0.01 per image</li><li>heading：Muse Video<br>headers：• Usage<br>• Price<br>rows：• • Generated video<br>• $0.08 per second<br>• • Input video<br>• $0.08 per second</li><li>heading：Muse Voice Transcribe<br>headers：• Usage<br>• Price<br>rows：• • Audio processed<br>• $0.18 per hour</li><li>heading：Muse Realtime Voice<br>headers：• Usage<br>• Price<br>rows：• • Session time<br>• $0.02 per minute</li><li>heading：Segment Anything Model 3.1<br>headers：• Usage<br>• Price<br>rows：• • Image segmentation<br>• $2.50 per 1,000 images<br>• • Video segmentation<br>• $0.20 per 1,000 frames</li><li>heading：Rate limits<br>headers：• Model<br>• Requests per minute (RPM)<br>• Tokens per minute (TPM)<br>• Other limits<br>rows：• • muse-wonder-1.0<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-spark-1.3<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-spark-1.2<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-spark-1.1<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-ember-1.1<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-ember-1.0<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • sam-3.1<br>• 3,000<br>• None<br>• 空字符串<br>• • muse-image-1.0<br>• 150<br>• None<br>• 空字符串<br>• • muse-voice-transcribe-1.0<br>• None<br>• None<br>• 256 concurrent streams; 16,000 streams per hour</li><li>heading：Read rate-limit headers<br>headers：• Header<br>• Description<br>rows：• • x-ratelimit-limit-tokens<br>• Total token budget for the current window.<br>• • x-ratelimit-remaining-tokens<br>• Tokens remaining before you hit the limit.<br>• • x-ratelimit-limit-requests<br>• Total request budget for the current window.<br>• • x-ratelimit-remaining-requests<br>• Requests remaining before you hit the limit.</li></ul></details> | 列表（11 项）<details><summary>展开完整内容</summary><ul><li>heading：Muse Wonder<br>headers：• Usage<br>• Standard mode (per 1M tokens)<br>rows：• • Cached input<br>• $0.20<br>• • Input<br>• $4.00<br>• • Output<br>• $20.00</li><li>heading：Muse Spark<br>headers：• Usage<br>• Standard mode (per 1M tokens)<br>rows：• • Cached input<br>• $0.15<br>• • Input<br>• $1.25<br>• • Output<br>• $4.25</li><li>heading：Muse Ember<br>headers：• Usage<br>• Standard mode (per 1M tokens)<br>rows：• • Cached input<br>• $0.002<br>• • Input<br>• $0.07<br>• • Output<br>• $0.35</li><li>heading：Muse Ember<br>headers：• Usage<br>• Up to 200K input tokens (per 1M tokens)<br>• Over 200K input tokens (per 1M tokens)<br>rows：• • Cached input<br>• $0.004<br>• $0.012<br>• • Input<br>• $0.10<br>• $0.30<br>• • Output<br>• $0.50<br>• $1.50</li><li>heading：Muse Image<br>headers：• Model<br>• Usage<br>• Price<br>rows：• • muse-image-2.0<br>• Generated image<br>• $0.01 per image<br>• • muse-image-1.0<br>• Generated image<br>• $0.01 per image</li><li>heading：Muse Video<br>headers：• Usage<br>• Price<br>rows：• • Generated video<br>• $0.08 per second<br>• • Input video<br>• $0.08 per second</li><li>heading：Muse Voice Transcribe<br>headers：• Usage<br>• Price<br>rows：• • Audio processed<br>• $0.18 per hour</li><li>heading：Muse Realtime Voice<br>headers：• Usage<br>• Price<br>rows：• • Session time<br>• $0.02 per minute</li><li>heading：Segment Anything Model 3.1<br>headers：• Usage<br>• Price<br>rows：• • Image segmentation<br>• $2.50 per 1,000 images<br>• • Video segmentation<br>• $0.20 per 1,000 frames</li><li>heading：Rate limits<br>headers：• Model<br>• Requests per minute (RPM)<br>• Tokens per minute (TPM)<br>• Other limits<br>rows：• • muse-wonder-1.0<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-spark-1.3<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-spark-1.2<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-spark-1.1<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-ember-1.1<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • muse-ember-1.0<br>• 3,000<br>• 4,000,000<br>• 空字符串<br>• • sam-3.1<br>• 3,000<br>• None<br>• 空字符串<br>• • muse-image-2.0<br>• 150<br>• None<br>• 空字符串<br>• • muse-image-1.0<br>• 150<br>• None<br>• 空字符串<br>• • muse-video-2.0<br>• 20<br>• None<br>• 空字符串<br>• • muse-voice-transcribe-1.0<br>• None<br>• None<br>• 256 concurrent streams; 16,000 streams per hour</li><li>heading：Read rate-limit headers<br>headers：• Header<br>• Description<br>rows：• • x-ratelimit-limit-tokens<br>• Total token budget for the current window.<br>• • x-ratelimit-remaining-tokens<br>• Tokens remaining before you hit the limit.<br>• • x-ratelimit-limit-requests<br>• Total request budget for the current window.<br>• • x-ratelimit-remaining-requests<br>• Requests remaining before you hit the limit.</li></ul></details> |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-protocols
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Choosing an API — Meta Model API - Meta Model API<br>Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Choosing an API - Meta Model API<br>Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
-| title | 更新 | Choosing an API — Meta Model API - Meta Model API | Choosing an API - Meta Model API |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-search-grounding
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-subscriptions
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-voice-realtime-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 #### 来源 / meta-voice-transcribe-api
 
 | 字段 | 变化 | 原值 | 新值 |
 |---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Agent frameworks<br>API reference<br>Introduction | 差异片段（新增；相同内容已省略）：Cloud providers Overview<br>Google Cloud<br>Microsoft Azure |
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Login | 差异片段（新增；相同内容已省略）：Start building |
 
 ### 市场 / global
 
@@ -158,24 +154,24 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| global | `meta-models` · Meta Model API 通用模型目录与规格 | https://dev.meta.ai/docs/models | 2026-12-22T04:51:01.246Z | 200 | `sha256:9b8802b3303573a36bbc98430cbeea1a25ef02fd53d9816183b5461f93889fcc` |
-| global | `meta-pricing` · Meta Model API 按量定价与限额 | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-22T04:51:01.276Z | 200 | `sha256:59e88dfdd0292ac3259d8b634d0bb0e50cab4b2c46908a8e707c2cb09b364681` |
-| global | `meta-subscriptions` · Muse Code 订阅计划与权益 | https://dev.meta.ai/docs/muse-code/subscriptions | 2026-12-22T04:51:02.009Z | 200 | `sha256:3e19ecf82ef981f1f6a05ba5b112578f35b9478daa2c1a4a4f46cde49df68d4e` |
-| global | `meta-models-list` · Meta models.list 账号可用目录 API 参考（实际调用需 Key） | https://dev.meta.ai/docs/api-reference/models/list-models | 2026-12-22T04:51:02.038Z | 200 | `sha256:bf21554a753ab2d7e0d93443884e94cd913863d60fb667195c1d4a0d612c9bcf` |
-| global | `meta-api-reference` · Meta Model API 通用 API 参考 | https://dev.meta.ai/docs/api-reference | 2026-12-22T04:51:03.075Z | 200 | `sha256:0e5c0962aebd791909254d4bf25de9eca84697305e965a07be5e2e32bc3a20de` |
-| global | `meta-files-upload-api` · Files API 上传文件参考 | https://dev.meta.ai/docs/api-reference/files/upload-file | 2026-12-22T04:51:02.857Z | 200 | `sha256:9d4593120d3c6fd6ece422b175ea93a8d9c03c1681cffab39a1a06c7dd1de4e5` |
-| global | `meta-files-list-api` · Files API 列表参考 | https://dev.meta.ai/docs/api-reference/files/list-files | 2026-12-22T04:51:04.097Z | 200 | `sha256:9a11d2ffa81f65c15ed374dccbb427933648367652d68d71a78e8803c6d08b8a` |
-| global | `meta-files-retrieve-api` · Files API 读取文件参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file | 2026-12-22T04:51:03.846Z | 200 | `sha256:b82fb395433fa7796ac601a193664495f30df70cc40c5b7fc34a76cd7504712d` |
-| global | `meta-files-content-api` · Files API 下载文件内容参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file-content | 2026-12-22T04:51:04.808Z | 200 | `sha256:2f205c618b7cbab7e0d7909a051d940a9e344f45657dfbe87688c064709f6c0b` |
-| global | `meta-files-delete-api` · Files API 删除文件参考 | https://dev.meta.ai/docs/api-reference/files/delete-file | 2026-12-22T04:51:04.735Z | 200 | `sha256:d9a02f467d10b9c3f7cca7973f5fcdc4bfcca86de27d1c1202c0525633bd120e` |
-| global | `meta-files-schemas` · Files API 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/files/schemas | 2026-12-22T04:51:05.888Z | 200 | `sha256:d59bc93faa2062db28bee0d5df8142ae999bb58fbf4870388ab8b1a6036d535d` |
-| global | `meta-protocols` · Responses、Chat Completions 与 Messages 协议 | https://dev.meta.ai/docs/protocols | 2026-12-22T04:51:05.398Z | 200 | `sha256:f8fa59e91aaf6bed45057bc1d2f150b2df0a7f66a666a1671aa6db92e430fd3f` |
-| global | `meta-search-grounding` · Meta Model API 网页搜索工具 | https://dev.meta.ai/docs/search-grounding | 2026-12-22T04:51:06.590Z | 200 | `sha256:f859b1dbe00534120dd3c24dd9323e9f734cc2fb1a50aa4e673f4060feca708c` |
-| global | `meta-image-create-api` · Muse Image 图片生成 API 参考 | https://dev.meta.ai/docs/api-reference/images/create-image | 2026-12-22T04:51:06.548Z | 200 | `sha256:1ddff471828fe54eef09d5441930f88e82e5b72b55ecbc0d24b94c7eb0b363c8` |
-| global | `meta-image-edit-api` · Muse Image 图片编辑 API 参考 | https://dev.meta.ai/docs/api-reference/images/edit-image | 2026-12-22T04:51:07.613Z | 200 | `sha256:51c6463f30d41588a2d5da0a41ac0848ea65924cbba7cad6f92d8db94641702f` |
-| global | `meta-image-schemas` · Muse Image 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/images/schemas | 2026-12-22T04:51:07.978Z | 200 | `sha256:64f8297a1d9778aa11d2b97ca1d0d3e13cfafac36258f80f02bf2ae8836d4321` |
-| global | `meta-voice-transcribe-api` · Muse Voice Transcribe 文件转录 API 参考 | https://dev.meta.ai/docs/api-reference/voice/transcribe | 2026-12-22T04:51:08.687Z | 200 | `sha256:a8abb368166ff9c1fc88f03cb06fad10dc0f0a5905e4ae04dea135a9fc641c97` |
-| global | `meta-voice-realtime-api` · Muse Voice Transcribe 实时 WebSocket API 参考 | https://dev.meta.ai/docs/api-reference/voice/realtime | 2026-12-22T04:51:09.013Z | 200 | `sha256:e41b1d93a9a42ed27a8c6174f84f4b7406d1aa3259fa2b0d0d2072a975f82ed3` |
+| global | `meta-models` · Meta Model API 通用模型目录与规格 | https://dev.meta.ai/docs/models | 2026-12-23T03:59:47.031Z | 200 | `sha256:9fc37b87a55d198a875ee6b1cd6b9e313647dc4cd11d25ba60caf90c38af85b0` |
+| global | `meta-pricing` · Meta Model API 按量定价与限额 | https://dev.meta.ai/docs/pricing-rate-limits | 2026-12-23T03:59:47.156Z | 200 | `sha256:f7560f23d80b47711f282c80539f7e7021fc86852e2986315856c55359ba3036` |
+| global | `meta-subscriptions` · Muse Code 订阅计划与权益 | https://dev.meta.ai/docs/muse-code/subscriptions | 2026-12-23T03:59:47.684Z | 200 | `sha256:df051b9d4d4b1a5b5b42672ed0ea2fefbcf066e461f4da8cec9e028a9a111afe` |
+| global | `meta-models-list` · Meta models.list 账号可用目录 API 参考（实际调用需 Key） | https://dev.meta.ai/docs/api-reference/models/list-models | 2026-12-23T03:59:47.953Z | 200 | `sha256:a47371e2585670c1820b7344948ce62508b2ddf994339c938b74bff26efe788d` |
+| global | `meta-api-reference` · Meta Model API 通用 API 参考 | https://dev.meta.ai/docs/api-reference | 2026-12-23T03:59:48.779Z | 200 | `sha256:75fb6df34f2b48c570f7e9be950e22721eae687cb5d8475c079614e37a6d7627` |
+| global | `meta-files-upload-api` · Files API 上传文件参考 | https://dev.meta.ai/docs/api-reference/files/upload-file | 2026-12-23T03:59:48.763Z | 200 | `sha256:3f6c823be7532f1d402714a34e3662f2dc7a1734a2b869222adf5072fb25c3b4` |
+| global | `meta-files-list-api` · Files API 列表参考 | https://dev.meta.ai/docs/api-reference/files/list-files | 2026-12-23T03:59:49.332Z | 200 | `sha256:d33feadf4e00fabd4040c09696cf22b5de42bbd8b97858a41e6d0013ca00a223` |
+| global | `meta-files-retrieve-api` · Files API 读取文件参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file | 2026-12-23T03:59:49.410Z | 200 | `sha256:d3fa93861ae0a689d7debd9fd2904354ce73d867dc2fbb6f8b7e264ce390c0e2` |
+| global | `meta-files-content-api` · Files API 下载文件内容参考 | https://dev.meta.ai/docs/api-reference/files/retrieve-file-content | 2026-12-23T03:59:50.074Z | 200 | `sha256:866cb80dedea10a04b0b46e032abac7ad011d81d732662e576c73d853a057f9e` |
+| global | `meta-files-delete-api` · Files API 删除文件参考 | https://dev.meta.ai/docs/api-reference/files/delete-file | 2026-12-23T03:59:50.096Z | 200 | `sha256:9714923f0e10b29e1c951da242ffa98dd7e1c3755a73749c8c95c2f65668449e` |
+| global | `meta-files-schemas` · Files API 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/files/schemas | 2026-12-23T03:59:50.749Z | 200 | `sha256:34c23ccfa4ba9604ae81099ef1e58927640b90db347f8124caa3794054a129ec` |
+| global | `meta-protocols` · Responses、Chat Completions 与 Messages 协议 | https://dev.meta.ai/docs/protocols | 2026-12-23T03:59:51.029Z | 200 | `sha256:3dbc193324382dfab4d5e03abd2165f223439b0b9108e8ba80cefede50c9eb1c` |
+| global | `meta-search-grounding` · Meta Model API 网页搜索工具 | https://dev.meta.ai/docs/search-grounding | 2026-12-23T03:59:52.007Z | 200 | `sha256:5fac6ac5c41969b198e6c708003f543f1e909a8dfd5a5acfdd2c94dac829edf3` |
+| global | `meta-image-create-api` · Muse Image 图片生成 API 参考 | https://dev.meta.ai/docs/api-reference/images/create-image | 2026-12-23T03:59:51.812Z | 200 | `sha256:38c5f2770b67aa9f6a53d788c1d3784eeb34fdba6b465ba1c8388830628e2286` |
+| global | `meta-image-edit-api` · Muse Image 图片编辑 API 参考 | https://dev.meta.ai/docs/api-reference/images/edit-image | 2026-12-23T03:59:52.842Z | 200 | `sha256:a3c82d32e27794864c4fbc5863b886aa353cabc3dfd1b21d96651a0cfe22ef66` |
+| global | `meta-image-schemas` · Muse Image 请求与响应 Schema | https://dev.meta.ai/docs/api-reference/images/schemas | 2026-12-23T03:59:53.219Z | 200 | `sha256:c5396901fa2d6c9ba627e871e74d9e8aad79425cb9d18aea225cbfb574343c5f` |
+| global | `meta-voice-transcribe-api` · Muse Voice Transcribe 文件转录 API 参考 | https://dev.meta.ai/docs/api-reference/voice/transcribe | 2026-12-23T03:59:54.031Z | 200 | `sha256:378a6098a1d58148c47f8a5bcf60593599453558685976b5c1446a2c73255c51` |
+| global | `meta-voice-realtime-api` · Muse Voice Transcribe 实时 WebSocket API 参考 | https://dev.meta.ai/docs/api-reference/voice/realtime | 2026-12-23T03:59:54.124Z | 200 | `sha256:1b56745c19111ebab614c093644fb5dcd8d5993e1d368ee6b61533b055eb0494` |
 
 ## meta 专属证据与核对说明
 

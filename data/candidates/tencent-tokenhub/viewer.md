@@ -7,8 +7,8 @@
 | Provider | `tencent-tokenhub` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | cn / global |
-| 观察时间（UTC） | 2026-12-22T04:52:19.506Z |
-| 前一候选指纹 | `sha256:e095f530fe7e53db5a0f519200fce07b7b5db5b3c9c401a731b7e70dc0a85a3a` |
+| 观察时间（UTC） | 2026-12-23T04:00:49.738Z |
+| 前一候选指纹 | `sha256:98008f10882e2b277fea4bcbe36e52b5fd6f7b3015bb4b83a1114bd8aa9ab687` |
 | 本次候选指纹 | `sha256:98008f10882e2b277fea4bcbe36e52b5fd6f7b3015bb4b83a1114bd8aa9ab687` |
 | 来源快照 | 29 份 |
 
@@ -16,23 +16,9 @@
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 12 项，更新 2 项，缺席待核实 0 项。
+变更统计：新增 12 项，更新 0 项，缺席待核实 0 项。
 
 ## 字段变化
-
-### 文档观察
-
-#### 来源 / tencent-global-model-pricing
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Last updated: 2026-12-16 22:00:08 AI-Translated &amp; Reviewed | 差异片段（新增；相同内容已省略）：Last updated: 2026-12-21 11:16:43 AI-Translated &amp; Reviewed |
-
-#### 来源 / tencent-model-pricing
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| capability mentions | 更新 | 差异项（删除；相同内容已省略）：2. 成功调用 Vidu-Video-q3.0-pro 模型生成一段 1080P 分辨率 5 秒的参考生视频，实际费用为 5 秒 × 40,625 tokens/秒 × 10元/百万 tokens = 2.03125 元。<br>YT 系列 视频生成模型按照积分计费，后付费方式下，结算周期为日结；<br>YT-Video-2.0<br>YT-Video-FX | 差异项（新增；相同内容已省略）：推理输入：1.6 元/百万 tokens<br>推理输出：5.6 元/百万 tokens<br>推理输入：4 元/百万 tokens<br>推理输出：16 元/百万 tokens |
 
 ### 市场 / cn
 
@@ -85,35 +71,35 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| cn | `tencent-model-list` · 腾讯云 TokenHub 模型列表 | https://cloud.tencent.com/document/product/1823/130051 | 2026-12-22T04:52:01.463Z | 200 | `sha256:ae258a3d5e96285766458df7981c61477e003fd9d9143883128ea3567a7909d1` |
-| cn | `tencent-model-pricing` · 腾讯云 TokenHub 模型价格 | https://cloud.tencent.com/document/product/1823/130055 | 2026-12-22T04:52:01.732Z | 200 | `sha256:03cbd85f433e177c20f255d9d943d24cf7233377288de1fe96c76066ac4b66c4` |
-| cn | `tencent-api-usage` · 腾讯云 TokenHub API 使用说明 | https://cloud.tencent.com/document/product/1823/130078 | 2026-12-22T04:52:03.207Z | 200 | `sha256:452bcca813b78d8f0c6dacbc4ec33e30fa59c5c655526d24c3a1a72f9c9fe4fd` |
-| cn | `tencent-language-api` · 腾讯云 TokenHub 语言模型调用概览 | https://cloud.tencent.com/document/product/1823/130079 | 2026-12-22T04:52:03.187Z | 200 | `sha256:0d3447c244a540068f2643b2b85bfce6be378d92bf55b34f9e9877554c6cdccb` |
-| cn | `tencent-vector-api` · 腾讯云 TokenHub 向量模型 API | https://cloud.tencent.com/document/product/1823/133515 | 2026-12-22T04:52:05.061Z | 200 | `sha256:8d45872c4f9bf0a536e7b9f0771c6c7d17966a02d3c8fd1b0cfb88541ac99ad5` |
-| cn | `tencent-web-search` · 腾讯云 TokenHub 联网搜索能力 | https://cloud.tencent.com/document/product/1823/132358 | 2026-12-22T04:52:04.997Z | 200 | `sha256:962ae5f9f403942ba7bb3fee2372a85984f7588b398f8af10665931ce5bd4fa1` |
-| cn | `tencent-api-guide-index` · 腾讯云 TokenHub 调用指南导航 | https://cloud.tencent.com/document/product/1823/130077 | 2026-12-22T04:52:06.126Z | 200 | `sha256:f33d79e7ecd1a627014a3d1c8b43df1abcc8177116d7aa48ecfcdce6412c3eac` |
-| cn | `tencent-image-api-index` · 腾讯云 TokenHub 图像生成调用指南导航 | https://cloud.tencent.com/document/product/1823/135743 | 2026-12-22T04:52:06.158Z | 200 | `sha256:374602fcc311c81e12daf802fdf8d1d384c2c14ceafff553171defb619e0dd37` |
-| cn | `tencent-video-api-index` · 腾讯云 TokenHub 视频生成调用指南导航 | https://cloud.tencent.com/document/product/1823/135324 | 2026-12-22T04:52:07.222Z | 200 | `sha256:52ec94c2f5d2b014161464fefd48a29903771f84a975543c4fd327a3b3b11c8a` |
-| cn | `tencent-3d-api-index` · 腾讯云 TokenHub 3D 生成调用指南导航 | https://cloud.tencent.com/document/product/1823/136142 | 2026-12-22T04:52:07.210Z | 200 | `sha256:3382824fa8f7f4b07cb47254d22904224f630bdabb87dc3af584d6bc2ca46592` |
-| cn | `tencent-speech-api-index` · 腾讯云 TokenHub 语音模型调用指南导航 | https://cloud.tencent.com/document/product/1823/135321 | 2026-12-22T04:52:08.298Z | 200 | `sha256:4ecdd0154bfa3ceb797fffa7959caab3b5ed6709fa3e9bc8bfd289e820f3ff30` |
-| cn | `tencent-multimodal-api-index` · 腾讯云 TokenHub 多模态理解调用指南导航 | https://cloud.tencent.com/document/product/1823/130988 | 2026-12-22T04:52:08.328Z | 200 | `sha256:bf719d7fefd13b272f9e8f821fc74465bba2b1d28ac0772b1c01a8382303993d` |
-| cn | `tencent-image-api-overview` · 腾讯云 TokenHub 图像生成模型调用概览 | https://cloud.tencent.com/document/product/1823/135744 | 2026-12-22T04:52:09.723Z | 200 | `sha256:6be0b23df8e156c4e28344209980076bf8eb47303a2191708362eecb35fc3466` |
-| cn | `tencent-hy-image-api` · 腾讯云 TokenHub Hy 生图调用指南（系列通用） | https://cloud.tencent.com/document/product/1823/135745 | 2026-12-22T04:52:10.122Z | 200 | `sha256:9eb54ad8df547de74eb19490f3f338f73533689a08ba5ea392b956379df77cdb` |
-| cn | `tencent-video-api-overview` · 腾讯云 TokenHub 视频生成模型调用概览 | https://cloud.tencent.com/document/product/1823/135738 | 2026-12-22T04:52:11.570Z | 200 | `sha256:acce240cd548ce8e7ee0437538697235aba0bbcbcfad9a5707f08ed3f009e9dd` |
-| cn | `tencent-world-api-overview` · 腾讯云 TokenHub 世界模型调用概览 | https://cloud.tencent.com/document/product/1823/136579 | 2026-12-22T04:52:11.268Z | 200 | `sha256:6404f45bd8cab36d1dc8486a3f196a419e640955072207c34dc810769060f751` |
-| cn | `tencent-speech-api-overview` · 腾讯云 TokenHub 语音模型调用概览 | https://cloud.tencent.com/document/product/1823/138804 | 2026-12-22T04:52:13.005Z | 200 | `sha256:3fe99b293dc28667790d771b9a3cec755d65406e26cabbb1bdc81874e37ab0ce` |
-| cn | `tencent-image-understanding-api` · 腾讯云 TokenHub 图片理解 API 说明 | https://cloud.tencent.com/document/product/1823/136956 | 2026-12-22T04:52:12.991Z | 200 | `sha256:f4f69b31a2685dda3c039a6349c4246644de6a8b80af000181af3abcf662e753` |
-| cn | `tencent-video-understanding-api` · 腾讯云 TokenHub 视频理解 API 说明 | https://cloud.tencent.com/document/product/1823/136957 | 2026-12-22T04:52:14.419Z | 200 | `sha256:f21de023a63866cf24a74b5706fac41c91db63d0043ac850e030f91231230a0b` |
-| cn | `tencent-product-overview` · 腾讯云 TokenHub 产品概述 | https://cloud.tencent.com/document/product/1823/130050 | 2026-12-22T04:52:14.003Z | 200 | `sha256:c72c364f33cf96a266597e788181c6e44495f9c1a185255177a138142348e04e` |
-| cn | `tencent-coding-plan` · 腾讯云 TokenHub Coding Plan 概述 | https://cloud.tencent.com/document/product/1823/130092 | 2026-12-22T04:52:15.769Z | 200 | `sha256:c88baa9f3b2eae07a5124749265d71494257d51d2374a961cea7473954208acf` |
-| cn | `tencent-token-plan` · 腾讯云 TokenHub Token Plan 个人版概览 | https://cloud.tencent.com/document/product/1823/130060 | 2026-12-22T04:52:15.776Z | 200 | `sha256:72cbcdd62a6bc3ef74997252b3c7a195bd77022c1da65104f13245a4dce57833` |
-| cn | `tencent-product-dynamics` · 腾讯云 TokenHub 产品动态与新增模型公告 | https://cloud.tencent.com/document/product/1823/130675 | 2026-12-22T04:52:17.131Z | 200 | `sha256:1c4608bb206dc30cdbe3a206d9c4e65d0f6bf208b77e29572dfc1f4232a36c4f` |
-| global | `tencent-token-plan-global` · Tencent Cloud Token Plan Overview (Global Personal Edition) | https://www.tencentcloud.com/document/product/1300/81315 | 2026-12-22T04:52:16.744Z | 200 | `sha256:9fb5c5973bc3ffca8caa4df2b15ef03597f296b2c67e0cf62e3a5784d7d0b364` |
-| global | `tencent-global-product-overview` · Tencent Cloud TokenHub Product Overview (Global) | https://www.tencentcloud.com/document/product/1300/78933 | 2026-12-22T04:52:17.700Z | 200 | `sha256:744079cae6af724139d51b3a33fc2b6779f2c3995916ee4845df0e6bfac4a7f4` |
-| global | `tencent-global-model-list` · Tencent Cloud TokenHub Model List (Global) | https://www.tencentcloud.com/document/product/1300/78934 | 2026-12-22T04:52:17.942Z | 200 | `sha256:ed046332a312f230df350bfaf1784ea57819d824bb26b52061bcc7ad748adea6` |
-| global | `tencent-global-model-pricing` · Tencent Cloud TokenHub Model Pricing (Global) | https://www.tencentcloud.com/document/product/1300/78937 | 2026-12-22T04:52:18.981Z | 200 | `sha256:a5b0b478f974ab9ef95749591b16bdc3ad16479349a2456cf2685fca9dd5c721` |
-| global | `tencent-global-api-usage` · Tencent Cloud TokenHub API Usage Instructions (Global) | https://www.tencentcloud.com/document/product/1300/78941 | 2026-12-22T04:52:18.762Z | 200 | `sha256:84ff4b8739af248586a398787b6948fd7475d7ad4ad33f343d739e290cf28def` |
-| global | `tencent-global-language-api` · Tencent Cloud TokenHub Language Model API Overview (Global) | https://www.tencentcloud.com/document/product/1300/80632 | 2026-12-22T04:52:19.506Z | 200 | `sha256:a9a8277285101058b5444825569fd4da8263b30390f1de2a7d3518fe50498ae0` |
+| cn | `tencent-model-list` · 腾讯云 TokenHub 模型列表 | https://cloud.tencent.com/document/product/1823/130051 | 2026-12-23T04:00:29.753Z | 200 | `sha256:48e7e0325c4d569b2558201e8a68ed194ded660302ffcfd540e4cafd9db676ca` |
+| cn | `tencent-model-pricing` · 腾讯云 TokenHub 模型价格 | https://cloud.tencent.com/document/product/1823/130055 | 2026-12-23T04:00:30.420Z | 200 | `sha256:0ee8f538a791ffde0ed10333728a1f994bb8aa71bc8a4daa9d31619adc5fc52f` |
+| cn | `tencent-api-usage` · 腾讯云 TokenHub API 使用说明 | https://cloud.tencent.com/document/product/1823/130078 | 2026-12-23T04:00:31.864Z | 200 | `sha256:0cfe2a576bdc8e97c3db0b07661c9b79c567b3911274775e4306f2a97b36e7b8` |
+| cn | `tencent-language-api` · 腾讯云 TokenHub 语言模型调用概览 | https://cloud.tencent.com/document/product/1823/130079 | 2026-12-23T04:00:31.837Z | 200 | `sha256:4f6671012ba072f42fcb8159223d0e2492d9696d125614a5bf5ea0c399b59ad5` |
+| cn | `tencent-vector-api` · 腾讯云 TokenHub 向量模型 API | https://cloud.tencent.com/document/product/1823/133515 | 2026-12-23T04:00:33.641Z | 200 | `sha256:76cf3acc5a1631a03c599ec945de678d8f62d15a6cd752167e34c4c06e327998` |
+| cn | `tencent-web-search` · 腾讯云 TokenHub 联网搜索能力 | https://cloud.tencent.com/document/product/1823/132358 | 2026-12-23T04:00:33.652Z | 200 | `sha256:3553e6d5d20027781fa8adf053537eb7de291d2a76a77163e3fe6ea79e0c26d1` |
+| cn | `tencent-api-guide-index` · 腾讯云 TokenHub 调用指南导航 | https://cloud.tencent.com/document/product/1823/130077 | 2026-12-23T04:00:34.728Z | 200 | `sha256:265eb7c543f8ea846352309ff7524de2b42620a67f1a1b45d14d55ac8b043aee` |
+| cn | `tencent-image-api-index` · 腾讯云 TokenHub 图像生成调用指南导航 | https://cloud.tencent.com/document/product/1823/135743 | 2026-12-23T04:00:34.773Z | 200 | `sha256:5492fda88f8281148fe594d26cd9c524abe4214512652989a1c338243dd2904c` |
+| cn | `tencent-video-api-index` · 腾讯云 TokenHub 视频生成调用指南导航 | https://cloud.tencent.com/document/product/1823/135324 | 2026-12-23T04:00:35.848Z | 200 | `sha256:6031bcd542f23a5050d965fc225ed5ab3206e8919a2bb2649d55219231066b44` |
+| cn | `tencent-3d-api-index` · 腾讯云 TokenHub 3D 生成调用指南导航 | https://cloud.tencent.com/document/product/1823/136142 | 2026-12-23T04:00:35.857Z | 200 | `sha256:0bd55edcdd13425fbaee485ef86ffa804215e2228d434bc5f0f44160d4f97946` |
+| cn | `tencent-speech-api-index` · 腾讯云 TokenHub 语音模型调用指南导航 | https://cloud.tencent.com/document/product/1823/135321 | 2026-12-23T04:00:36.943Z | 200 | `sha256:b7568071a8bb5968f1e907d0205307ab4404e2b6cf48f160c34525a098737455` |
+| cn | `tencent-multimodal-api-index` · 腾讯云 TokenHub 多模态理解调用指南导航 | https://cloud.tencent.com/document/product/1823/130988 | 2026-12-23T04:00:36.908Z | 200 | `sha256:b77745f9789254425da4697a933492be13178aaba0dadd47ab6b600b6e212749` |
+| cn | `tencent-image-api-overview` · 腾讯云 TokenHub 图像生成模型调用概览 | https://cloud.tencent.com/document/product/1823/135744 | 2026-12-23T04:00:38.352Z | 200 | `sha256:d21ed6b4924acd17c029c76b882e38804637f2e506949288a2ed8a9bb7457cc1` |
+| cn | `tencent-hy-image-api` · 腾讯云 TokenHub Hy 生图调用指南（系列通用） | https://cloud.tencent.com/document/product/1823/135745 | 2026-12-23T04:00:38.778Z | 200 | `sha256:547184f830fcc9e9611c61368573aebd99e044affd524a7c82aec012c9264fb3` |
+| cn | `tencent-video-api-overview` · 腾讯云 TokenHub 视频生成模型调用概览 | https://cloud.tencent.com/document/product/1823/135738 | 2026-12-23T04:00:40.671Z | 200 | `sha256:7bac1e3062fc8f7e07ec14ea13eaf7281e8dca9b3af193d26b4c85d1506eb433` |
+| cn | `tencent-world-api-overview` · 腾讯云 TokenHub 世界模型调用概览 | https://cloud.tencent.com/document/product/1823/136579 | 2026-12-23T04:00:40.172Z | 200 | `sha256:4806a560ad5d4353254ae64f0e2e8b7beadd8db809a561da2ad67768616ef54c` |
+| cn | `tencent-speech-api-overview` · 腾讯云 TokenHub 语音模型调用概览 | https://cloud.tencent.com/document/product/1823/138804 | 2026-12-23T04:00:42.103Z | 200 | `sha256:ec44355fd4f67e3e6f33dae84032b346277b5d285214c005bf325a64fb2508a3` |
+| cn | `tencent-image-understanding-api` · 腾讯云 TokenHub 图片理解 API 说明 | https://cloud.tencent.com/document/product/1823/136956 | 2026-12-23T04:00:42.737Z | 200 | `sha256:fbd737d7a6ed4c3c6329644c6f7f228883b77621933ee3111a882132c67a7cb8` |
+| cn | `tencent-video-understanding-api` · 腾讯云 TokenHub 视频理解 API 说明 | https://cloud.tencent.com/document/product/1823/136957 | 2026-12-23T04:00:44.821Z | 200 | `sha256:f231e121f990295b042e7939bd6413817eac54872861ea0d0cbae86fc9034c9d` |
+| cn | `tencent-product-overview` · 腾讯云 TokenHub 产品概述 | https://cloud.tencent.com/document/product/1823/130050 | 2026-12-23T04:00:44.079Z | 200 | `sha256:8a63795976eacc0a258cd2c7e330938ad96637659b401ea951f6350dd9c22f7b` |
+| cn | `tencent-coding-plan` · 腾讯云 TokenHub Coding Plan 概述 | https://cloud.tencent.com/document/product/1823/130092 | 2026-12-23T04:00:46.283Z | 200 | `sha256:48434d0a180671c863a26bf7501feef6d116039c7c9571054857f0219eace064` |
+| cn | `tencent-token-plan` · 腾讯云 TokenHub Token Plan 个人版概览 | https://cloud.tencent.com/document/product/1823/130060 | 2026-12-23T04:00:46.313Z | 200 | `sha256:4db167e223f977f8648d83ec2436209c3ebdbefa340d75ad73f2a2e9664bd384` |
+| cn | `tencent-product-dynamics` · 腾讯云 TokenHub 产品动态与新增模型公告 | https://cloud.tencent.com/document/product/1823/130675 | 2026-12-23T04:00:47.665Z | 200 | `sha256:d8325f0bed25196bd093c6f79a6ef7d9dbbb02a6b0d0c950c6b4fb8a6e50d34d` |
+| global | `tencent-token-plan-global` · Tencent Cloud Token Plan Overview (Global Personal Edition) | https://www.tencentcloud.com/document/product/1300/81315 | 2026-12-23T04:00:47.906Z | 200 | `sha256:d5d40369a9777b3a5ff2ea39a274aacce7dbc688c231c834d4c80a1cd97a796a` |
+| global | `tencent-global-product-overview` · Tencent Cloud TokenHub Product Overview (Global) | https://www.tencentcloud.com/document/product/1300/78933 | 2026-12-23T04:00:48.242Z | 200 | `sha256:d3123c1d786fdeb67dd661e0b60d1a678c7b735cfcb6a7d82f26802a3beee89d` |
+| global | `tencent-global-model-list` · Tencent Cloud TokenHub Model List (Global) | https://www.tencentcloud.com/document/product/1300/78934 | 2026-12-23T04:00:48.579Z | 200 | `sha256:ad40b3f81aa1f079e56bc2c7e3ea3fc371f26bd53eae4f192ae291a715d91f02` |
+| global | `tencent-global-model-pricing` · Tencent Cloud TokenHub Model Pricing (Global) | https://www.tencentcloud.com/document/product/1300/78937 | 2026-12-23T04:00:49.347Z | 200 | `sha256:5dd1bab2142b2b4c627c2b33b2eaabe4c7d5ffe682542ab49d3458c1b5fc4933` |
+| global | `tencent-global-api-usage` · Tencent Cloud TokenHub API Usage Instructions (Global) | https://www.tencentcloud.com/document/product/1300/78941 | 2026-12-23T04:00:48.932Z | 200 | `sha256:cc2e6a295255bf3d3ed5ddbc2c9f061693d7de0ce3a76e4c32bdc285eb404971` |
+| global | `tencent-global-language-api` · Tencent Cloud TokenHub Language Model API Overview (Global) | https://www.tencentcloud.com/document/product/1300/80632 | 2026-12-23T04:00:49.738Z | 200 | `sha256:dca06eb76eadf9327634be507488674edb558ac9a39cc5e60688f56a83cf6a67` |
 
 ## tencent-tokenhub 专属证据与核对说明
 

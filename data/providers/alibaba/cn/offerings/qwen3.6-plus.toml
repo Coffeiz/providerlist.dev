@@ -87,13 +87,13 @@ deployment = "国际"
 metric = "input"
 context = ">0 & <=256000"
 unit = "per_1m_tokens"
-value = "3.7471"
+value = "3.747"
 
 [[pricing.rates]]
 metric = "output"
 context = ">0 & <=256000"
 unit = "per_1m_tokens"
-value = "22.4826"
+value = "22.483"
 
 [[pricing]]
 currency = "CNY"
@@ -104,7 +104,7 @@ deployment = "国际"
 metric = "input"
 context = ">256000 & <=1000000"
 unit = "per_1m_tokens"
-value = "14.9884"
+value = "14.988"
 
 [[pricing.rates]]
 metric = "output"

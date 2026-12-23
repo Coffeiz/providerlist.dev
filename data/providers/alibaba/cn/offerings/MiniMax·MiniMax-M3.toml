@@ -23,4 +23,4 @@ value = "4.2"
 [[pricing.rates]]
 metric = "output"
 unit = "per_1m_tokens"
-value = "512"
+value = "16.8"
