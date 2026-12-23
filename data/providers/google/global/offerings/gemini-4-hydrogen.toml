@@ -1,0 +1,29 @@
+id = "gemini-4-hydrogen"
+model_ref = "google/gemini-4-hydrogen"
+status = "active"
+
+[links]
+documentation = "https://ai.google.dev/gemini-api/docs/models?hl=en"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.50"
+
+[[pricing.rates]]
+metric = "input_audio"
+unit = "per_1m_tokens"
+value = "1.50"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.075"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "7.50"

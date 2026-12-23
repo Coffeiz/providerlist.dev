@@ -14,16 +14,6 @@ unit = "per_1m_tokens"
 value = "8"
 
 [[pricing.rates]]
-metric = "output"
-unit = "per_1m_tokens"
-value = "40"
-
-[[pricing.rates]]
-metric = "cache_read"
-unit = "per_1m_tokens"
-value = "0.20"
-
-[[pricing.rates]]
 metric = "cache_write"
 unit = "per_1m_tokens"
 value = "10"
@@ -34,3 +24,13 @@ metric = "cache_write"
 unit = "per_1m_tokens"
 value = "16"
 ttl = "1h"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.20"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "40"
