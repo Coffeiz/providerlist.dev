@@ -1,0 +1,17 @@
+name = "Muse Ember 1.1"
+type = "chat"
+family = "muse-ember"
+release_date = "2026-12-08"
+
+[modalities]
+input = [ "text", "image", "video", "audio", "file" ]
+output = [ "text" ]
+
+[limits]
+context = 1048576
+output = 524288
+
+[capabilities]
+reasoning = true
+tool_calling = true
+structured_output = true
