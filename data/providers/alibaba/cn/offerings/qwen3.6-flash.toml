@@ -87,13 +87,13 @@ deployment = "美国"
 metric = "input"
 context = ">0 & <=256000"
 unit = "per_1m_tokens"
-value = "1.87355"
+value = "1.874"
 
 [[pricing.rates]]
 metric = "output"
 context = ">0 & <=256000"
 unit = "per_1m_tokens"
-value = "11.2413"
+value = "11.241"
 
 [[pricing]]
 currency = "CNY"
@@ -104,13 +104,13 @@ deployment = "美国"
 metric = "input"
 context = ">256000 & <=1000000"
 unit = "per_1m_tokens"
-value = "7.4942"
+value = "7.494"
 
 [[pricing.rates]]
 metric = "output"
 context = ">256000 & <=1000000"
 unit = "per_1m_tokens"
-value = "29.9758"
+value = "29.977"
 
 [[pricing]]
 currency = "CNY"
@@ -127,7 +127,7 @@ value = "1.87355"
 metric = "output"
 context = ">0 & <=256000"
 unit = "per_1m_tokens"
-value = "11.2413"
+value = "7.2"
 
 [[pricing]]
 currency = "CNY"
@@ -144,7 +144,7 @@ value = "7.4942"
 metric = "output"
 context = ">256000 & <=1000000"
 unit = "per_1m_tokens"
-value = "29.9758"
+value = "29.9768"
 
 [[pricing]]
 currency = "CNY"

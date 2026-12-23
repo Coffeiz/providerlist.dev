@@ -139,7 +139,7 @@ validity_months = 1
 [[plans]]
 id = "global-coding-plan-pro"
 name = "Coding Plan Pro"
-description = "Coding Plan gives you access to models including Qwen, GLM, Kimi, and MiniMax in popular AI coding tools. For a fixed monthly fee, it offers a cost-effective alternative to pay-as-you-go API billing."
+description = "Coding Plan multi-model fixed monthly coding package - Alibaba Cloud Model Studio - Alibaba Cloud Documentation Center"
 currency = "USD"
 
 [[plans.billing_options]]
