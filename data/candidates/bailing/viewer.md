@@ -8,7 +8,7 @@
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | cn |
 | 观察时间（UTC） | 2026-12-23T03:59:58.865Z |
-| 前一候选指纹 | `sha256:3490d95cb1cbf46d24ee6d7263f1aa64f16dbcf9b0396299b5714ce9ba7de0b2` |
+| 前一候选指纹 | `sha256:809524e30a5a7bd8d763d88cd75f315071b34bf2a329e968b040dd88daeae1f1` |
 | 本次候选指纹 | `sha256:809524e30a5a7bd8d763d88cd75f315071b34bf2a329e968b040dd88daeae1f1` |
 | 来源快照 | 12 份 |
 
@@ -16,88 +16,9 @@
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 0 项，更新 16 项，缺席待核实 0 项。
+变更统计：新增 0 项，更新 0 项，缺席待核实 0 项。
 
-## 字段变化
-
-### 文档观察
-
-#### 来源 / bailing-api-anthropic
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-api-asr
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-api-openai
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-api-overview
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| capability mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design 文生图、图片编辑 文生图使用 images/generations ，图片编辑使用 images/edits 。 | 差异项（新增；相同内容已省略）：无 |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：无 |
-
-#### 来源 / bailing-api-tts
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-billing-upgrade
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-current-models
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-faq
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-models
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-multimodal-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
-#### 来源 / bailing-pricing
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| capability mentions | 更新 | 差异项（删除；相同内容已省略）：Ling-3.1-flash 2.5 折，Ming-Image-0.2-Design、Ming-Image-0.1-Design、Ming-Image-0.1-Design-Layer 3 折优惠中 ！优惠结束后将逐步恢复原价，请注意您的账户余额。<br>Ming-Image-0.1-Design 设计图生成 — — ¥0.10 ¥0.03 张 — — | 差异项（新增；相同内容已省略）：Ling-3.1-flash 2.5 折，Ming-Image-0.2-Design、Ming-Image-0.1-Design-Layer 3 折优惠中 ！以上模型将于 2027 年 1 月 1 日 00:00:00（UTC+08:00） 恢复原价，请注意您的账户余额。 |
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Ling-3.1-flash 2.5 折，Ming-Image-0.2-Design、Ming-Image-0.1-Design、Ming-Image-0.1-Design-Layer 3 折优惠中 ！优惠结束后将逐步恢复原价，请注意您的账户余额。 | 差异片段（新增；相同内容已省略）：Ling-3.1-flash 2.5 折，Ming-Image-0.2-Design、Ming-Image-0.1-Design-Layer 3 折优惠中 ！以上模型将于 2027 年 1 月 1 日 00:00:00（UTC+08:00） 恢复原价，请注意您的账户余额。 |
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：无 |
-| plan or price mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design 设计图生成 — — ¥0.10 ¥0.03 张 — — | 差异项（新增；相同内容已省略）：无 |
-
-#### 来源 / bailing-structured-output
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| model id mentions | 更新 | 差异项（删除；相同内容已省略）：Ming-Image-0.1-Design | 差异项（新增；相同内容已省略）：Ming-Image-0.1-Design-Layer |
-
+本轮没有语义字段变化。
 
 > 新旧值按字段横向对照；长值可在单元格内展开完整内容。缺席只表示待核实，不构成退役结论。候选仅表示来源观察，不代表已核验、已接受或已发布。
 
