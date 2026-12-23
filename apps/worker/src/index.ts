@@ -58,6 +58,28 @@ export interface Env {
 /** 契约与控制面路径：由 Worker 先处理，不允许 SPA fallback。 */
 const WORKER_FIRST_PREFIXES = ['/v1/', '/api/'];
 
+/**
+ * Anthropic 训练爬虫识别。
+ *
+ * robots.txt 只是声明，UA 可以伪装，所以真正的拒绝放在 Worker 层。
+ * 策略只针对 Anthropic 的**训练**爬虫：
+ * - ClaudeBot 抓取全站用于模型训练，禁。
+ * - Claude-SearchBot 建立搜索索引、Claude-User 是用户触发的即时抓取，
+ *   两者服务于「被引用」，放行。
+ * - `anthropic-ai` 是 Anthropic 旧版爬虫标识，同样归入训练组。
+ *
+ * 其它厂商的训练爬虫（GPTBot、Google-Extended、CCBot）按当前策略放行：
+ * 目录站的价值来自被引用与被引用后的回流，不是靠版权围栏。
+ */
+const ANTHROPIC_TRAINING_PATTERN = /(?:^|[\s/;])(?:ClaudeBot|anthropic-ai)(?:[\s/;]|$)/i;
+
+function isAnthropicTrainingCrawler(request: Request): boolean {
+  const userAgent = request.headers.get('user-agent') ?? '';
+  // Claude-SearchBot / Claude-User 是引用线，不能误伤。
+  if (/Claude-(?:SearchBot|User)/i.test(userAgent)) return false;
+  return ANTHROPIC_TRAINING_PATTERN.test(userAgent);
+}
+
 function jsonResponse(body: unknown, status: number): Response {
   return new Response(JSON.stringify(body), {
     status,
@@ -109,6 +131,27 @@ function marketRedirect(pathname: string): string | undefined {
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
+
+    // Anthropic 训练爬虫：全站拒绝，不只是 /v1/。
+    // 契约路径返回 JSON 错误，页面路径返回纯文本 403——
+    // 给爬虫一个 JSON 页面没有意义，它只会再试一次。
+    if (isAnthropicTrainingCrawler(request)) {
+      if (url.pathname.startsWith('/v1/') || url.pathname.startsWith('/api/')) {
+        return jsonResponse(
+          {
+            error: {
+              code: 'forbidden',
+              message: '训练类爬虫不允许抓取 ProviderList 公开数据集。',
+            },
+          },
+          403,
+        );
+      }
+      return new Response('Forbidden', {
+        status: 403,
+        headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' },
+      });
+    }
 
     if (url.pathname === '/api/events') return handleAnalytics(request, env.ProviderList);
 

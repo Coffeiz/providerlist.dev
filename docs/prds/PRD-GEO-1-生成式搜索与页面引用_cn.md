@@ -15,6 +15,7 @@
 | 能力/结果 | 状态 | 说明 |
 |---|---|---|
 | 搜索入口 | ✅ 已完成 | 线上 [robots.txt](https://providerlist.dev/robots.txt) 允许通用抓取并指向 [站点地图](https://providerlist.dev/sitemap.xml)。 |
+| 训练爬虫边界 | ✅ 本地通过 | robots 不做分组，全站允许抓取。Anthropic 训练爬虫（ClaudeBot、anthropic-ai）在 Worker 层返回 403；Claude-SearchBot、Claude-User 属引用线，照常放行。robots.txt 只是声明，UA 可伪装，所以拒绝放在执行层。 |
 | 模型和服务商详情 | ✅ 本地通过 | 同版目录生成费率、计费条件、来源和市场锚点。Chrome 验证了模型与对应供应链接。 |
 | 机器读取 | ✅ 本地通过 | 发布目录检查分片、链接、版本和费率。Wrangler 本地验证直链、HEAD、404 与对比页重定向。 |
 | 多语言 | ✅ 本地通过 | 英文沿用原路径，中文使用 `/zh/`。HTML 与 Markdown 双语生成。 |

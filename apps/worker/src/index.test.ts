@@ -72,6 +72,48 @@ function spaFallbackAssets(files: Record<string, string>): Env['ASSETS'] {
 
 const URL_BASE = 'https://providerlist.dev';
 
+test('Anthropic 训练爬虫全站被拒绝', async () => {
+  const env: Env = { ASSETS: fakeAssets({ '/v1/manifest.json': '{"data_version":"20261023.abc"}' }) };
+  for (const [path, userAgent] of [
+    ['/v1/manifest.json', 'Mozilla/5.0 (compatible; ClaudeBot/1.0; +http://www.anthropic.com/claude-bot)'],
+    ['/providers/openai/', 'Mozilla/5.0 (compatible; ClaudeBot/1.0; +http://www.anthropic.com/claude-bot)'],
+    ['/providers/openai.md', 'Mozilla/5.0 (compatible; ClaudeBot/1.0; +http://www.anthropic.com/claude-bot)'],
+    ['/v1/manifest.json', 'anthropic-ai'],
+  ] as const) {
+    const response = await worker.fetch(
+      new Request(`${URL_BASE}${path}`, { headers: { 'user-agent': userAgent } }),
+      env,
+    );
+    assert.equal(response.status, 403, `训练爬虫必须被拒绝：${path} ${userAgent}`);
+    if (path.startsWith('/v1/')) {
+      const body = (await response.json()) as { error: { code: string } };
+      assert.equal(body.error.code, 'forbidden');
+    } else {
+      // 页面路径回纯文本 403：爬虫要的是 HTML 页面，给 JSON 错误体没有意义。
+      assert.match(await response.text(), /Forbidden/);
+    }
+  }
+});
+
+test('搜索与引用类爬虫不受影响', async () => {
+  const env: Env = { ASSETS: fakeAssets({ '/v1/manifest.json': '{"data_version":"20261023.abc"}' }) };
+  for (const userAgent of [
+    'Mozilla/5.0 (compatible; Claude-SearchBot/1.0; +http://www.anthropic.com/claude-bot)',
+    'Mozilla/5.0 (compatible; Claude-User/1.0; +http://www.anthropic.com/claude-bot)',
+    'Mozilla/5.0 (compatible; Googlebot/2.1; +http://www.google.com/bot.html)',
+    'Mozilla/5.0 (compatible; Bingbot/2.0; +http://www.bing.com/bingbot.htm)',
+    'Mozilla/5.0 (compatible; OAI-SearchBot/1.0; +https://openai.com/gptbot)',
+    'Mozilla/5.0 (compatible; GPTBot/1.2; +https://openai.com/gptbot)',
+    'Mozilla/5.0 (compatible; PerplexityBot/1.0; +https://perplexity.ai/perplexitybot)',
+  ]) {
+    const response = await worker.fetch(
+      new Request(`${URL_BASE}/v1/manifest.json`, { headers: { 'user-agent': userAgent } }),
+      env,
+    );
+    assert.equal(response.status, 200, `引用与其它厂商爬虫应放行：${userAgent}`);
+  }
+});
+
 test('存在的 /v1 JSON 原样返回', async () => {
   const env: Env = {
     ASSETS: fakeAssets({ '/v1/manifest.json': '{"data_version":"20261023.abc"}' }),
