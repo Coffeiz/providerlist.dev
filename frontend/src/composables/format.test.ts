@@ -3,7 +3,7 @@ import { describe, it } from 'node:test';
 
 import { prefs } from './prefs.ts';
 import { getState } from './catalog.ts';
-import { describeCondition, describeStatus, displayPriceAmount, formatRule, isCurrentSupply, priceMetricGroup } from './format.ts';
+import { searchMarketLabel, describeCondition, describeStatus, displayPriceAmount, formatRule, isCurrentSupply, priceMetricGroup } from './format.ts';
 
 describe('价格展示精度', () => {
   it('按输入输出语义分组 OpenAI 上下文价格，缓存价格保留在输入列', () => {
@@ -113,4 +113,21 @@ describe('当前供应筛选', () => {
     assert.equal(isCurrentSupply('retired'), false);
     assert.equal(isCurrentSupply('deprecated'), false);
   });
+});
+
+it('localizes search market labels from the service link when the language changes', () => {
+  const previous = prefs.lang;
+  try {
+    const cn = '/providers/alibaba?service=cn#offering-61';
+    const global = '/providers/google?service=global#offering-62';
+    prefs.lang = 'en';
+    assert.equal(searchMarketLabel(cn), 'China');
+    assert.equal(searchMarketLabel(global), 'Global');
+    assert.equal(searchMarketLabel('/providers/example'), '');
+    prefs.lang = 'zh';
+    assert.equal(searchMarketLabel(cn), '中国');
+    assert.equal(searchMarketLabel(global), '国际');
+  } finally {
+    prefs.lang = previous;
+  }
 });

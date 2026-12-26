@@ -106,6 +106,7 @@ const EN: Readonly<Record<string, string>> = {
   '全部': 'All',
   '全部类型': 'All types',
   '其他': 'Other',
+  '其他模型': 'Other models',
   '未知': 'Unknown',
   '未提供': 'Not provided',
   '不支持': 'Not supported',

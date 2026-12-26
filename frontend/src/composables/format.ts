@@ -25,6 +25,7 @@ import { isTokenUnit } from '@providerlist/shared/pricing/units';
 import { serviceCapabilityLabel as upstreamServiceCapabilityLabel } from '@providerlist/shared/capabilities/service-capabilities';
 import { modelTypeLabel as upstreamModelTypeLabel } from '@providerlist/schema/model-types';
 
+import { serviceMarketForId } from '@providerlist/schema/types';
 import { getState } from './catalog.ts';
 import { t } from '../i18n/index.ts';
 import { prefs } from './prefs.ts';
@@ -156,6 +157,13 @@ export function accountMarketLabel(market: string): string {
   const label = ACCOUNT_MARKET_LABELS[market];
   if (!label) return market;
   return prefs.lang === 'en' ? label.en : label.zh;
+}
+
+export function searchMarketLabel(href: string): string {
+  const service = new URLSearchParams(href.split('#', 1)[0]?.split('?')[1]).get('service');
+  if (!service) return '';
+  const market = serviceMarketForId(service);
+  return market ? accountMarketLabel(market) : service;
 }
 
 export function providerKindLabel(kind: string): string {

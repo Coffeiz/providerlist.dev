@@ -5,7 +5,7 @@ import AppIcon from './AppIcon.vue';
 import FlipChevron from './FlipChevron.vue';
 import ProviderLogo from './ProviderLogo.vue';
 import { getProviders, getSearchIndex, getState, loadSearchIndex } from '../composables/catalog';
-import { providerDisplayName, providerKindLabel } from '../composables/format';
+import { providerDisplayName, providerKindLabel, searchMarketLabel } from '../composables/format';
 import { t } from '../i18n';
 import type { SearchIndexEntry } from '../types';
 
@@ -137,7 +137,7 @@ const rankedResults = computed(() => {
           .join(' ')
           .toLocaleLowerCase();
         const modelId = entry.kind === 'offering' ? (entry.keywords[0] ?? '').toLocaleLowerCase() : '';
-        const searchableText = [entry.title, entry.subtitle ?? '', ...entry.keywords]
+        const searchableText = [entry.title, entry.subtitle ?? '', resultTitle(entry), resultSubtitle(entry), ...entry.keywords]
           .join(' ')
           .toLocaleLowerCase();
         if (!terms.every((term) => searchableText.includes(term) || providerText.includes(term))) return [];
@@ -239,7 +239,10 @@ function clearQuery(): void {
 }
 
 function resultTitle(entry: SearchIndexEntry): string {
-  if (entry.kind === 'offering') return entry.keywords[0] ?? entry.title;
+  if (entry.kind === 'offering') {
+    const id = entry.keywords[0] ?? entry.title;
+    return id === '其他模型' ? t('其他模型') : id;
+  }
   if (entry.kind === 'provider') {
     const provider = providersById.value.get(entry.provider_id);
     if (provider) return providerDisplayName(provider);
@@ -251,9 +254,7 @@ function resultSubtitle(entry: SearchIndexEntry): string {
   const provider = providersById.value.get(entry.provider_id);
   const providerName = provider ? providerDisplayName(provider) : entry.provider_id;
   if (entry.kind === 'provider') return provider ? providerKindLabel(provider.kind) : entry.subtitle ?? entry.provider_id;
-  const sourceProviderName = provider?.name ?? entry.provider_id;
-  const serviceName = (entry.subtitle ?? '').replace(`${sourceProviderName} · `, '');
-  return `${providerName} · ${serviceName}`;
+  return [providerName, searchMarketLabel(entry.href)].filter(Boolean).join(' · ');
 }
 
 function toggleGroup(group: 'providers' | 'models'): void {
