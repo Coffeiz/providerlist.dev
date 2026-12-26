@@ -1,0 +1,11 @@
+name = "happywan"
+type = "video"
+release_date = "2026-12-07"
+
+[modalities]
+input = ["text", "image", "video", "audio"]
+output = ["video"]
+
+[specifications]
+video_output_resolutions = ["480p", "720p", "1080p"]
+video_duration_seconds = { min = 2, max = 45 }

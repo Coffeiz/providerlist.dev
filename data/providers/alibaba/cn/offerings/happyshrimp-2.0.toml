@@ -1,4 +1,32 @@
 id = "happyshrimp-2.0"
-model_ref = "unknown"
+model_ref = "alibaba/happyshrimp-2-0"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://help.aliyun.com/zh/model-studio/model-pricing"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_audio"
+unit = "per_song"
+value = "0.2"
+
+[[pricing.conditions]]
+field = "audio.reference_audio"
+value = "absent"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_audio"
+unit = "per_song"
+value = "0.4"
+
+[[pricing.conditions]]
+field = "audio.reference_audio"
+value = "present"

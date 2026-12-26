@@ -1,4 +1,14 @@
 id = "stepaudio-3-realtime"
 model_ref = "stepfun/stepaudio-3-realtime"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "request"
+unit = "per_minute"
+value = "0.65"

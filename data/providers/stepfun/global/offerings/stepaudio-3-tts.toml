@@ -4,12 +4,20 @@ status = "active"
 
 [links]
 documentation = "https://platform.stepfun.ai/docs/en/guides/models/overview"
+pricing = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
 
 [[pricing]]
 currency = "USD"
 
 [[pricing.rates]]
-metric = "characters"
-unit = "per_character"
-value = "0.36"
-quantity = 10000
+metric = "character"
+unit = "per_1m_characters"
+value = "14.00"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "cloned_voice"
+unit = "per_voice"
+value = "1.50"

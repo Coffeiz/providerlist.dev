@@ -1,0 +1,6 @@
+name = "Ming-Image-0.1-Design-Layer"
+type = "image"
+
+[modalities]
+input = ["image"]
+output = ["image"]

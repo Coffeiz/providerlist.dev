@@ -1,0 +1,6 @@
+name = "StepAudio 3 ASR"
+type = "transcription"
+
+[modalities]
+input = ["audio"]
+output = ["text"]

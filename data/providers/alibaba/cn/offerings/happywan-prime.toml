@@ -1,4 +1,571 @@
 id = "happywan-prime"
-model_ref = "unknown"
+model_ref = "alibaba/happywan-prime"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://help.aliyun.com/zh/model-studio/model-pricing"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.27"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.45"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.54"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.9"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.08"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K HDR"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.297503"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.495838"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.612506"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.020844"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.225012"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "2.041687"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "2.260439"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.718787"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "2.260439"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "4.302127"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K HDR"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.27"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.45"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.54"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.9"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.08"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K HDR"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.27"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.45"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.54"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.9"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.08"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K HDR"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.27"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.45"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.54"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.9"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.08"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K HDR"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.27"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.45"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.54"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.9"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.08"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.98"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.8"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K HDR"

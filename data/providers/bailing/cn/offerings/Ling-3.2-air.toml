@@ -1,5 +1,5 @@
 id = "Ling-3.2-air"
-model_ref = "unknown"
+model_ref = "antgroup/ling-3-2-air"
 status = "active"
 
 [[pricing]]

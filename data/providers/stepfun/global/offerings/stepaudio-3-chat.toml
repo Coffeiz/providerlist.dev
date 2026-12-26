@@ -1,0 +1,24 @@
+id = "stepaudio-3-chat"
+model_ref = "stepfun/stepaudio-3-chat"
+status = "active"
+
+[links]
+pricing = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.50"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.10"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "3.50"

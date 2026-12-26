@@ -1,0 +1,37 @@
+id = "kimi-k3.2-flash"
+model_ref = "moonshotai/kimi-k3-2-flash"
+# Sales access only. Not yet available on the self-service API platform.
+status = "restricted"
+
+[links]
+pricing = "https://platform.kimi.com/docs/pricing/chat"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "2.00"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "8.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.04"
+
+[[pricing.rates]]
+metric = "cache_write"
+unit = "per_1m_tokens"
+value = "2.00"
+ttl = "5min"
+
+[[pricing.rates]]
+metric = "cache_write"
+unit = "per_1m_tokens"
+value = "4.00"
+ttl = "1h"

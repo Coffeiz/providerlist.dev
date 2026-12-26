@@ -1,0 +1,7 @@
+name = "StepAudio 3 Gen"
+type = "speech"
+release_date = "2026-12-18"
+
+[modalities]
+input = ["text"]
+output = ["audio"]

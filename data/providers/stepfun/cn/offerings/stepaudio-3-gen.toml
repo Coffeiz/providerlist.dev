@@ -1,0 +1,14 @@
+id = "stepaudio-3-gen"
+model_ref = "stepfun/stepaudio-3-gen"
+status = "active"
+
+[links]
+pricing = "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "character"
+unit = "per_1m_characters"
+value = "95.00"

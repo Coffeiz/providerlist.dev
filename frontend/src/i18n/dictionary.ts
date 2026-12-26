@@ -753,6 +753,8 @@ const EN: Readonly<Record<string, string>> = {
   '模型系列': 'Model family',
   '模型信息': 'Model information',
   '输入上限': 'Input limit',
+  '推理强度': 'Reasoning effort',
+  '持续模式': 'Persistent mode',
   '输出上限': 'Output limit',
   '输出模态': 'Output modalities',
   '项': 'items',

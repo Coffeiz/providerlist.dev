@@ -1,0 +1,10 @@
+name = "happyshrimp-2.0"
+type = "music"
+release_date = "2026-12-25"
+
+[modalities]
+input = ["text", "audio"]
+output = ["audio"]
+
+[specifications]
+audio_duration_seconds = { min = 10, max = 600 }

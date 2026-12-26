@@ -1,0 +1,14 @@
+name = "Ling-3.3-flash"
+type = "chat"
+open_weights = true
+
+[modalities]
+input = ["text", "image", "video"]
+output = ["text"]
+
+[limits]
+context = 1048576
+
+[capabilities]
+reasoning = true
+tool_calling = true

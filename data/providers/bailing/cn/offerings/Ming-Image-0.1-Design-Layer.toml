@@ -1,0 +1,15 @@
+id = "Ming-Image-0.1-Design-Layer"
+model_ref = "antgroup/ming-image-0-1-design-layer"
+status = "active"
+
+[links]
+pricing = "https://developer.ant-ling.com/zh-CN/docs/models/price/"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "image"
+unit = "per_image"
+value = "0.03"
+list_value = "0.10"

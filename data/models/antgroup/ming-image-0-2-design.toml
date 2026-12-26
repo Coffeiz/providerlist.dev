@@ -1,0 +1,6 @@
+name = "Ming-Image-0.2-Design"
+type = "image"
+
+[modalities]
+input = ["text", "image"]
+output = ["image"]

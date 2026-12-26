@@ -1,4 +1,345 @@
 id = "happywan"
-model_ref = "unknown"
+model_ref = "alibaba/happywan"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://help.aliyun.com/zh/model-studio/model-pricing"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.37471"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.37471"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.74942"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.74942"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.49884"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.49884"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "日本（东京）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "德国（法兰克福）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.3"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "中国香港"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.2"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"

@@ -1,0 +1,11 @@
+name = "kling-v4.5-preview-video-generation"
+type = "video"
+release_date = "2026-12-25"
+
+[modalities]
+input = ["text", "image"]
+output = ["video"]
+
+[specifications]
+video_output_resolutions = ["480p", "1080p"]
+video_duration_seconds = { min = 3, max = 45 }

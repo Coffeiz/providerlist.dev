@@ -1,4 +1,40 @@
 id = "kling/kling-v4-flash-omni-reference-video-generation"
-model_ref = "unknown"
+model_ref = "kling/kling-v4-flash-omni-reference-video-generation"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://help.aliyun.com/zh/model-studio/model-pricing"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.6"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing.conditions]]
+field = "video.reference_video"
+value = "absent"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.4"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing.conditions]]
+field = "video.reference_video"
+value = "present"

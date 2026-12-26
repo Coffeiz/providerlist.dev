@@ -777,3 +777,7 @@ export function formatRelative(value: string | undefined): string {
 export function formatNumber(value: number): string {
   return value.toLocaleString('zh-CN');
 }
+
+export function formatCapability(value: boolean | readonly string[]): string {
+  return typeof value === 'boolean' ? t(value ? '支持' : '不支持') : value.join(' · ');
+}
