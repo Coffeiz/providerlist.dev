@@ -1,5 +1,6 @@
 name = "Hy-World-2.1-scene"
 type = "3d"
+release_date = "2026-07"
 
 [modalities]
 input = [ "text", "image" ]

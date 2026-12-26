@@ -1,5 +1,6 @@
 name = "grok-code-fast-1"
 type = "chat"
+release_date = "2025-08-28"
 
 [limits]
 output = 10000

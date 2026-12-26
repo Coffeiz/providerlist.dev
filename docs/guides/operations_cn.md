@@ -12,6 +12,8 @@
 | Sync | 每日或手动运行 | 采集并生成候选 PR |
 | Publish | `main` 更新或手动运行 | 构建并部署 |
 
+`pnpm validate:data` 会列出缺少 `release_date` 的模型，不阻断 CI。按开发商公布的精度填写年、月或日，无法确认时留空。
+
 ## 运行 Sync
 
 1. 打开 **Actions → Provider 数据采集 → Run workflow**。

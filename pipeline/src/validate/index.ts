@@ -16,6 +16,7 @@ import { loadModelRegistrySource, loadProviderDocuments } from '../compile/build
 import { validateCollectorRegistry } from '../ingest/collector-registry.ts';
 
 export interface ValidationReport {
+  readonly missingReleaseDates: readonly string[];
   readonly providerCount: number;
   readonly modelCount: number;
   readonly errorCount: number;
@@ -66,7 +67,13 @@ export async function validateData(dataDir: string): Promise<ValidationReport> {
   }, documents);
   for (const issue of registryResult.issues) issues.push(issue);
 
+  const missingDates = modelSource.models
+    .filter(model => !model.release_date)
+    .map(model => model.id)
+    .sort();
+
   return {
+    missingReleaseDates: missingDates,
     providerCount: documents.length,
     modelCount: modelSource.models.length,
     errorCount: issues.filter((issue) => issue.severity === 'error').length,

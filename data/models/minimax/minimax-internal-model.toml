@@ -1,6 +1,7 @@
 # Source: https://platform.minimax.cn/docs/guides/text-models-matrix
 name = "MiniMax-Internal-Model"
 type = "chat"
+release_date = "2026-12-11"
 
 [limits]
 context = 1000000

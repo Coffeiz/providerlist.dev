@@ -1,5 +1,6 @@
 name = "Ling-3.2-air"
 type = "chat"
+release_date = "2026-11-24"
 
 [modalities]
 input = ["text", "image", "video"]

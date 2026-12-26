@@ -1,5 +1,6 @@
 name = "grok-4-fast-reasoning"
 type = "chat"
+release_date = "2025-09-19"
 
 [limits]
 context = 2000000

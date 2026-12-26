@@ -1,5 +1,6 @@
 name = "Hy-World-2.1-panorama"
 type = "image"
+release_date = "2026-07"
 
 [modalities]
 input = [ "text", "image" ]

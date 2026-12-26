@@ -1,5 +1,6 @@
 name = "Ling-3.2-flash"
 type = "chat"
+release_date = "2026-11-05"
 
 [modalities]
 input = ["text", "image", "video"]
