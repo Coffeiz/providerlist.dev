@@ -4,14 +4,15 @@ status = "active"
 
 [links]
 documentation = "https://platform.stepfun.com/docs/zh/guides/models/list"
+pricing = "https://platform.stepfun.com/docs/zh/guides/pricing/details"
 
 [[pricing]]
 currency = "CNY"
 
 [[pricing.rates]]
-metric = "generated_character"
-unit = "per_10k_characters"
-value = "2.5"
+metric = "character"
+unit = "per_1m_characters"
+value = "95.00"
 
 [[pricing]]
 currency = "CNY"
@@ -19,4 +20,4 @@ currency = "CNY"
 [[pricing.rates]]
 metric = "cloned_voice"
 unit = "per_voice"
-value = "9.9"
+value = "10.00"

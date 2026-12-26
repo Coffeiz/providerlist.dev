@@ -3,7 +3,7 @@ import { offeringAnchor } from '@providerlist/shared/pricing/links';
 import { computed } from 'vue';
 import { RouterLink, useRoute } from 'vue-router';
 import { getModel, getProviderDocument, getProviders, getState } from '../../composables/catalog';
-import { describeCondition, formatCurrencyAmount, formatCurrencyReference, fxStatus, metricLabel, pricingGroupConditions, unitLabel, accountMarketLabel, describeStatus, formatNumber, modelTypeLabel, providerDisplayName } from '../../composables/format';
+import { formatCapability, describeCondition, formatCurrencyAmount, formatCurrencyReference, fxStatus, metricLabel, pricingGroupConditions, unitLabel, accountMarketLabel, describeStatus, formatNumber, modelTypeLabel, providerDisplayName } from '../../composables/format';
 import StatusBadge from '../../components/StatusBadge.vue';
 import ProviderLogo from '../../components/ProviderLogo.vue';
 import DataUnavailable from '../../components/DataUnavailable.vue';
@@ -69,6 +69,14 @@ const supply = computed(() => {
           <div v-if="model.limits?.output != null"><dt>{{ t('输出上限') }}</dt><dd>{{ formatNumber(model.limits.output) }}</dd></div>
           <div v-if="model.modalities?.input?.length"><dt>{{ t('输入模态') }}</dt><dd>{{ model.modalities.input.join(', ') }}</dd></div>
           <div v-if="model.modalities?.output?.length"><dt>{{ t('输出模态') }}</dt><dd>{{ model.modalities.output.join(', ') }}</dd></div>
+          <div v-if="model.capabilities?.reasoning != null">
+            <dt>{{ Array.isArray(model.capabilities.reasoning) ? t('推理强度') : t('推理') }}</dt>
+            <dd>{{ formatCapability(model.capabilities.reasoning) }}</dd>
+          </div>
+          <div v-if="model.capabilities?.persistent != null">
+            <dt>{{ t('持续模式') }}</dt>
+            <dd>{{ formatCapability(model.capabilities.persistent) }}</dd>
+          </div>
         </dl>
       </section>
 

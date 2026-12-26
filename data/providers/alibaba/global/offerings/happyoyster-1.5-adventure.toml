@@ -1,4 +1,129 @@
 id = "happyoyster-1.5-adventure"
-model_ref = "unknown"
+model_ref = "alibaba/happyoyster-1-5-adventure"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+
+[[pricing]]
+currency = "USD"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "request"
+unit = "per_request"
+value = "0.007067"
+
+[[pricing.conditions]]
+field = "operation"
+value = "world_creation"
+
+[[pricing]]
+currency = "USD"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.028267"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "USD"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.042400"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "USD"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "request"
+unit = "per_request"
+value = "0.0077"
+
+[[pricing.conditions]]
+field = "operation"
+value = "world_creation"
+
+[[pricing]]
+currency = "USD"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.0308"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "USD"
+region = "新加坡"
+deployment = "国际"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.0462"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "USD"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "request"
+unit = "per_request"
+value = "0.007067"
+
+[[pricing.conditions]]
+field = "operation"
+value = "world_creation"
+
+[[pricing]]
+currency = "USD"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.028267"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "USD"
+region = "美国（弗吉尼亚）"
+deployment = "全球"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.042400"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"

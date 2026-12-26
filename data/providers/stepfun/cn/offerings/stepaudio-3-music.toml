@@ -1,0 +1,30 @@
+id = "stepaudio-3-music"
+model_ref = "stepfun/stepaudio-3-music"
+status = "active"
+
+[links]
+pricing = "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "generated_audio"
+unit = "per_hour"
+value = "16.00"
+
+[[pricing.conditions]]
+field = "audio.reference_audio"
+value = "absent"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "generated_audio"
+unit = "per_hour"
+value = "32.00"
+
+[[pricing.conditions]]
+field = "audio.reference_audio"
+value = "present"

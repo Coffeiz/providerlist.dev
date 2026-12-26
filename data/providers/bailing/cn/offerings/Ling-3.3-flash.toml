@@ -1,5 +1,5 @@
 id = "Ling-3.3-flash"
-model_ref = "unknown"
+model_ref = "antgroup/ling-3-3-flash"
 status = "active"
 
 [[pricing]]

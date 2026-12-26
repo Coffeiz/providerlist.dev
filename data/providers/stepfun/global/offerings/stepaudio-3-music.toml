@@ -1,0 +1,30 @@
+id = "stepaudio-3-music"
+model_ref = "stepfun/stepaudio-3-music"
+status = "active"
+
+[links]
+pricing = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "generated_audio"
+unit = "per_hour"
+value = "2.40"
+
+[[pricing.conditions]]
+field = "audio.reference_audio"
+value = "absent"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "generated_audio"
+unit = "per_hour"
+value = "4.80"
+
+[[pricing.conditions]]
+field = "audio.reference_audio"
+value = "present"

@@ -1,0 +1,14 @@
+id = "stepaudio-3-gen"
+model_ref = "stepfun/stepaudio-3-gen"
+status = "active"
+
+[links]
+pricing = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "character"
+unit = "per_1m_characters"
+value = "14.00"

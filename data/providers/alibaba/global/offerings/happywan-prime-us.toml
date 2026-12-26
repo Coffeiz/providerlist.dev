@@ -1,0 +1,101 @@
+id = "happywan-prime-us"
+model_ref = "alibaba/happywan-prime"
+status = "active"
+
+[links]
+pricing = "https://www.alibabacloud.com/help/en/model-studio/model-pricing"
+
+[[pricing]]
+currency = "USD"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.0408"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.068"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "USD"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.084"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.14"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "USD"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.168"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.28"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "USD"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.31"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.51"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K"
+
+[[pricing]]
+currency = "USD"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.31"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.59"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K HDR"

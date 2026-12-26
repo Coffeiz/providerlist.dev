@@ -1,2 +1,11 @@
 name = "StepAudio 3 Realtime"
 type = "realtime"
+release_date = "2026-12-18"
+
+[modalities]
+input = ["audio"]
+output = ["audio"]
+
+[capabilities]
+reasoning = true
+tool_calling = true

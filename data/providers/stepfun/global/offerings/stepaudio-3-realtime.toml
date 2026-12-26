@@ -1,0 +1,14 @@
+id = "stepaudio-3-realtime"
+model_ref = "stepfun/stepaudio-3-realtime"
+status = "active"
+
+[links]
+pricing = "https://platform.stepfun.ai/docs/en/guides/pricing/details"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "request"
+unit = "per_minute"
+value = "0.125"

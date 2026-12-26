@@ -1,4 +1,101 @@
 id = "happywan-prime-us"
-model_ref = "unknown"
+model_ref = "alibaba/happywan-prime"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://help.aliyun.com/zh/model-studio/model-pricing"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.297503"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.495838"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "0.612506"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.020844"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "1.225012"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "2.041687"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "2.260439"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "3.718787"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K"
+
+[[pricing]]
+currency = "CNY"
+region = "美国（弗吉尼亚）"
+deployment = "美国"
+
+[[pricing.rates]]
+metric = "input_video"
+unit = "per_second"
+value = "2.260439"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "4.302127"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "4K HDR"

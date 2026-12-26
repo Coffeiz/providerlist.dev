@@ -1,0 +1,16 @@
+name = "Kimi K3.2 Flash"
+type = "chat"
+release_date = "2026-12-22"
+
+[modalities]
+input = ["text", "image", "video"]
+output = ["text"]
+
+[limits]
+context = 1048576
+output = 1048576
+
+[capabilities]
+reasoning = ["low", "medium", "high", "xhigh", "max"]
+tool_calling = true
+structured_output = true

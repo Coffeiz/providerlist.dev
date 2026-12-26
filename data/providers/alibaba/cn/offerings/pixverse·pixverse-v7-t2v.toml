@@ -1,4 +1,58 @@
 id = "pixverse/pixverse-v7-t2v"
-model_ref = "unknown"
+model_ref = "pixverse/pixverse-v7-t2v"
 status = "active"
-pricing = []
+
+[links]
+pricing = "https://help.aliyun.com/zh/model-studio/model-pricing"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.235"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "480P"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.469"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "720P"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "0.939"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "1080P"
+
+[[pricing]]
+currency = "CNY"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "generated_video"
+unit = "per_second"
+value = "1.76"
+
+[[pricing.conditions]]
+field = "video.output_resolution"
+value = "2K"

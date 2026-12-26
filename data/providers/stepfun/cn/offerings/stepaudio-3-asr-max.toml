@@ -1,0 +1,14 @@
+id = "stepaudio-3-asr-max"
+model_ref = "stepfun/stepaudio-3-asr-max"
+status = "active"
+
+[links]
+pricing = "https://platform.stepfun.com/docs/zh/guides/pricing/details"
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "input_audio_hour"
+unit = "per_input_audio_hour"
+value = "7.50"

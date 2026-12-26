@@ -1,0 +1,11 @@
+name = "happyoyster-1.5-adventure"
+type = "world_model"
+release_date = "2026-12-22"
+
+[modalities]
+input = ["text", "image"]
+output = ["video"]
+
+[specifications]
+video_output_resolutions = ["480p", "720p"]
+video_duration_seconds = { max = 600 }
