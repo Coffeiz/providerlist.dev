@@ -3,7 +3,7 @@ type = "chat"
 release_date = "2026-12-11"
 
 [modalities]
-input = [ "text", "image" ]
+input = [ "text", "image", "audio" ]
 output = [ "text" ]
 
 [limits]
@@ -12,6 +12,7 @@ input = 922000
 output = 128000
 
 [capabilities]
-tools = true
-reasoning = true
+tool_calling = true
+reasoning = ["low", "medium", "high", "xhigh", "max"]
+persistent = ["24h"]
 structured_output = true

@@ -18,7 +18,8 @@ input = 120000
 output = 8000
 
 [capabilities]
-reasoning = false
+reasoning = true
+# persistent = ["24h"]  # Or true/false if only support is documented.
 tool_calling = true
 structured_output = true
 # temperature = { min = 0, max = 2 }

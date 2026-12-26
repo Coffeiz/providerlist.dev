@@ -321,6 +321,8 @@ export interface Model {
 
 /** Model capabilities; reasoning is true/false or the documented effort tiers. */
 export interface ModelCapabilities {
+  /** Persistent execution support or documented duration choices. */
+  readonly persistent?: boolean | readonly string[];
   readonly reasoning?: boolean | readonly string[];
   readonly tool_calling?: boolean | null;
   readonly structured_output?: boolean | null;

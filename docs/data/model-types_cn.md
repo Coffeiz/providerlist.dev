@@ -78,3 +78,7 @@ ID 词法约束：`^[a-z][a-z0-9]*(?:[._-][a-z0-9]+)*$`
 ### 2.7 电脑操控：标准类型 `computer_use`
 
 `computer_use` 用于通过屏幕理解和电脑交互工具完成桌面操作的模型。它表示模型的主要用途；输入输出模态和具体 API 调用方式仍分别由 Model 与 Provider 数据记录。
+
+## 持续模式
+
+模型的 `capabilities.persistent` 可省略。已知支持情况时填 `true` 或 `false`，已知时长时填非空、不重复的数组，如 `["24h"]`。时长用正整数加 `s`、`m`、`h` 或 `d`。未知时省略。持续模式与推理强度分开记录，各接口支持情况可能不同。[Astra 持续模式](https://developers.openai.com/api/docs/guides/persistent-reasoning)要求省略推理强度。

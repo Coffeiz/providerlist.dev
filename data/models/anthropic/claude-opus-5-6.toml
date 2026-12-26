@@ -12,6 +12,6 @@ context = 1000000
 output = 128000
 
 [capabilities]
-reasoning = true
+reasoning = ["low", "medium", "high", "xhigh", "max"]
 tool_calling = true
 structured_output = true

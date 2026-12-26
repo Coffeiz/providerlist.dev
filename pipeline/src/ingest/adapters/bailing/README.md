@@ -42,7 +42,7 @@ pnpm --filter @providerlist/pipeline ingest:bailing
 运行 `pnpm ingest:bailing:merge` 可生成通用 IR 字段投影和差异报告；批量入口为 `pnpm ingest:global-merges`。该命令只读预览，不转换或覆盖正式数据。未确定的价格适用期、Route、能力和供应状态继续留在 IR Review / partial；Model 规格不会由此采集器写入。历史旧格式候选仅为迁移对照保留，不再由采集器写入。
 ## IR mapping notes
 
-- Current token prices are extracted only from the provider-owned CNY table and only from the green current-price spans. Struck-through list prices and the OpenRouter / ZenMux marketplace tables are excluded.
+- Current token prices are extracted only from the provider-owned CNY table and from plain CNY cells or green promotional spans. Keep struck-through amounts as list prices. Check each unit in split-unit tables and exclude OpenRouter and ZenMux.
 - Price facts are attached only when the exact model ID also appears in the current API model list. Amounts stay decimal strings and use the source's per-million-token unit.
 - When the page marks a price as a limited-time promotion without an end date, the current displayed value is represented as a promotion and an explicit Review item records the unresolved expiry. No expiry is inferred.
 - OpenAI Chat Completions and Anthropic Messages routes are mapped per model only from the exact intersection of each official `model` enum and the current API model list. Request parameters and input/output schemas are still incomplete and remain in Review.

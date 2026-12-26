@@ -76,9 +76,9 @@ test('蚂蚁百灵 IR 只把当前可用 API 清单映射为供应，不从价�
     ['Ling-3.0-flash', 1], ['Ling-3.1-flash', 1],
   ]);
   assert.deepEqual(service.offerings[0]!.prices[0]!.rules.value[0]!.rate_items, [
-    { metric: 'input', unit: 'per_1m_tokens', quantity: 1, amount_decimal: '0.14' },
-    { metric: 'output', unit: 'per_1m_tokens', quantity: 1, amount_decimal: '0.42' },
-    { metric: 'cache_read', unit: 'per_1m_tokens', quantity: 1, amount_decimal: '0.028' },
+    { metric: 'input', unit: 'per_1m_tokens', quantity: 1, amount_decimal: '0.14', list_amount_decimal: '0.50' },
+    { metric: 'output', unit: 'per_1m_tokens', quantity: 1, amount_decimal: '0.42', list_amount_decimal: '1.50' },
+    { metric: 'cache_read', unit: 'per_1m_tokens', quantity: 1, amount_decimal: '0.028', list_amount_decimal: '0.10' },
   ]);
   const flashPrice = service.offerings[1]!.prices[0]!;
   assert.deepEqual(flashPrice.rules.value[0]!.rate_items.map(({ amount_decimal }) => amount_decimal), ['0.50', '1.50', '0.10']);
@@ -126,10 +126,20 @@ test('蚂蚁百灵官方品牌标识缺失时不从 Provider ID 补造档案事�
   assert.equal(bailingParser.toBailingProfile(withoutBrandEvidence), undefined);
 });
 
-test('蚂蚁百灵价格解析只接受原厂表绿色现价并忽略删除线原价及第三方表', () => {
+test('蚂蚁百灵价格解析保留原厂表优惠价与删除线原价并排除第三方表', () => {
   const priceDocument = documents.find(({ source }) => source.id === 'bailing-pricing')!;
   const parsed = bailingParser.bailingPriceFacts(priceDocument, new Set(['Ling-3.1-flash']));
   assert.deepEqual(parsed.parsedModelIds, ['Ling-3.1-flash']);
   assert.deepEqual(parsed.promotionModelIds, ['Ling-3.1-flash']);
   assert.deepEqual(parsed.pricesByModelId.get('Ling-3.1-flash')!.rules.value[0]!.rate_items.map(({ amount_decimal }) => amount_decimal), ['0.50', '1.50', '0.10']);
+});
+
+test('Bailing split-unit prices preserve plain CNY amounts and exclude image rates', () => {
+  const header = '模型|定位|输入价格|单位|输出价格|单位|缓存读取|单位'.split('|').map(h => `<th>${h}</th>`).join('');
+  const row = (id: string, unit: string) => `<tr><td>${id}</td><td>新版</td><td>¥2.20</td><td>百万 token</td><td>¥8.80</td><td>${unit}</td><td>¥0.22</td><td>百万 token</td></tr>`;
+  const doc = { ...documents.find(d => d.source.id === 'bailing-pricing')!,
+    body: `<table><tr>${header}</tr>${row('Ling-A', '百万 token')}${row('Ming-B', '张')}</table>` };
+  const prices = bailingParser.bailingPriceFacts(doc, new Set(['Ling-A', 'Ming-B']));
+  assert.deepEqual(prices.parsedModelIds, ['Ling-A']);
+  assert.deepEqual(prices.pricesByModelId.get('Ling-A')?.rules.value[0]?.rate_items.map(r => r.amount_decimal), ['2.20', '8.80', '0.22']);
 });

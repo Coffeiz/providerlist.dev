@@ -22,6 +22,10 @@ data/
 - `plans.toml` contains plans for that market.
 - Model files contain developer-published specifications; `developer.toml` stores the shared developer identity.
 
+## Persistent mode
+
+Omit Model `capabilities.persistent` when unknown. Use `true` or `false` for documented support, or a nonempty array of unique durations such as `["24h"]` when known. Each duration is a positive integer followed by `s`, `m`, `h`, or `d`. Record this separately from reasoning effort. Route support may vary. [Astra persistent mode](https://developers.openai.com/api/docs/guides/persistent-reasoning) requires omitting effort.
+
 ## Compilation
 
 - Market and Model identity comes from directory and filename. The loader fills derived relationship fields and the market display name.

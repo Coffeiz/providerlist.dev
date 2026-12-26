@@ -22,6 +22,10 @@ data/
 - `plans.toml` 保存该市场的套餐。
 - Model 文件保存模型规格；同目录的 `developer.toml` 保存开发商信息。
 
+## 持续模式
+
+模型的 `capabilities.persistent` 可省略。已知支持情况时填 `true` 或 `false`，已知时长时填非空、不重复的数组，如 `["24h"]`。时长用正整数加 `s`、`m`、`h` 或 `d`。未知时省略。持续模式与推理强度分开记录，各接口支持情况可能不同。[Astra 持续模式](https://developers.openai.com/api/docs/guides/persistent-reasoning)要求省略推理强度。
+
 ## 编译规则
 
 - 市场 ID、Model ID 和 `developer_id` 从目录或文件名读取；加载器会补齐关联字段和市场名称。
