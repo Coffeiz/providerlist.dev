@@ -437,9 +437,18 @@ function onKeydown(event: KeyboardEvent): void {
   justify-content: center;
   align-items: flex-start;
   padding: calc(12vh + var(--search-visual-viewport-top, 0px)) var(--pl-space-lg) var(--pl-space-lg);
+}
+
+/* Keep the scrim filter off the parent so the dialog can blur the page behind it. */
+.pl-search-overlay::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
   background: var(--pl-bg-overlay);
-  backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
+  backdrop-filter: blur(4px);
 }
 
 .pl-search-dialog {
@@ -452,8 +461,8 @@ function onKeydown(event: KeyboardEvent): void {
   border-radius: var(--pl-radius-lg);
   background: var(--pl-glass-bg-strong);
   box-shadow: var(--pl-glass-shadow);
-  backdrop-filter: var(--pl-glass-blur);
   -webkit-backdrop-filter: var(--pl-glass-blur);
+  backdrop-filter: var(--pl-glass-blur);
 }
 
 .pl-search-popup-field {
