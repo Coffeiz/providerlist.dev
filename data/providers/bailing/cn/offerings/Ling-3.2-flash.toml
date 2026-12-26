@@ -1,4 +1,21 @@
 id = "Ling-3.2-flash"
 model_ref = "antgroup/ling-3-2-flash"
 status = "active"
-pricing = []
+
+[[pricing]]
+currency = "CNY"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "2.00"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "6.00"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.40"
