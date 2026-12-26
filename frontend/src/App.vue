@@ -363,8 +363,8 @@ const currencyOptions = computed(() =>
   gap: var(--pl-space-lg);
   padding: 0 var(--pl-space-lg);
   background: var(--pl-glass-bg-strong);
-  backdrop-filter: var(--pl-glass-blur);
   -webkit-backdrop-filter: var(--pl-glass-blur);
+  backdrop-filter: var(--pl-glass-blur);
   border: 1px solid var(--pl-glass-border);
   border-radius: var(--pl-radius-lg);
   box-shadow: var(--pl-glass-shadow);
@@ -519,8 +519,8 @@ const currencyOptions = computed(() =>
     border-bottom: 1px solid var(--pl-border-subtle);
     border-radius: 0;
     background: var(--pl-bg-canvas);
-    backdrop-filter: none;
     -webkit-backdrop-filter: none;
+    backdrop-filter: none;
     box-shadow: none;
   }
   .app-select { max-width: 84px; }
