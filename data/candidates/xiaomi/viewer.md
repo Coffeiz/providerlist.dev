@@ -9,7 +9,7 @@
 | Provider | `xiaomi` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | 未分市场 |
-| 观察时间（UTC） | 2026-12-26T03:49:56.888Z |
+| 观察时间（UTC） | 2026-12-26T11:18:52.228Z |
 | 前一候选指纹 | `sha256:45f016eae2cbb1595cef6e3cab778eaa521a71f36644a2ab665376e01a7302e4` |
 | 本次候选指纹 | `sha256:45f016eae2cbb1595cef6e3cab778eaa521a71f36644a2ab665376e01a7302e4` |
 | 来源快照 | 14 份 |
@@ -75,7 +75,7 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| 未分市场 | `xiaomi-api-models` · 小米 MiMo API 模型目录响应 | https://platform.xiaomimimo.com/api/v1/models | 2026-12-26T03:49:56.888Z | 200 | `sha256:eb111affb536fb21ab5c07445aeb8d23a77f88b83ec801ec4ff022c30503fc48` |
+| 未分市场 | `xiaomi-api-models` · 小米 MiMo API 模型目录响应 | https://platform.xiaomimimo.com/api/v1/models | 2026-12-26T11:18:52.228Z | 200 | `sha256:eb111affb536fb21ab5c07445aeb8d23a77f88b83ec801ec4ff022c30503fc48` |
 | 未分市场 | `xiaomi-model-list-doc` · 小米 MiMo 官方模型目录说明 | https://mimo.mi.com/docs/zh-CN/api/model/list-models | 2026-12-25T03:52:54.552Z | 200 | `sha256:af20fae3396dd1cf87754586525b9137e22411cdf2992699844fdb22965d0d9c` |
 | 未分市场 | `xiaomi-api-pricing` · 小米 MiMo 官方按量 API 定价（国内与海外） | https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go | 2026-12-25T03:52:54.899Z | 200 | `sha256:620e7eb0bd65a759af2360ed9fd5007e000112f998c8384176d8027ddf0e2737` |
 | 未分市场 | `xiaomi-token-plan` · 小米 MiMo Token Plan 套餐、Credits 与额度规则 | https://mimo.mi.com/docs/zh-CN/price/token-plan | 2026-12-25T03:52:55.527Z | 200 | `sha256:0945cc7cb79866c222944cef55d80ba41769787243d6ed583df21d8ac5fe9176` |
