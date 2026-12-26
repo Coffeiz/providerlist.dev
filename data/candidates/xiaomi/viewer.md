@@ -9,8 +9,8 @@
 | Provider | `xiaomi` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | 未分市场 |
-| 观察时间（UTC） | 2026-12-25T03:52:57.699Z |
-| 前一候选指纹 | `sha256:e79ed122f0bc4f1740dc3f0223183d0d4b5867dc9d7abe559fef61c9f057b2a1` |
+| 观察时间（UTC） | 2026-12-26T03:49:56.888Z |
+| 前一候选指纹 | `sha256:45f016eae2cbb1595cef6e3cab778eaa521a71f36644a2ab665376e01a7302e4` |
 | 本次候选指纹 | `sha256:45f016eae2cbb1595cef6e3cab778eaa521a71f36644a2ab665376e01a7302e4` |
 | 来源快照 | 14 份 |
 
@@ -18,17 +18,9 @@
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 12 项，更新 1 项，缺席待核实 0 项。
+变更统计：新增 12 项，更新 0 项，缺席待核实 0 项。
 
 ## 字段变化
-
-### 文档观察
-
-#### 来源 / xiaomi-platform-updates
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）：Update Time December 17, 2026<br>Model Deprecation Xiaomi MiMo Desktop<br>Table of Contents<br>Scroll to top<br>Official Account | 差异片段（新增；相同内容已省略）：V2.2.8 (2026-12-24)<br>Support System Upgrade: Online Support &amp; Ticket Center Released<br>Online Support: 24/7 AI-powered instant assistance with immediate answers to common questions; unresolved issues can be seamlessly escalated to a ticket.<br>Ticket Center: online submission of requests regarding technical support, billing inquiries, custom terms, and more. Real-time tracking, milestone alerts, and full history traceability.<br>Update Time December 24, 2026 |
 
 ### 市场 / cn
 
@@ -83,7 +75,7 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| 未分市场 | `xiaomi-api-models` · 小米 MiMo API 模型目录响应 | https://platform.xiaomimimo.com/api/v1/models | 2026-12-25T03:52:54.565Z | 200 | `sha256:eb111affb536fb21ab5c07445aeb8d23a77f88b83ec801ec4ff022c30503fc48` |
+| 未分市场 | `xiaomi-api-models` · 小米 MiMo API 模型目录响应 | https://platform.xiaomimimo.com/api/v1/models | 2026-12-26T03:49:56.888Z | 200 | `sha256:eb111affb536fb21ab5c07445aeb8d23a77f88b83ec801ec4ff022c30503fc48` |
 | 未分市场 | `xiaomi-model-list-doc` · 小米 MiMo 官方模型目录说明 | https://mimo.mi.com/docs/zh-CN/api/model/list-models | 2026-12-25T03:52:54.552Z | 200 | `sha256:af20fae3396dd1cf87754586525b9137e22411cdf2992699844fdb22965d0d9c` |
 | 未分市场 | `xiaomi-api-pricing` · 小米 MiMo 官方按量 API 定价（国内与海外） | https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go | 2026-12-25T03:52:54.899Z | 200 | `sha256:620e7eb0bd65a759af2360ed9fd5007e000112f998c8384176d8027ddf0e2737` |
 | 未分市场 | `xiaomi-token-plan` · 小米 MiMo Token Plan 套餐、Credits 与额度规则 | https://mimo.mi.com/docs/zh-CN/price/token-plan | 2026-12-25T03:52:55.527Z | 200 | `sha256:0945cc7cb79866c222944cef55d80ba41769787243d6ed583df21d8ac5fe9176` |

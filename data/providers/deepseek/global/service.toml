@@ -77,6 +77,14 @@ path = "/v1/messages"
 kind = "web_search"
 
 [[capabilities.parameters]]
+name = "type"
+type = "string"
+required = false
+default = "text"
+description = "The search type. Defaults to text for text search."
+route_mappings = [ "type" ]
+
+[[capabilities.parameters]]
 name = "count"
 type = "integer"
 required = false
@@ -141,7 +149,7 @@ documentation = "https://api-docs.deepseek.com/guides/search/"
 name = "query"
 kind = "text"
 required = true
-description = "The search query must contain 1 to 10000 Unicode characters, cannot be all whitespace, and supports the query operators listed below."
+description = "The search query. Must contain 1 to 10000 Unicode characters and cannot be all whitespace. Supports the query operators listed below."
 
 [[capabilities.output]]
 kind = "structured"
