@@ -544,6 +544,12 @@ export function validateModelRegistryDocument(value: unknown, providers: readonl
         issues.push(issue(ERROR, 'model_registry.noncanonical_model_id', `${path}/id`, `Model id 必须符合 <developer_id>/<小写连字符型号 slug>：${model.id}`));
       }
     }
+    const persistent = isRecord(model.capabilities) ? model.capabilities.persistent : undefined;
+    if (persistent !== undefined && typeof persistent !== 'boolean' &&
+      (!Array.isArray(persistent) || !persistent.length || new Set(persistent).size !== persistent.length ||
+        persistent.some(duration => typeof duration !== 'string' || !/^[1-9][0-9]*(s|m|h|d)$/.test(duration)))) {
+      issues.push(issue(ERROR, 'model_registry.invalid_persistent', `${path}/capabilities/persistent`, '持续模式须为布尔值或不重复的正整数时长列表，例如 ["24h"]'));
+    }
     if (model.type !== undefined && typeof model.type === 'string') {
       if (!isValidModelTypeId(model.type)) issues.push(issue(ERROR, 'model_registry.invalid_model_type', `${path}/type`, `非法模型类型 ID：${model.type}`));
       else if (!isKnownModelType(model.type)) issues.push(issue(WARNING, 'model_registry.unknown_model_type', `${path}/type`, `未知 model_type「${model.type}」，网站会显示为「其他」`));

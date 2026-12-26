@@ -18,3 +18,7 @@ Provider details retain the source TOML field names and the `provider`, `service
 All responses include `schema_version`, `data_version`, and `generated_at`. List responses also include `total` and `items`; the endpoint path identifies the resource type. See the [API reference](api.md) for endpoints and response details.
 
 The schemas are also defined in TypeScript at [`packages/schema/src/types.ts`](../../packages/schema/src/types.ts) and checked by [`validation.ts`](../../packages/schema/src/validation.ts). The current schema version is `1.0.0`.
+
+## Persistent mode
+
+Omit Model `capabilities.persistent` when unknown. Use `true` or `false` for documented support, or a nonempty array of unique durations such as `["24h"]` when known. Each duration is a positive integer followed by `s`, `m`, `h`, or `d`. Record this separately from reasoning effort. Route support may vary. [Astra persistent mode](https://developers.openai.com/api/docs/guides/persistent-reasoning) requires omitting effort.

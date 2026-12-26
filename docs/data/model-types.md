@@ -52,3 +52,7 @@ IDs must match `^[a-z][a-z0-9]*(?:[._-][a-z0-9]+)*$`. This permits values such a
 - **`computer_use`** applies to models whose primary purpose is to understand a screen and operate a desktop through computer interaction tools. Record modalities and API call details separately in Model and Provider data.
 
 See the [source data structure](schema.md) and [media rules](media-operations.md) for related fields.
+
+## Persistent mode
+
+Omit Model `capabilities.persistent` when unknown. Use `true` or `false` for documented support, or a nonempty array of unique durations such as `["24h"]` when known. Each duration is a positive integer followed by `s`, `m`, `h`, or `d`. Record this separately from reasoning effort. Route support may vary. [Astra persistent mode](https://developers.openai.com/api/docs/guides/persistent-reasoning) requires omitting effort.

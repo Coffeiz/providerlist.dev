@@ -12,6 +12,6 @@ context = 1048576
 output = 65536
 
 [capabilities]
-reasoning = true
+reasoning = ["minimal", "low", "medium", "high", "xhigh"]
 tool_calling = true
 structured_output = true

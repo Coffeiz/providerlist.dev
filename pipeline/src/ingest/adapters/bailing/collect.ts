@@ -52,7 +52,7 @@ function facts(documents: readonly CapturedDocument[]): BailingCandidateFacts {
   if (pricingLines.length < 8) throw new Error(`蚂蚁百灵价格页证据行异常偏少：${pricingLines.length}`);
   const directory = evidence('bailing-models', byId.get('bailing-models')!.body, /Ling|Ring|Ming|模型家族|模型系列|最新模型/);
   const api = evidence('bailing-api-overview', byId.get('bailing-api-overview')!.body, /Ling-|Ring-|Ming-|API|上下文窗口|model/i);
-  const currentCatalog = evidence('bailing-current-models', byId.get('bailing-current-models')!.body, /Ling-|Ring-|Ming-/);
+  const currentCatalog = evidence('bailing-current-models', byId.get('bailing-current-models')!.body, /Ling-|Ring-|Ming-|AntAngelMed/);
   const faq = evidence('bailing-faq', byId.get('bailing-faq')!.body, /目前支持 API|Ling-|Ring-|Ming-|上下文|Token|免费额度/i);
   const faqApiModels = [...new Set(faq
     .filter(({ section }) => section === '哪些模型版本支持 API 调用？')
@@ -61,7 +61,7 @@ function facts(documents: readonly CapturedDocument[]): BailingCandidateFacts {
     .filter(({ section }) => section === '当前可用模型')
     .flatMap(({ model_names }) => model_names))];
   const apiRecommendedModels = [...new Set(api
-    .filter(({ raw }) => /智能对话 API 推荐使用/.test(raw))
+    .filter(({ raw }) => /(?:智能对话 API|对话、推理和工具调用)推荐使用/.test(raw))
     .flatMap(({ model_names }) => model_names))];
   const pricingModelIds = [...new Set(pricingLines
     .filter(({ section }) => section === '模型定价')
@@ -108,8 +108,8 @@ function tableCells(row: string): string[] {
 function currentCellAmount(cell: string): string | undefined {
   // Ignore struck-through list prices; only the currently displayed green value is authoritative.
   const current = cell.match(/<span\b(?=[^>]*\bstyle=["'][^"']*color\s*:\s*green)[^>]*>([\s\S]*?)<\/span>/i)?.[1];
-  if (!current) return undefined;
-  const text = clean(current).replace(/[¥￥\s,]/g, '');
+  if (!current && !/^[¥￥]\s*\d+(?:\.\d+)?$/.test(clean(cell).trim())) return undefined;
+  const text = clean(current ?? cell).replace(/[¥￥\s,]/g, '');
   return /^(?:0|[1-9]\d*)(?:\.\d+)?$/.test(text) ? text : undefined;
 }
 
@@ -120,6 +120,7 @@ function bailingPriceFacts(
   const tables = [...document.body.matchAll(/<table\b[\s\S]*?<\/table>/gi)].map(([table]) => table);
   const officialTable = tables.find((table) => {
     const headers = [...table.matchAll(/<th\b[^>]*>([\s\S]*?)<\/th>/gi)].map(([, header]) => clean(header ?? ''));
+    if (headers.join('|') === '模型|定位|输入价格|单位|输出价格|单位|缓存读取|单位') return true;
     return headers.length === 5 && headers[0] === '模型' && /输入价格/.test(headers[2] ?? '')
       && /输出价格/.test(headers[3] ?? '') && /缓存读取/.test(headers[4] ?? '');
   });
@@ -135,10 +136,18 @@ function bailingPriceFacts(
     const cells = tableCells(row);
     const modelId = clean(cells[0] ?? '').trim();
     if (!currentModelIds.has(modelId)) continue;
-    const [input, output, cacheRead] = cells.slice(2, 5).map(currentCellAmount);
+    const splitUnits = cells.length === 8;
+    if (splitUnits && ![3, 5, 7].every(i => /^百万\s*tokens?$/i.test(clean(cells[i] ?? '').trim()))) continue;
+    if (!splitUnits && cells.length !== 5) continue;
+    const [input, output, cacheRead] = (splitUnits ? [2, 4, 6] : [2, 3, 4]).map(i => currentCellAmount(cells[i] ?? ''));
     if (input === undefined || output === undefined || cacheRead === undefined) continue;
+    const original = (index: number) => {
+      const cell = cells[splitUnits ? 2 + index * 2 : 2 + index] ?? '';
+      const amount = cell.match(/<del\b[^>]*>\s*[¥￥](\d+(?:\.\d+)?)\s*<\/del>/i)?.[1];
+      return amount ? { list_amount_decimal: amount } : {};
+    };
     const locator = `#模型定价/table/1/row/${rowIndex + 1}`;
-    const evidence = [evidenceRef(document.source.id, locator, `官方人民币价格表列出 ${modelId} 的当前绿色报价；删除线原价不作为现行价格。` )];
+    const evidence = [evidenceRef(document.source.id, locator, `官方人民币价格表列出 ${modelId} 的当前报价；删除线原价不作为现行价格。` )];
     const isPromotion = promotionModelIdsFromNotice.has(modelId);
     if (isPromotion) promotionModelIds.push(modelId);
     const price: PriceFact = {
@@ -147,9 +156,9 @@ function bailingPriceFacts(
       unit: { value: 'per_1m_tokens', evidence: [evidenceRef(document.source.id, locator, '官方价格表按每百万 Token 计价。')] },
       rules: { value: [{
         rate_items: [
-          { metric: 'input', unit: 'per_1m_tokens', quantity: 1, amount_decimal: input },
-          { metric: 'output', unit: 'per_1m_tokens', quantity: 1, amount_decimal: output },
-          { metric: 'cache_read', unit: 'per_1m_tokens', quantity: 1, amount_decimal: cacheRead },
+          { metric: 'input', unit: 'per_1m_tokens', quantity: 1, amount_decimal: input, ...original(0) },
+          { metric: 'output', unit: 'per_1m_tokens', quantity: 1, amount_decimal: output, ...original(1) },
+          { metric: 'cache_read', unit: 'per_1m_tokens', quantity: 1, amount_decimal: cacheRead, ...original(2) },
         ],
         evidence,
       }], evidence },

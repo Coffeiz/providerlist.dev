@@ -10,7 +10,7 @@ import { readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { validateFxReference, validateFxReferenceDocument, validateProviderDocument } from './validation.ts';
+import { validateModelRegistryDocument, validateFxReference, validateFxReferenceDocument, validateProviderDocument } from './validation.ts';
 import { isKnownModelType, bucketModelTypes, KNOWN_MODEL_TYPES } from './model-types.ts';
 
 const dataDir = path.resolve(
@@ -396,4 +396,16 @@ describe('参考汇率的未知币种', () => {
     assert.equal(report.ok, false);
     assert.ok(report.issues.some((i) => i.code === 'fx.currency_unknown'));
   });
+});
+
+it('keeps persistent deadlines separate from reasoning effort and rejects ambiguous durations', () => {
+  const validate = (persistent: unknown) => validateModelRegistryDocument({
+    schema_version: '1.0.0', data_version: 'test', generated_at: '2026-12-11T00:00:00Z',
+    models: [{ id: 'lab/test', developer_id: 'lab', developer_name: 'Lab', name: 'Test',
+      type: 'chat', capabilities: { reasoning: ['max'], persistent } }],
+  });
+  for (const value of [true, false, ['30m', '24h']]) assert.ok(validate(value).ok);
+  for (const value of [null, [], ['max'], ['0h'], ['24h', '24h'], [24]]) {
+    assert.ok(validate(value).issues.some(i => i.code === 'model_registry.invalid_persistent'));
+  }
 });
