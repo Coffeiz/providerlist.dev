@@ -1,8 +1,9 @@
 import {
   offeringAnchor,
-  comparisons as pairs,
+  comparisonPairs,
   comparisonPath,
 } from '../../packages/shared/src/pricing/links.ts';
+import { comparisonBlocks } from './comparison.mjs';
 import { combine, link, paragraph, heading, rates, segment, table, money, origin } from './render.mjs';
 
 const modelPath = (model) => '/models/' + model.id.split('/').map(segment).join('/');
@@ -168,6 +169,7 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
           times.get(folder + 'offerings/' + offering.id.replaceAll('/', '·') + '.toml'),
         ]);
         supply.get(model.id).push({
+          label, detail, pricing: offering.pricing, providerId: provider.id, market,
           updated_at: changed,
           active,
           block: combine([
@@ -211,6 +213,7 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
   ]);
   const types = [...new Set(models.map((model) => model.type ?? 'unknown'))].sort();
   const comparisons = [];
+  const pairs = comparisonPairs(models);
   for (const [a, b] of pairs) {
     const pair = [byId.get(a), byId.get(b)];
     if (!pair.every(Boolean)) continue;
@@ -229,12 +232,9 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
         ),
         table(
           [t('Model', '模型'), t('Released', '发布'), t('Context', '上下文'), t('Max output', '最大输出')],
-          pair.map((m) => [modelLink(m), m.release_date, m.limits?.context, m.limits?.output]),
+          pair.map((m) => [modelLink(m), m.release_date ?? '—', m.limits?.context?.toLocaleString('en-US') ?? '—', m.limits?.output?.toLocaleString('en-US') ?? '—']),
         ),
-        ...pair.flatMap((m) => [
-          heading(m.name),
-          ...(supply.get(m.id) ?? []).filter((row) => row.active).map((row) => row.block),
-        ]),
+        ...comparisonBlocks(pair, supply, t),
       ],
       { standalone: true, reverse: prefix + comparisonPath(b, a) },
     );
@@ -319,6 +319,8 @@ export function pagesFor({ models, providers, collected, version, times }, prefi
       [
         go(model.type ?? 'unknown', '/types/' + segment(model.type ?? 'unknown')),
         table([t('Specification', '规格'), t('Value', '值')], facts),
+        ...pairs.filter(pair => pair.includes(model.id)).map(([a,b]) =>
+          go(t('Compare with ', '对比 ') + byId.get(a === model.id ? b : a).name, comparisonPath(a,b))),
         ...sources(model.links),
         paragraph(
           rows.some((r) => r.active)

@@ -7,6 +7,7 @@ import './styles/base.css';
 import './styles/components.css';
 import './styles/text.css';
 import './styles/pricing.css';
+import './styles/comparison.css';
 import './styles/utilities.css';
 import './styles/api.css';
 import './styles/not-found.css';

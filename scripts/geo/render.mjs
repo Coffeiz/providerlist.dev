@@ -81,18 +81,22 @@ export function money(value, t) {
 
 const displayValue = (value) => (typeof value === 'string' ? value : JSON.stringify(value));
 
+export function groupLabel(group) {
+  const conditions = (pricingGroupConditions(group) ?? []).map((condition) =>
+    condition.field
+      ? [condition.field, condition.operator ?? '=', displayValue(condition.value)].join(' ')
+      : JSON.stringify(condition),
+  );
+  for (const key of ['applies_to', 'effective_from', 'effective_until']) {
+    if (group[key] != null) conditions.push(key + '=' + JSON.stringify(group[key]));
+  }
+  return [group.currency, ...conditions].join(' · ');
+}
+
 export function rates(pricing, t) {
   if (!pricing?.length) return paragraph(t('Price unknown', '价格未知'));
   return combine(
     pricing.flatMap((group) => {
-      const conditions = (pricingGroupConditions(group) ?? []).map((condition) =>
-        condition.field
-          ? [condition.field, condition.operator ?? '=', displayValue(condition.value)].join(' ')
-          : JSON.stringify(condition),
-      );
-      for (const key of ['applies_to', 'effective_from', 'effective_until']) {
-        if (group[key] != null) conditions.push(key + '=' + JSON.stringify(group[key]));
-      }
       const lang = t('en', 'zh');
       const rows = group.rates.map((rate) => [
         metricLabel(rate.metric, lang),
@@ -105,7 +109,7 @@ export function rates(pricing, t) {
       for (const metric of group.unsupported_metrics ?? [])
         rows.push([metric, '—', '—', '—', t('Unsupported', '不支持'), '—']);
       return [
-        paragraph([group.currency, ...conditions].join(' · ')),
+        paragraph(groupLabel(group)),
         table(
           [
             t('Metric', '项目'),
