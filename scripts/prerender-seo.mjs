@@ -70,7 +70,7 @@ function html(page, prefix, canonical, content) {
     `<script type="application/ld+json" data-providerlist-seo>${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replaceAll('<', '\\u003c')}</script>`,
   ];
   const nav = `<nav><a href="${prefix}/models/">ProviderList</a> · <a href="${page.path}.md">Markdown</a> · <a href="${prefix ? '' : '/zh'}${base}/">${prefix ? 'English' : '简体中文'}</a></nav>`;
-  const main = `<main class="pl-container pl-page">${nav}<h1>${esc(page.title)}</h1>${content}</main>`;
+  const main = `<main class="pl-container pl-page${page.reverse ? ' comparison-page' : ''}">${nav}<h1>${esc(page.title)}</h1>${content}</main>`;
   let result = template
     .replace('<html lang="zh-CN"', prefix ? '<html lang="zh-CN"' : '<html lang="en"')
     .replace(/<title>[\s\S]*?<\/title>/, '')
@@ -79,8 +79,15 @@ function html(page, prefix, canonical, content) {
   if (page.standalone) {
     result = result.replace(/<script type="module"[^>]*><\/script>/g, '');
     if (dev) {
-      const css = ['tokens', 'base', 'components', 'text'].map(name => `<link rel="stylesheet" href="/src/styles/${name}.css">`);
+      const css = ['tokens', 'base', 'components', 'text', 'comparison'].map(name => `<link rel="stylesheet" href="/src/styles/${name}.css">`);
       result = result.replace('</head>', css.join('') + '</head>');
+    }
+    if (page.reverse) {
+      result = result.replace('</head>', `<script>
+        let theme;
+        try { theme = JSON.parse(localStorage.getItem('pl-prefs'))?.theme; } catch {}
+        document.documentElement.dataset.theme = theme === 'dark' || (theme !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light';
+      </script></head>`);
     }
     return result.replace('<div id="app"></div>', () => main);
   }

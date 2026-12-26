@@ -1,0 +1,70 @@
+.comparison-page {
+  max-width: 68rem;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--pl-space-md);
+  font-variant-numeric: tabular-nums;
+}
+.comparison-page nav {
+  display: flex;
+  align-items: center;
+  gap: var(--pl-space-sm);
+  padding: var(--pl-space-lg);
+  background: var(--pl-glass-bg-strong);
+  border: 1px solid var(--pl-glass-border);
+  border-radius: var(--pl-radius-lg);
+  color: var(--pl-text-secondary);
+}
+.comparison-page nav a:first-child {
+  margin-right: auto;
+  font-size: var(--pl-text-md);
+  font-weight: 600;
+  color: var(--pl-text-primary);
+}
+.comparison-page :is(h1,h2) {
+  margin-top: var(--pl-space-lg);
+  font-size: var(--pl-text-lg);
+  overflow-wrap: anywhere;
+}
+.comparison-page p { color: var(--pl-text-secondary); }
+.comparison-page h1 + p, .comparison-page s {
+  color: var(--pl-text-tertiary);
+  font-size: var(--pl-text-xs);
+}
+.comparison-page .pl-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--pl-space-sm);
+  padding: var(--pl-space-lg);
+}
+.comparison-page .pl-card h2 { margin: 0; font-size: var(--pl-text-md); }
+.comparison-page .pl-table-wrap {
+  border: 1px solid var(--pl-border-subtle);
+  border-radius: var(--pl-radius-md);
+  background: var(--pl-bg-surface);
+}
+.comparison-page .pl-table :is(td,th) { font-size: var(--pl-text-sm); }
+.comparison-page .pl-table :is(td,th):nth-last-child(-n+2) { text-align: right; }
+.comparison-page .pl-table tbody tr:hover { background: var(--pl-bg-tint); }
+.comparison-page .pl-card a { font-size: var(--pl-text-xs); color: var(--pl-text-secondary); overflow-wrap: anywhere; }
+.comparison-page a:hover { text-decoration: underline; }
+.comparison-page small {
+  display: inline-block;
+  padding: 0 var(--pl-space-xs);
+  border-radius: var(--pl-radius-xs);
+  background: var(--pl-bg-muted);
+  color: var(--pl-text-secondary);
+  font-size: var(--pl-text-xs);
+}
+.comparison-page tr:has(.comparison-cache) :is(.comparison-cache, data) { color: var(--pl-price-cache); }
+.comparison-page .pl-table th { text-transform: none; letter-spacing: normal; }
+@media (max-width: 42rem) {
+  .comparison-page .pl-card { padding: var(--pl-space-md); }
+  .comparison-page .pl-table :is(td,th) {
+    padding: var(--pl-space-sm);
+    white-space: normal;
+    overflow-wrap: anywhere;
+    min-width: 5rem;
+  }
+  .comparison-page nav { flex-wrap: wrap; padding: var(--pl-space-md); }
+}

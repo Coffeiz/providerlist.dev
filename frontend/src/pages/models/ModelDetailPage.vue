@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { offeringAnchor } from '@providerlist/shared/pricing/links';
+import { offeringAnchor, comparisonPairs, comparisonPath } from '@providerlist/shared/pricing/links';
 import { computed } from 'vue';
 import { RouterLink, useRoute } from 'vue-router';
 import { getModel, getProviderDocument, getProviders, getState } from '../../composables/catalog';
@@ -16,6 +16,12 @@ const route = useRoute();
 const state = getState();
 const modelRef = computed(() => `${String(route.params.developerId)}/${String(route.params.modelSlug)}`);
 const model = computed(() => getModel(modelRef.value));
+const comparisons = computed(() => comparisonPairs(Object.values(state.models)).flatMap(([a, b]) => {
+  if (modelRef.value !== a && modelRef.value !== b) return [];
+  const other = getModel(modelRef.value === a ? b : a);
+  const href = (prefs.lang === 'zh' ? '/zh' : '') + comparisonPath(a, b) + '/';
+  return other ? [{ href, name: other.name }] : [];
+}));
 const fx = computed(() => fxStatus());
 const supply = computed(() => {
   const rows: Array<{ providerId: string; providerName: string; logo?: string; market: string; modelId: string; pricing: readonly PricingGroup[]; anchor: string; status: OfferingStatus | undefined }> = [];
@@ -58,6 +64,11 @@ const supply = computed(() => {
           <a class="pl-button" :href="(prefs.lang === 'zh' ? '/zh' : '') + '/models/' + model.id + '.md'">Markdown</a>
         </div>
         <p v-if="model.family" class="pl-text-sm pl-text-secondary">{{ t('模型系列') }} · {{ model.family }}</p>
+        <nav v-if="comparisons.length" class="pl-row pl-wrap">
+          <a v-for="pair in comparisons" :key="pair.href" class="pl-button" :href="pair.href">
+            {{ prefs.lang === 'zh' ? '对比' : 'Compare with' }} {{ pair.name }} →
+          </a>
+        </nav>
       </header>
 
       <section class="pl-card model-facts-card">

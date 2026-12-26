@@ -1,12 +1,11 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { RouterLink, RouterView, useRoute, useRouter } from 'vue-router';
-import { comparisons, comparisonPath } from '@providerlist/shared/pricing/links';
 import AppIcon from './components/AppIcon.vue';
 import SearchPopup from './components/SearchPopup.vue';
 import SelectPopup from './components/SelectPopup.vue';
 import TableViewportControls from './components/TableViewportControls.vue';
-import { getState, loadCatalog, getModel } from './composables/catalog';
+import { getState, loadCatalog } from './composables/catalog';
 import { formatDateTime, formatUtcTimestamp } from './composables/format';
 import { t } from './i18n';
 import { DISPLAY_CURRENCIES, LANGUAGES, applyTheme, prefs, type ThemeMode } from './composables/prefs';
@@ -24,11 +23,6 @@ const markdownPath = computed(() => {
 const route = useRoute();
 const router = useRouter();
 const state = getState();
-const comparisonLinks = computed(() => comparisons.flatMap(([a,b]) => {
-  const left = getModel(a);
-  const right = getModel(b);
-  return left && right ? [{ path: comparisonPath(a,b), title: left.name + ' vs ' + right.name }] : [];
-}));
 const isNotFound = computed(() => route.name === 'not-found');
 const searchOpen = ref(false);
 const mobileNavOpen = ref(false);
@@ -277,7 +271,6 @@ const currencyOptions = computed(() =>
     <footer v-if="!isNotFound" class="app-footer" :inert="mobileNavOpen">
       <div class="app-footer-inner">
         <nav v-if="route.name !== 'design'" class="pl-row pl-wrap pl-text-sm">
-          <a v-for="pair in comparisonLinks" :key="pair.path" :href="languageBase + pair.path + '/'">{{ pair.title }}</a>
           <a :href="markdownPath">Markdown</a>
           <a :href="languageBase + '/topics/latest/'">{{ prefs.lang === 'zh' ? '最新发布' : 'Latest releases' }}</a>
           <a :href="languageBase + '/topics/cache/'">{{ prefs.lang === 'zh' ? '缓存费用' : 'Cache pricing' }}</a>
