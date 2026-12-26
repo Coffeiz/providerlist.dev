@@ -1,0 +1,9 @@
+{
+  "provider_id": "minimax",
+  "candidate_hash": "sha256:c71bcb92c2e8c634f52bd004b9d0d79a99d737b8fb10f664b48d7a9c4218223f",
+  "decision": "accepted",
+  "decided_at": "2026-12-26T11:21:49Z",
+  "reviewed_by": "Coffeiz",
+  "reason": "聚合采集 PR #54 在该 reviewer 对当前 head 批准后合并；此记录不代表候选字段已写入正式目录。",
+  "reference": "https://github.com/Coffeiz/providerlist.dev/pull/54"
+}
