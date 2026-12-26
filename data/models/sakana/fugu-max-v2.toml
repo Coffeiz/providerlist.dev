@@ -1,6 +1,5 @@
 name = "Fugu Max v2"
 type = "chat"
-open_weights = false
 release_date = "2026-12-15"
 
 [modalities]

@@ -1,6 +1,5 @@
 name = "Ling-3.2-air"
 type = "chat"
-open_weights = true
 
 [modalities]
 input = ["text", "image", "video"]

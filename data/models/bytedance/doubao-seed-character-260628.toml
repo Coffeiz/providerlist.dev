@@ -8,5 +8,5 @@ output = [ "text" ]
 
 [limits]
 context = 131072
-max_input = 98304
+input = 98304
 output = 32768
