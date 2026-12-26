@@ -1,0 +1,9 @@
+{
+  "provider_id": "bailing",
+  "candidate_hash": "sha256:d0e3df76cd1101d5af41f49bf23f180fb6300f6d608adc8d56da697540400709",
+  "decision": "accepted",
+  "decided_at": "2026-12-26T11:28:12Z",
+  "reviewed_by": "Coffeiz",
+  "reason": "聚合采集 PR #56 在该 reviewer 对当前 head 批准后合并；此记录不代表候选字段已写入正式目录。",
+  "reference": "https://github.com/Coffeiz/providerlist.dev/pull/56"
+}
