@@ -437,18 +437,7 @@ function onKeydown(event: KeyboardEvent): void {
   justify-content: center;
   align-items: flex-start;
   padding: calc(12vh + var(--search-visual-viewport-top, 0px)) var(--pl-space-lg) var(--pl-space-lg);
-}
-
-/* Keep the scrim filter off the parent so the dialog can blur the page behind it. */
-.pl-search-overlay::before {
-  content: '';
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background: var(--pl-bg-overlay);
-  -webkit-backdrop-filter: blur(4px);
-  backdrop-filter: blur(4px);
+  background-color: var(--pl-bg-overlay);
 }
 
 .pl-search-dialog {
@@ -560,14 +549,24 @@ function onKeydown(event: KeyboardEvent): void {
 }
 .pl-search-popup-hint { display: flex; flex-wrap: wrap; gap: var(--pl-space-md); padding: var(--pl-space-md) var(--pl-space-lg); border-top: 1px solid var(--pl-border-subtle); color: var(--pl-text-tertiary); font-size: var(--pl-text-xs); }
 
+/* Animating parent opacity would isolate the dialog from its backdrop. */
 .search-popup-enter-active,
-.search-popup-leave-active { transition: opacity var(--pl-duration-fast) var(--pl-ease-standard); }
+.search-popup-leave-active {
+  transition: background-color var(--pl-duration-fast) var(--pl-ease-standard);
+}
 .search-popup-enter-active .pl-search-dialog,
-.search-popup-leave-active .pl-search-dialog { transition: transform var(--pl-duration-fast) var(--pl-ease-standard); }
+.search-popup-leave-active .pl-search-dialog {
+  transition:
+    opacity var(--pl-duration-fast) var(--pl-ease-standard),
+    transform var(--pl-duration-fast) var(--pl-ease-standard);
+}
 .search-popup-enter-from,
-.search-popup-leave-to { opacity: 0; }
+.search-popup-leave-to { background-color: transparent; }
 .search-popup-enter-from .pl-search-dialog,
-.search-popup-leave-to .pl-search-dialog { transform: translateY(-8px) scale(.99); }
+.search-popup-leave-to .pl-search-dialog {
+  opacity: 0;
+  transform: translateY(calc(-1 * var(--pl-space-sm))) scale(.99);
+}
 
 @media (max-width: 768px) {
   .pl-search-overlay { padding: calc(var(--search-visual-viewport-top, 0px) + var(--pl-space-md)) var(--pl-space-md) var(--pl-space-md); }
