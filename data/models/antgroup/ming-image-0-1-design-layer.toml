@@ -1,5 +1,6 @@
 name = "Ming-Image-0.1-Design-Layer"
 type = "image"
+release_date = "2026-10-27"
 
 [modalities]
 input = ["image"]

@@ -1,5 +1,6 @@
 name = "grok-3"
 type = "chat"
+release_date = "2025-02-19"
 
 [modalities]
 input = [ "text", "image" ]

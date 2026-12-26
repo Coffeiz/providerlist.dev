@@ -41,6 +41,10 @@ async function main(): Promise<number> {
 
   if (command === 'validate') {
     const report = await validateData(dataDir);
+    if (report.missingReleaseDates.length) {
+      console.warn(`缺少发布日期（${report.missingReleaseDates.length}/${report.modelCount}，仅提示）`);
+      for (const id of report.missingReleaseDates) console.warn(`  data/models/${id}.toml`);
+    }
     for (const issue of report.issues) {
       if (issue.severity === 'error') {
         console.error(`  ✗ [${issue.code}] ${issue.path}: ${issue.message}`);

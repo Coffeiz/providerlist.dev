@@ -1,5 +1,6 @@
 name = "Hy-Video-1.5"
 type = "video"
+release_date = "2025-11-20"
 
 [modalities]
 input = [ "text", "image" ]

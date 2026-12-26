@@ -1,5 +1,6 @@
 name = "StepAudio 3 ASR"
 type = "transcription"
+release_date = "2026-09-15"
 
 [modalities]
 input = ["audio"]

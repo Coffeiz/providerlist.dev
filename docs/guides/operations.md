@@ -12,6 +12,8 @@ The repository has three separate workflows:
 | Sync | Daily or manual run | Collect data and create candidate PRs |
 | Publish | `main` updates or manual run | Build and deploy |
 
+`pnpm validate:data` lists models missing `release_date` without blocking CI. Use the developer’s published date at the available precision (year, month or day). Leave it unset if unconfirmed.
+
 ## Run Sync
 
 1. Open **Actions → Provider Data Collection → Run workflow**.

@@ -1,5 +1,6 @@
 name = "grok-voice-transcribe-1.0"
 type = "transcription"
+release_date = "2026-04"
 
 [modalities]
 input = [ "audio" ]
