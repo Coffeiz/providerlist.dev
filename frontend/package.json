@@ -1,6 +1,6 @@
 {
   "name": "@providerlist/frontend",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -22,9 +22,9 @@
   },
   "devDependencies": {
     "@types/node": "^22.10.2",
-    "@vitejs/plugin-vue": "^5.2.1",
+    "@vitejs/plugin-vue": "^6.1.2",
     "typescript": "^5.7.2",
-    "vite": "^6.0.7",
+    "vite": "8.4.6",
     "vue-tsc": "^2.2.0"
   }
 }

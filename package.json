@@ -1,6 +1,6 @@
 {
   "name": "providerlist",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "license": "MIT",
   "description": "ProviderList.dev — 面向开发者的 AI Provider 当前供应与能力注册中心",
