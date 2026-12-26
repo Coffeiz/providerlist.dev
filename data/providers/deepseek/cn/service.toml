@@ -65,6 +65,14 @@ path = "/v1/messages"
 kind = "web_search"
 
 [[capabilities.parameters]]
+name = "type"
+type = "string"
+required = false
+default = "text"
+description = "搜索类型，文本搜索默认为 text 。"
+route_mappings = [ "type" ]
+
+[[capabilities.parameters]]
 name = "count"
 type = "integer"
 required = false

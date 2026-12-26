@@ -7,9 +7,9 @@
 | Provider | `moonshotai` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | cn / global |
-| 观察时间（UTC） | 2026-12-23T04:00:42.543Z |
-| 前一候选指纹 | `sha256:02eadd6bc109105672b9f1e8a736f89db8ad9b872f9b122462b026dd9465718d` |
-| 本次候选指纹 | `sha256:02eadd6bc109105672b9f1e8a736f89db8ad9b872f9b122462b026dd9465718d` |
+| 观察时间（UTC） | 2026-12-26T03:49:31.820Z |
+| 前一候选指纹 | `sha256:6079216835fa1a3b52cddf7d25b26ddba5965cc17d95d531aecd4b84b7c32331` |
+| 本次候选指纹 | `sha256:6079216835fa1a3b52cddf7d25b26ddba5965cc17d95d531aecd4b84b7c32331` |
 | 来源快照 | 28 份 |
 
 ## 变更摘要
@@ -243,40 +243,40 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| cn | `moonshotai-model-catalog` · Kimi 中国开放平台模型列表 | https://platform.kimi.com/docs/models.md | 2026-12-23T04:00:36.741Z | 200 | `sha256:eae49f5ad27b4c791e67224aeae752541b655e534c7802064dcc5d098d4f7001` |
-| cn | `moonshotai-api-list-models` · Kimi 中国开放平台列出模型 API 文档 | https://platform.kimi.com/docs/api/list-models.md | 2026-12-23T04:00:36.680Z | 200 | `sha256:b784d972f316481c3fb4baa7664e7133ec4b80faab7924b432b65da87fea7196` |
-| cn | `moonshotai-api-overview` · Kimi 中国开放平台API 概述 | https://platform.kimi.com/docs/api/overview.md | 2026-12-23T04:00:37.110Z | 200 | `sha256:550faf9db8be9b97e6b22accfc484fecdd888edf60f04f8620199c78cc1fcafc` |
-| cn | `moonshotai-chat-api` · Kimi 中国开放平台Chat Completions API | https://platform.kimi.com/docs/api/chat.md | 2026-12-23T04:00:37.250Z | 200 | `sha256:ae523d54f421e8b542fc08b35c8dfdc946da2c7b4e08d89da7d52d70c77899d0` |
-| cn | `moonshotai-responses-api` · Kimi 中国开放平台Responses API | https://platform.kimi.com/docs/api/responses.md | 2026-12-23T04:00:37.685Z | 200 | `sha256:1747b49f447b586dba7e837c48e4e9d0cff0020be7a7c38d9d2117f290bd27ca` |
-| cn | `moonshotai-messages-api` · Kimi 中国开放平台Anthropic Messages API | https://platform.kimi.com/docs/api/messages.md | 2026-12-23T04:00:37.589Z | 200 | `sha256:d904c1055cc45740b27dd7002d441055ab294918756d8c23e53b33fd794650b7` |
-| cn | `moonshotai-chat-pricing` · Kimi 中国开放平台模型推理价格说明 | https://platform.kimi.com/docs/pricing/chat | 2026-12-23T04:00:38.276Z | 200 | `sha256:825c172d36b5ca001d738cc401c57fdfdd0ab159feb4ca2cee9ea6effc4090bf` |
-| cn | `moonshotai-batch-pricing` · Kimi 中国开放平台批量推理定价 | https://platform.kimi.com/docs/pricing/batch | 2026-12-23T04:00:38.364Z | 200 | `sha256:8045f5c64b2fea89602874eb59ac0772da49eede9f8baf9fe243fec7e67dd94e` |
-| cn | `moonshotai-websearch-pricing` · Kimi 中国开放平台联网搜索定价 | https://platform.kimi.com/docs/pricing/websearch | 2026-12-23T04:00:38.917Z | 200 | `sha256:53256deee0a2490db6a3b4c0e6035ce9737a2515d956611b384b932527368bde` |
-| cn | `moonshotai-batch-api` · Kimi 中国开放平台Batch API 指南 | https://platform.kimi.com/docs/guide/use-batch-api.md | 2026-12-23T04:00:38.725Z | 200 | `sha256:d8229414445834e6d3aa1fb6fc334253ab2aed0416d2fa1ff0e24431d528a410` |
-| cn | `moonshotai-websearch-api` · Kimi 中国开放平台联网搜索 API | https://platform.kimi.com/docs/api/tools-search.md | 2026-12-23T04:00:39.274Z | 200 | `sha256:0fe6317eb5dea419fc0a05e560af97f5dac535fa85d62831cd94c50a50476646` |
-| cn | `moonshotai-webfetch-api` · Kimi 中国开放平台网页抓取 API | https://platform.kimi.com/docs/api/tools-fetch.md | 2026-12-23T04:00:39.237Z | 200 | `sha256:73696d61151c952fe8dcf6f0fb0e0338cfb5e23b1e7dd7fc2d7a2f03bf774f54` |
-| cn | `moonshotai-file-upload-api` · Kimi 中国开放平台文件上传 API | https://platform.kimi.com/docs/api/files-upload.md | 2026-12-23T04:00:39.683Z | 200 | `sha256:c34afa48c5508fae4e6f6777c605076f0bd4f9aab86888944b87c7fb0feed4fa` |
-| cn | `moonshotai-batch-create-api` · Kimi 中国开放平台创建批处理任务 API | https://platform.kimi.com/docs/api/batch-create.md | 2026-12-23T04:00:39.629Z | 200 | `sha256:b281d03413f18eaa9d422a8a79f038747cab77622d9d9ce19851bc37cd8fe121` |
-| global | `moonshotai-global-model-catalog` · Kimi 国际开放平台模型列表 | https://platform.kimi.ai/docs/models.md | 2026-12-23T04:00:40.128Z | 200 | `sha256:a0839ee7af045b2d8b712528dcc3bcdf9efbbb0ee1b336d973370132a6308e00` |
-| global | `moonshotai-global-api-list-models` · Kimi 国际开放平台列出模型 API 文档 | https://platform.kimi.ai/docs/api/list-models.md | 2026-12-23T04:00:40.615Z | 200 | `sha256:7957c800f1f2c9b24c7985f56e3452165cd9d325d069ceb1c740c82d577a31fb` |
-| global | `moonshotai-global-api-overview` · Kimi 国际开放平台API 概述 | https://platform.kimi.ai/docs/api/overview.md | 2026-12-23T04:00:40.916Z | 200 | `sha256:9b947ffbad5e1f042c35066e7acac12db74de49aef566acd5d2fc67d2f52fdf2` |
-| global | `moonshotai-global-chat-api` · Kimi 国际开放平台Chat Completions API | https://platform.kimi.ai/docs/api/chat.md | 2026-12-23T04:00:40.887Z | 200 | `sha256:b8a3556a32c3c4d8339576f6fb4b533ecc2e024905f0c5ea1842abebadcc1416` |
-| global | `moonshotai-global-responses-api` · Kimi 国际开放平台Responses API | https://platform.kimi.ai/docs/api/responses.md | 2026-12-23T04:00:41.211Z | 200 | `sha256:a75bbc04fc3d042a03be9f929271428dc2e09afd9283251b8db22d41587e05db` |
-| global | `moonshotai-global-messages-api` · Kimi 国际开放平台Anthropic Messages API | https://platform.kimi.ai/docs/api/messages.md | 2026-12-23T04:00:41.186Z | 200 | `sha256:e6ff88fb3ac0c13f549a4d20f07fb83d0047cd2a59d6612eda996533585949e8` |
-| global | `moonshotai-global-chat-pricing` · Kimi 国际开放平台模型推理价格说明 | https://platform.kimi.ai/docs/pricing/chat | 2026-12-23T04:00:41.694Z | 200 | `sha256:c8314a8b4a12c6e34885ba92e33136703bd4121d8e8db8fa59ea23331e97ef57` |
-| global | `moonshotai-global-batch-pricing` · Kimi 国际开放平台批量推理定价 | https://platform.kimi.ai/docs/pricing/batch | 2026-12-23T04:00:41.587Z | 200 | `sha256:f9e90c4820668b7431eeaa230ad2a4a62d7db5617bb437e6f7330fc592a02987` |
-| global | `moonshotai-global-websearch-pricing` · Kimi 国际开放平台联网搜索定价 | https://platform.kimi.ai/docs/pricing/websearch | 2026-12-23T04:00:41.961Z | 200 | `sha256:20e580b74533036902108167b8926cc218678ddf02b2902af6465456f7cdea8a` |
-| global | `moonshotai-global-batch-api` · Kimi 国际开放平台Batch API 指南 | https://platform.kimi.ai/docs/guide/use-batch-api.md | 2026-12-23T04:00:41.970Z | 200 | `sha256:f7fb216c044db5e24d39a5467d155f56d1bfc2f0a281ce5485333206a4d81bd5` |
-| global | `moonshotai-global-websearch-api` · Kimi 国际开放平台联网搜索 API | https://platform.kimi.ai/docs/api/tools-search.md | 2026-12-23T04:00:42.209Z | 200 | `sha256:bab95abaa3506c6a5d5240ec77f540a318c39e10a79e1dc8b2b0719c53dec715` |
-| global | `moonshotai-global-webfetch-api` · Kimi 国际开放平台网页抓取 API | https://platform.kimi.ai/docs/api/tools-fetch.md | 2026-12-23T04:00:42.250Z | 200 | `sha256:a7fe8173192253f856450be3df3bd6bf6f07a590271278178b03e24be250baa4` |
-| global | `moonshotai-global-file-upload-api` · Kimi 国际开放平台文件上传 API | https://platform.kimi.ai/docs/api/files-upload.md | 2026-12-23T04:00:42.543Z | 200 | `sha256:f49ab6c024ff15a03d59939a72ddfbedc6534c66efabae1675fa5d4592673685` |
-| global | `moonshotai-global-batch-create-api` · Kimi 国际开放平台创建批处理任务 API | https://platform.kimi.ai/docs/api/batch-create.md | 2026-12-23T04:00:42.523Z | 200 | `sha256:61e8bea2ecd049673bc2ea969bb9e79b969031977ee436e22c6b18a2d4fc75d4` |
+| cn | `moonshotai-model-catalog` · Kimi 中国开放平台模型列表 | https://platform.kimi.com/docs/models.md | 2026-12-26T03:49:24.144Z | 200 | `sha256:eae49f5ad27b4c791e67224aeae752541b655e534c7802064dcc5d098d4f7001` |
+| cn | `moonshotai-api-list-models` · Kimi 中国开放平台列出模型 API 文档 | https://platform.kimi.com/docs/api/list-models.md | 2026-12-26T03:49:25.168Z | 200 | `sha256:63fadc46049e9aecff4edf186d142b71fcaeb3daa53b1dbbb0d6a77a22a00e30` |
+| cn | `moonshotai-api-overview` · Kimi 中国开放平台API 概述 | https://platform.kimi.com/docs/api/overview.md | 2026-12-26T03:49:25.560Z | 200 | `sha256:550faf9db8be9b97e6b22accfc484fecdd888edf60f04f8620199c78cc1fcafc` |
+| cn | `moonshotai-chat-api` · Kimi 中国开放平台Chat Completions API | https://platform.kimi.com/docs/api/chat.md | 2026-12-26T03:49:25.799Z | 200 | `sha256:ae523d54f421e8b542fc08b35c8dfdc946da2c7b4e08d89da7d52d70c77899d0` |
+| cn | `moonshotai-responses-api` · Kimi 中国开放平台Responses API | https://platform.kimi.com/docs/api/responses.md | 2026-12-26T03:49:26.243Z | 200 | `sha256:1747b49f447b586dba7e837c48e4e9d0cff0020be7a7c38d9d2117f290bd27ca` |
+| cn | `moonshotai-messages-api` · Kimi 中国开放平台Anthropic Messages API | https://platform.kimi.com/docs/api/messages.md | 2026-12-26T03:49:26.198Z | 200 | `sha256:d904c1055cc45740b27dd7002d441055ab294918756d8c23e53b33fd794650b7` |
+| cn | `moonshotai-chat-pricing` · Kimi 中国开放平台模型推理价格说明 | https://platform.kimi.com/docs/pricing/chat | 2026-12-26T03:49:26.966Z | 200 | `sha256:33b5e0a7b94ee32ff20b703b115ff1ccbea7872e8e760571fea625eb0d1fa1dd` |
+| cn | `moonshotai-batch-pricing` · Kimi 中国开放平台批量推理定价 | https://platform.kimi.com/docs/pricing/batch | 2026-12-26T03:49:26.993Z | 200 | `sha256:88040c56497a019d6deecaebe71b4f81f8d8a2937b98fd336ef766238890a566` |
+| cn | `moonshotai-websearch-pricing` · Kimi 中国开放平台联网搜索定价 | https://platform.kimi.com/docs/pricing/websearch | 2026-12-26T03:49:27.537Z | 200 | `sha256:deb39cffc699f5c27a1525ef59ed23c84e7d4bfc6faca351a12512c7a3d85a94` |
+| cn | `moonshotai-batch-api` · Kimi 中国开放平台Batch API 指南 | https://platform.kimi.com/docs/guide/use-batch-api.md | 2026-12-26T03:49:27.372Z | 200 | `sha256:d8229414445834e6d3aa1fb6fc334253ab2aed0416d2fa1ff0e24431d528a410` |
+| cn | `moonshotai-websearch-api` · Kimi 中国开放平台联网搜索 API | https://platform.kimi.com/docs/api/tools-search.md | 2026-12-26T03:49:27.915Z | 200 | `sha256:0fe6317eb5dea419fc0a05e560af97f5dac535fa85d62831cd94c50a50476646` |
+| cn | `moonshotai-webfetch-api` · Kimi 中国开放平台网页抓取 API | https://platform.kimi.com/docs/api/tools-fetch.md | 2026-12-26T03:49:27.927Z | 200 | `sha256:73696d61151c952fe8dcf6f0fb0e0338cfb5e23b1e7dd7fc2d7a2f03bf774f54` |
+| cn | `moonshotai-file-upload-api` · Kimi 中国开放平台文件上传 API | https://platform.kimi.com/docs/api/files-upload.md | 2026-12-26T03:49:28.382Z | 200 | `sha256:c34afa48c5508fae4e6f6777c605076f0bd4f9aab86888944b87c7fb0feed4fa` |
+| cn | `moonshotai-batch-create-api` · Kimi 中国开放平台创建批处理任务 API | https://platform.kimi.com/docs/api/batch-create.md | 2026-12-26T03:49:28.305Z | 200 | `sha256:b281d03413f18eaa9d422a8a79f038747cab77622d9d9ce19851bc37cd8fe121` |
+| global | `moonshotai-global-model-catalog` · Kimi 国际开放平台模型列表 | https://platform.kimi.ai/docs/models.md | 2026-12-26T03:49:28.838Z | 200 | `sha256:a0839ee7af045b2d8b712528dcc3bcdf9efbbb0ee1b336d973370132a6308e00` |
+| global | `moonshotai-global-api-list-models` · Kimi 国际开放平台列出模型 API 文档 | https://platform.kimi.ai/docs/api/list-models.md | 2026-12-26T03:49:28.845Z | 200 | `sha256:721e1395fa156a3f185bcf84c0d36268b591a89291780d1874626f4c1fbfd349` |
+| global | `moonshotai-global-api-overview` · Kimi 国际开放平台API 概述 | https://platform.kimi.ai/docs/api/overview.md | 2026-12-26T03:49:29.137Z | 200 | `sha256:9b947ffbad5e1f042c35066e7acac12db74de49aef566acd5d2fc67d2f52fdf2` |
+| global | `moonshotai-global-chat-api` · Kimi 国际开放平台Chat Completions API | https://platform.kimi.ai/docs/api/chat.md | 2026-12-26T03:49:29.398Z | 200 | `sha256:b8a3556a32c3c4d8339576f6fb4b533ecc2e024905f0c5ea1842abebadcc1416` |
+| global | `moonshotai-global-responses-api` · Kimi 国际开放平台Responses API | https://platform.kimi.ai/docs/api/responses.md | 2026-12-26T03:49:29.930Z | 200 | `sha256:a75bbc04fc3d042a03be9f929271428dc2e09afd9283251b8db22d41587e05db` |
+| global | `moonshotai-global-messages-api` · Kimi 国际开放平台Anthropic Messages API | https://platform.kimi.ai/docs/api/messages.md | 2026-12-26T03:49:29.735Z | 200 | `sha256:e6ff88fb3ac0c13f549a4d20f07fb83d0047cd2a59d6612eda996533585949e8` |
+| global | `moonshotai-global-chat-pricing` · Kimi 国际开放平台模型推理价格说明 | https://platform.kimi.ai/docs/pricing/chat | 2026-12-26T03:49:30.685Z | 200 | `sha256:80c89539c629a6fd5a4de04c41ffd2e2ed868c6928a2df3e2f2d3a72e6788be4` |
+| global | `moonshotai-global-batch-pricing` · Kimi 国际开放平台批量推理定价 | https://platform.kimi.ai/docs/pricing/batch | 2026-12-26T03:49:30.472Z | 200 | `sha256:2538ae11c3d232274853a22463a00bd25171116c5d6cf19cd0513bf72ef559e9` |
+| global | `moonshotai-global-websearch-pricing` · Kimi 国际开放平台联网搜索定价 | https://platform.kimi.ai/docs/pricing/websearch | 2026-12-26T03:49:31.218Z | 200 | `sha256:c94b9aa73caffb9113a79341428ee3637ba88a41f6bc244139273477e8f9759e` |
+| global | `moonshotai-global-batch-api` · Kimi 国际开放平台Batch API 指南 | https://platform.kimi.ai/docs/guide/use-batch-api.md | 2026-12-26T03:49:30.989Z | 200 | `sha256:f7fb216c044db5e24d39a5467d155f56d1bfc2f0a281ce5485333206a4d81bd5` |
+| global | `moonshotai-global-websearch-api` · Kimi 国际开放平台联网搜索 API | https://platform.kimi.ai/docs/api/tools-search.md | 2026-12-26T03:49:31.514Z | 200 | `sha256:bab95abaa3506c6a5d5240ec77f540a318c39e10a79e1dc8b2b0719c53dec715` |
+| global | `moonshotai-global-webfetch-api` · Kimi 国际开放平台网页抓取 API | https://platform.kimi.ai/docs/api/tools-fetch.md | 2026-12-26T03:49:31.507Z | 200 | `sha256:a7fe8173192253f856450be3df3bd6bf6f07a590271278178b03e24be250baa4` |
+| global | `moonshotai-global-file-upload-api` · Kimi 国际开放平台文件上传 API | https://platform.kimi.ai/docs/api/files-upload.md | 2026-12-26T03:49:31.814Z | 200 | `sha256:f49ab6c024ff15a03d59939a72ddfbedc6534c66efabae1675fa5d4592673685` |
+| global | `moonshotai-global-batch-create-api` · Kimi 国际开放平台创建批处理任务 API | https://platform.kimi.ai/docs/api/batch-create.md | 2026-12-26T03:49:31.820Z | 200 | `sha256:61e8bea2ecd049673bc2ea969bb9e79b969031977ee436e22c6b18a2d4fc75d4` |
 
 ## moonshotai 专属证据与核对说明
 
 ### Kimi 官方资料 IR 观察候选
 
-- IR 指纹：`sha256:02eadd6bc109105672b9f1e8a736f89db8ad9b872f9b122462b026dd9465718d`
+- IR 指纹：`sha256:6079216835fa1a3b52cddf7d25b26ddba5965cc17d95d531aecd4b84b7c32331`
 - 来源快照：28 份
 - 中国目录 ID：21 个
 - 国际目录 ID：21 个
