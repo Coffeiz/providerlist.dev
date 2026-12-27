@@ -11,7 +11,7 @@
 | Provider | `minimax` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | cn / global |
-| 观察时间（UTC） | 2026-12-26T11:18:14.742Z |
+| 观察时间（UTC） | 2026-12-27T03:25:14.040Z |
 | 前一候选指纹 | `sha256:c71bcb92c2e8c634f52bd004b9d0d79a99d737b8fb10f664b48d7a9c4218223f` |
 | 本次候选指纹 | `sha256:c71bcb92c2e8c634f52bd004b9d0d79a99d737b8fb10f664b48d7a9c4218223f` |
 | 来源快照 | 28 份 |
@@ -242,7 +242,7 @@
 | cn | `minimax-cn-responses-api` · MiniMax 中国站 Responses API 接口规格 | https://platform.minimax.cn/docs/api-reference/responses-create.md | 2026-12-26T11:18:11.672Z | 200 | `sha256:f060b482b1e5ab64e95df8d053f39922a8f0c1249589117e756bdd7b9fcc59fe` |
 | cn | `minimax-cn-file-upload-api` · MiniMax 中国站文件管理与上传接口规格 | https://platform.minimax.cn/docs/api-reference/file-management-upload.md | 2026-12-26T11:18:11.251Z | 200 | `sha256:01aa8c3c1c7ab7789fc40cacfb8591957abff667dbd3e21d1c80e3c561981e15` |
 | cn | `minimax-cn-mcp-guide` · MiniMax 中国站 M Plan MCP 指南 | https://platform.minimax.cn/docs/guides/token-plan-mcp-guide.md | 2026-12-26T11:18:12.622Z | 200 | `sha256:25976051458dbc108657bedd9e5cbc035172ef9f0828c183b432b02d45b20f50` |
-| cn | `minimax-cn-m-plan-page` · MiniMax 中国站 M Plan 档位与价格 | https://www.minimax.cn/m-plan | 2026-12-26T11:18:13.037Z | 200 | `sha256:1bc9f0036373fd5fe12ad330a797c4a381f1123b40511d4cc8f58f5ed56bcfd4` |
+| cn | `minimax-cn-m-plan-page` · MiniMax 中国站 M Plan 档位与价格 | https://www.minimax.cn/m-plan | 2026-12-27T03:25:12.231Z | 200 | `sha256:e906363f4e14eb5c48f414b3190d351f813549a25f10319dfe1a8c876f2a12e4` |
 | cn | `minimax-cn-m-plan-intro` · MiniMax 中国站 M Plan 档位使用参考原文 | https://platform.minimax.cn/docs/m-plan/intro.md | 2026-12-26T11:18:13.566Z | 200 | `sha256:bd25accc3180a1e146c12b1a5cfb71c9dd76fc852076604220a8d143537c1bd9` |
 | global | `minimax-global-model-catalog` · MiniMax 国际站模型列表 | https://platform.minimax.io/docs/faq/models.md | 2026-12-26T11:18:13.446Z | 200 | `sha256:33cdbdc991e16169aaa92c93f475d8492d7a2a09eaa6d539a0de1542ab1794f6` |
 | global | `minimax-global-video-guide` · MiniMax International General Video Model Guide | https://platform.minimax.io/docs/guides/video-generation.md | 2026-12-26T11:18:13.704Z | 200 | `sha256:dd0b55af98f285b85d1cfac7aca151412e4281e397764f98fca9f4fbb6dcdac8` |
@@ -255,7 +255,7 @@
 | global | `minimax-global-anthropic-api` · MiniMax 国际站 Anthropic API compatibility and reasoning parameters | https://platform.minimax.io/docs/api-reference/text-anthropic-api.md | 2026-12-26T11:18:14.112Z | 200 | `sha256:2b8b18f1e71494870c782470e3f1fea6e8b371bff767eba44ffb883ec08ce8f4` |
 | global | `minimax-global-responses-api` · MiniMax International Responses API specification | https://platform.minimax.io/docs/api-reference/responses-create.md | 2026-12-26T11:18:14.316Z | 200 | `sha256:ba4b78508963826c5902deacb1f76b9495767c8c137df32420f7fff183dbb4a9` |
 | global | `minimax-global-function-call-api` · MiniMax International M3 tool calling and interleaved thinking guide | https://platform.minimax.io/docs/guides/text-generation.md | 2026-12-26T11:18:14.333Z | 200 | `sha256:d2d8a3917f271f5c1422da070b41bec3ff1963c6c22ac7301b7e5e9959929091` |
-| global | `minimax-global-m-plan-page` · MiniMax Global M Plan tiers and pricing | https://www.minimax.io/m-plan | 2026-12-26T11:18:14.742Z | 200 | `sha256:4ef856ce6e693c35266b3db5dd6095c79f4acff4180dad6d289811f96af71d65` |
+| global | `minimax-global-m-plan-page` · MiniMax Global M Plan tiers and pricing | https://www.minimax.io/m-plan | 2026-12-27T03:25:14.040Z | 200 | `sha256:962407c8f58a1c8f23599a924afdc72868be35fc4e0973a41ac0d23a7f86b332` |
 | global | `minimax-global-m-plan-intro` · MiniMax International M Plan tier usage guide wording | https://platform.minimax.io/docs/m-plan/intro.md | 2026-12-26T11:18:14.460Z | 200 | `sha256:8a6b4e36d05a02d0cb70cee4b4fa6c1ab803504cfa814656caf1958a061cc08d` |
 
 ## minimax 专属证据与核对说明

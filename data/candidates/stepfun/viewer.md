@@ -8,7 +8,7 @@
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | cn / global |
 | 观察时间（UTC） | 2026-12-26T11:18:27.177Z |
-| 前一候选指纹 | `sha256:e69381516090dea83708633ac38866f2563ac3f9199ef0f6982fbbdb72b5bf2d` |
+| 前一候选指纹 | `sha256:24fe25670f86e567d9c1d2a4aa3780a423e1ca7e561880bc6c99d3f0c0c24af2` |
 | 本次候选指纹 | `sha256:24fe25670f86e567d9c1d2a4aa3780a423e1ca7e561880bc6c99d3f0c0c24af2` |
 | 来源快照 | 50 份 |
 
@@ -16,18 +16,9 @@
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 4 项，更新 2 项，缺席待核实 0 项。
+变更统计：新增 4 项，更新 0 项，缺席待核实 0 项。
 
 ## 字段变化
-
-### 文档观察
-
-#### 来源 / stepfun-global-asr-sse-api
-
-| 字段 | 变化 | 原值 | 新值 |
-|---|---|---|---|
-| capability mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：Whether to disable VAD (voice activity detection) segmentation. Default `false`. When `true`, audio is segmented by fixed duration; when `false` or omitted, segmentation follows speech pauses. |
-| excerpt | 更新 | 差异片段（删除；相同内容已省略）："enable_itn": true<br>"delta": "recognized "<br>}<br>``` | 差异片段（新增；相同内容已省略）：* `disable_vad` `bool` ***optional***\<br>Whether to disable VAD (voice activity detection) segmentation. Default `false`. When `true`, audio is segmented by fixed duration; when `false` or omitted, segmentation follows speech pauses.<br>"enable_itn": true,<br>"disable_vad": true |
 
 ### 市场 / cn
 
