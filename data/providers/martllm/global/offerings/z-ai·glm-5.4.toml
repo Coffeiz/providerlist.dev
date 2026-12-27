@@ -1,0 +1,25 @@
+id = "z-ai/glm-5.4"
+model_ref = "zhipu/glm-5-4"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.0546"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.1716"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.01014"

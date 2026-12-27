@@ -1,0 +1,27 @@
+id = "openai/gpt-6.3-astra"
+model_ref = "openai/gpt-6-3-astra"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.105991"
+list_value = "8"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "5.529953"
+list_value = "40"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.055299"
