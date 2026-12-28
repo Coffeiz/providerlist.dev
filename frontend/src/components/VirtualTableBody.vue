@@ -7,7 +7,7 @@ const props = withDefaults(defineProps<{
   itemKey: (item: T) => string | number;
   rowId?: (item: T) => string | undefined;
   estimate?: number;
-}>(), { estimate: 120, rowId: undefined });
+}>(), { estimate: 72, rowId: undefined });
 const { root, rows, paddingTop, paddingBottom, measure, enabled } = useWindowRows({
   count: () => props.items.length,
   key: (index) => props.items[index] === undefined ? index : props.itemKey(props.items[index]!),
