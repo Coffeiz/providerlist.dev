@@ -408,7 +408,15 @@ const officialBadge = computed(() => describeOfficial(doc.value?.provider.offici
 .provider-detail-scope .endpoint-actions { gap: var(--pl-space-sm); flex-shrink: 0; }
 .provider-detail-scope .detail-offerings-toolbar { min-width: 0; }
 .provider-detail-scope .detail-section-heading { min-width: 0; }
-.provider-detail-scope .detail-filters { gap: var(--pl-space-md); }
+.provider-detail-scope .detail-filters {
+  align-items: flex-end;
+  gap: var(--pl-space-md);
+}
+.provider-detail-scope .detail-filter-search {
+  flex: 1 1 260px;
+  min-width: min(240px, 100%);
+  max-width: 360px;
+}
 .provider-detail-scope .detail-filter-field { min-width: 180px; }
 .provider-detail-scope .detail-state-toggle {
   gap: var(--pl-space-sm);
@@ -697,6 +705,11 @@ const officialBadge = computed(() => describeOfficial(doc.value?.provider.offici
 .provider-detail-scope .detail-filters {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.provider-detail-scope .detail-filter-search {
+  grid-column: 1 / -1;
+  min-width: 0;
+  max-width: none;
 }
 .provider-detail-scope .detail-filter-field { min-width: 0; }
 .provider-detail-scope .detail-filter-field .pl-select { width: 100%; }
