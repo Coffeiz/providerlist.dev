@@ -253,6 +253,8 @@ const EN: Readonly<Record<string, string>> = {
   '搜索 Provider、模型 ID、别名或能力…':
     'Search providers, model IDs, aliases or capabilities…',
   '搜索模型名称、ID 或服务商…': 'Search model names, IDs or providers…',
+  '搜索模型 ID 或名称…': 'Search model ID or name…',
+  '搜索当前服务商模型': 'Search models in this provider',
   '没有找到匹配的模型。': 'No matching models found.',
   '更多模型类型': 'More model types',
   '搜索名称、模型 ID、协议…': 'Search names, model IDs, protocols…',

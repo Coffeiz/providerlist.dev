@@ -200,14 +200,14 @@ html[data-theme='light'] {
   --pl-control-bg-hover: rgb(255 255 255 / 92%);
   --pl-control-border: var(--pl-glass-border);
   --pl-control-ring: rgb(25 26 28 / 12%);
-  --pl-control-focus-shadow: 0 0 0 3px var(--pl-control-ring);
+  --pl-control-focus-shadow: none;
 
   /* 阴影 */
   --pl-shadow-xs: 0 1px 2px rgb(24 24 29 / 4%);
   --pl-shadow-sm: 0 2px 8px rgb(24 24 29 / 4%);
   --pl-shadow-md: 0 8px 35px rgb(24 24 29 / 5%);
   --pl-shadow-lg: 0 12px 30px rgb(24 24 29 / 8%);
-  --pl-shadow-focus: 0 0 0 3px var(--pl-control-ring);
+  --pl-shadow-focus: none;
 
   /* 图表 */
   --pl-chart-grid-line: var(--pl-surface-hard);

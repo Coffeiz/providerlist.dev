@@ -4,6 +4,7 @@ import { KNOWN_MODEL_TYPES } from '@providerlist/schema/model-types';
 import { offeringAnchor } from '@providerlist/shared/pricing/links';
 import { isTokenUnit } from '@providerlist/shared/pricing';
 import CopyButton from '../../../components/CopyButton.vue';
+import FilterSearchInput from '../../../components/FilterSearchInput.vue';
 import InputModalityList from '../../../components/InputModalityList.vue';
 import PriceEntryList from '../../../components/PriceEntryList.vue';
 import SortableTableHeader from '../../../components/SortableTableHeader.vue';
@@ -49,6 +50,7 @@ function pricingFor(offering: Offering): PricingGroup[] {
 }
 
 const showOtherStatuses = ref(false);
+const search = ref('');
 const typeFilter = ref<string>('all');
 const inputFilter = ref<string>('all');
 function modelFor(offering: Offering) { return getModel(offering.model_ref); }
@@ -79,6 +81,7 @@ function inputModalityLabel(value: string): string {
 watch(
   () => activeServiceId.value,
   () => {
+    search.value = '';
     typeFilter.value = 'all';
     inputFilter.value = 'all';
   },
@@ -90,12 +93,23 @@ const visibleOfferings = computed<Offering[]>(() => {
     const target = offerings.find((offering) => offeringAnchorId(offering.id) === props.focusedOfferingAnchor || offeringAnchor(offering.id) === props.focusedOfferingAnchor);
     if (target) return [target];
   }
+  const terms = search.value.trim().toLocaleLowerCase().split(/\s+/).filter(Boolean);
   return offerings.filter((offering) => {
     if (!showOtherStatuses.value && !isCurrentSupply(offering.status)) return false;
     if (typeFilter.value !== 'all' && modelTypeFor(offering) !== typeFilter.value) return false;
     if (inputFilter.value !== 'all') {
       const inputs = modelFor(offering)?.modalities?.input ?? [];
       if (!inputs.some((value) => inputModalityKey(value) === inputFilter.value)) return false;
+    }
+    if (terms.length > 0) {
+      const model = modelFor(offering);
+      const searchableText = [
+        offering.id,
+        offering.model_ref ?? '',
+        model?.name ?? '',
+        model?.developer_name ?? '',
+      ].join(' ').toLocaleLowerCase();
+      if (!terms.every((term) => searchableText.includes(term))) return false;
     }
     return true;
   });
@@ -559,6 +573,13 @@ function statusFor(offering: Offering) {
         </div>
 
         <div class="pl-row pl-wrap detail-filters">
+          <div class="detail-filter-search">
+            <FilterSearchInput
+              v-model="search"
+              :placeholder="t('搜索模型 ID 或名称…')"
+              :label="t('搜索当前服务商模型')"
+            />
+          </div>
           <div class="detail-filter-field">
             <label class="pl-label" for="detail-type">{{ t('模型类型') }}</label>
             <SelectPopup

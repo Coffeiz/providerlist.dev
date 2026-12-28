@@ -260,7 +260,6 @@ const filteredRows = computed(() => {
   gap: var(--pl-space-sm);
   min-width: 0;
 }
-.type-index-scope .model-browse-controls > .filter-search-input { top: -1px; }
 @media (max-width: 768px) {
   .type-index-scope .model-browse-controls {
     align-items: stretch;
