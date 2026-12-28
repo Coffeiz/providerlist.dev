@@ -9,6 +9,7 @@ import PriceEntryList from '../../../components/PriceEntryList.vue';
 import SortableTableHeader from '../../../components/SortableTableHeader.vue';
 import SelectPopup from '../../../components/SelectPopup.vue';
 import StatusBadge from '../../../components/StatusBadge.vue';
+import VirtualTableBody from '../../../components/VirtualTableBody.vue';
 import { amountPerMillionTokens, groupPriceEntriesByTier, otherPricePresentation, priceTierLabel, videoResolutionCondition, videoResolutionOrder } from '../../../composables/pricing-display';
 import {
   describeCondition,
@@ -399,16 +400,30 @@ function priceEntriesFor(offering: Offering, group: 'input' | 'output' | 'other'
   return entries;
 }
 
-function outputPriceTierGroupsFor(offering: Offering) {
-  return priceTierGroupsFor(offering, 'output');
+type PriceTierGroupView = ReturnType<typeof priceTierGroupsFor>;
+
+interface OfferingPriceView {
+  readonly input: PriceTierGroupView;
+  readonly output: PriceTierGroupView;
+  readonly other: PriceTierGroupView;
 }
 
-function inputPriceTierGroupsFor(offering: Offering) {
-  return priceTierGroupsFor(offering, 'input');
-}
+const EMPTY_PRICE_VIEW: OfferingPriceView = { input: [], output: [], other: [] };
 
-function otherPriceTierGroupsFor(offering: Offering) {
-  return priceTierGroupsFor(offering, 'other');
+const offeringPriceViews = computed(() => {
+  const views = new Map<string, OfferingPriceView>();
+  for (const offering of visibleOfferings.value) {
+    views.set(offering.id, {
+      input: priceTierGroupsFor(offering, 'input'),
+      output: priceTierGroupsFor(offering, 'output'),
+      other: priceTierGroupsFor(offering, 'other'),
+    });
+  }
+  return views;
+});
+
+function priceViewFor(offering: Offering): OfferingPriceView {
+  return offeringPriceViews.value.get(offering.id) ?? EMPTY_PRICE_VIEW;
 }
 
 function priceTierGroupsFor(offering: Offering, group: 'input' | 'output' | 'other') {
@@ -606,8 +621,12 @@ function statusFor(offering: Offering) {
                     <SortableTableHeader :label="t('状态')" sort-key="status" :active-sort-key="activeSortKey" :direction="direction" class="detail-status-cell" @activate="toggleSort" />
                   </tr>
                 </thead>
-                <tbody>
-                  <tr v-for="offering in group.offerings" :id="offeringAnchorId(offering.id)" :key="offering.id">
+                <VirtualTableBody
+                  :items="group.offerings"
+                  :item-key="(offering) => offering.id"
+                  :row-id="(offering) => offeringAnchorId(offering.id)"
+                >
+                  <template #default="{ item: offering }">
                     <td>
                       <div class="detail-model-id-row">
                         <code class="pl-mono detail-model-id">{{ offering.id }}</code>
@@ -653,7 +672,7 @@ function statusFor(offering: Offering) {
                     </td>
                     <td v-if="group.hasInputPricing || group.type === 'video'" :data-label="t('输入价')" class="detail-price-cell">
                       <div
-                        v-for="tierGroup in inputPriceTierGroupsFor(offering)"
+                        v-for="tierGroup in priceViewFor(offering).input"
                         :key="tierGroup.id"
                         class="pl-price-tier-group"
                       >
@@ -673,13 +692,13 @@ function statusFor(offering: Offering) {
                         </div>
                       </div>
                       <span
-                        v-if="inputPriceTierGroupsFor(offering).length === 0"
+                        v-if="priceViewFor(offering).input.length === 0"
                         class="pl-text-xs pl-text-tertiary"
                       >{{ t('未知') }}</span>
                     </td>
                     <td v-if="group.hasOutputPricing || group.type === 'video'" :data-label="t('输出价')" class="detail-price-cell">
                       <div
-                        v-for="tierGroup in outputPriceTierGroupsFor(offering)"
+                        v-for="tierGroup in priceViewFor(offering).output"
                         :key="tierGroup.id"
                         class="pl-price-tier-group"
                       >
@@ -696,13 +715,13 @@ function statusFor(offering: Offering) {
                         </div>
                       </div>
                       <span
-                        v-if="outputPriceTierGroupsFor(offering).length === 0"
+                        v-if="priceViewFor(offering).output.length === 0"
                         class="pl-text-xs pl-text-tertiary"
                       >{{ t('未知') }}</span>
                     </td>
                     <td v-if="group.hasOtherPricing || (!group.hasInputPricing && !group.hasOutputPricing)" :data-label="t('其他价格')" class="detail-price-cell">
                       <div
-                        v-for="tierGroup in otherPriceTierGroupsFor(offering)"
+                        v-for="tierGroup in priceViewFor(offering).other"
                         :key="tierGroup.id"
                         class="pl-price-tier-group"
                       >
@@ -726,7 +745,7 @@ function statusFor(offering: Offering) {
                         </div>
                       </div>
                       <span
-                        v-if="priceEntriesFor(offering, 'other').length === 0"
+                        v-if="priceViewFor(offering).other.length === 0"
                         class="pl-text-xs pl-text-tertiary"
                       >{{ t('未取得可信价格') }}</span>
                     </td>
@@ -737,8 +756,8 @@ function statusFor(offering: Offering) {
                         :detail="statusFor(offering).detail"
                       />
                     </td>
-                  </tr>
-                </tbody>
+                  </template>
+                </VirtualTableBody>
               </table>
             </div>
           </div>
