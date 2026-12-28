@@ -6,6 +6,7 @@ account_requirements = [ "Prepaid credit account; a failed request is not billed
 overview = "https://martllm.com/docs"
 pricing = "https://martllm.com/llm-api-pricing"
 api = "https://api.martllm.com/v1/models"
+ai_sdk = "https://martllm.com/docs/ai-sdk"
 
 [[endpoints]]
 id = "martllm-openai-compatible"
@@ -18,4 +19,191 @@ protocol = "openai-chat-completions"
 method = "POST"
 path = "/chat/completions"
 callability = "documented_only"
-documentation = "https://martllm.com/docs"
+documentation = "https://martllm.com/docs/openai-sdk"
+
+[[endpoints.routes]]
+protocol = "responses"
+method = "POST"
+path = "/responses"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/responses"
+
+[[endpoints.routes]]
+protocol = "openai-images"
+method = "POST"
+path = "/images/generations"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "openai-images"
+method = "POST"
+path = "/images/edits"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "openai-images"
+method = "GET"
+path = "/images/generations/{job_id}"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "video-generation"
+method = "POST"
+path = "/video/generations"
+callability = "documented_only"
+task_id_pointer = "/id"
+status_path_template = "/video/generations/{job_id}"
+cancel_path_template = "/video/generations/{job_id}"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "video-generation"
+method = "GET"
+path = "/video/generations/{job_id}"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "video-generation"
+method = "DELETE"
+path = "/video/generations/{job_id}"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "music-generation"
+method = "POST"
+path = "/music/generations"
+callability = "documented_only"
+task_id_pointer = "/id"
+status_path_template = "/music/generations/{job_id}"
+cancel_path_template = "/music/generations/{job_id}"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "music-generation"
+method = "GET"
+path = "/music/generations/{job_id}"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "music-generation"
+method = "DELETE"
+path = "/music/generations/{job_id}"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "3d-generation"
+method = "POST"
+path = "/3d/generations"
+callability = "documented_only"
+task_id_pointer = "/id"
+status_path_template = "/3d/generations/{job_id}"
+documentation = "https://martllm.com/docs/3d"
+
+[[endpoints.routes]]
+protocol = "openai-audio-speech"
+method = "POST"
+path = "/audio/speech"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "openai-audio-transcriptions"
+method = "POST"
+path = "/audio/transcriptions"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "native"
+method = "POST"
+path = "/answers"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/answers"
+
+[[endpoints.routes]]
+protocol = "native"
+method = "POST"
+path = "/quote"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints.routes]]
+protocol = "native"
+method = "GET"
+path = "/media/artifacts/{job_id}/{index}"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/media"
+
+[[endpoints]]
+id = "martllm-anthropic-compatible"
+base_url = "https://api.martllm.com"
+api_region = "Global"
+documentation = "https://martllm.com/docs/anthropic-sdk"
+
+[[endpoints.routes]]
+protocol = "messages"
+method = "POST"
+path = "/v1/messages"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/anthropic-sdk"
+
+[[endpoints.routes]]
+protocol = "messages"
+method = "POST"
+path = "/v1/messages/count_tokens"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/anthropic-sdk"
+
+[[capabilities]]
+kind = "file_storage"
+
+[[capabilities.routes]]
+protocol = "openai-files"
+method = "POST"
+path = "/v1/files"
+callability = "documented_only"
+documentation = "https://martllm.com/openapi.json"
+
+[[capabilities.routes]]
+protocol = "openai-files"
+method = "GET"
+path = "/v1/files/{file_id}"
+callability = "documented_only"
+documentation = "https://martllm.com/openapi.json"
+
+[[capabilities.routes]]
+protocol = "openai-files"
+method = "GET"
+path = "/v1/files/{file_id}/content"
+callability = "documented_only"
+documentation = "https://martllm.com/openapi.json"
+
+[[capabilities.routes]]
+protocol = "openai-files"
+method = "DELETE"
+path = "/v1/files/{file_id}"
+callability = "documented_only"
+documentation = "https://martllm.com/openapi.json"
+
+[capabilities.links]
+documentation = "https://martllm.com/openapi.json"
+
+[[capabilities]]
+kind = "tokenizer"
+
+[[capabilities.routes]]
+protocol = "messages"
+method = "POST"
+path = "/v1/messages/count_tokens"
+callability = "documented_only"
+documentation = "https://martllm.com/docs/anthropic-sdk"
+
+[capabilities.links]
+documentation = "https://martllm.com/docs/anthropic-sdk"
