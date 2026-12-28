@@ -1,6 +1,6 @@
 # ADR 0055: 6-Hour Automated Feed Updates for Provider-Published Quote Feeds
 
-- Status: Proposed
+- Status: Accepted
 - Date: 2026-12-28
 - Related: [ADR 0043](0043-官方Feed使用正式数据层级.md), [ADR 0047](0047-模型可用性归Offering且价格源随Offering保存.md)
 
