@@ -1,6 +1,5 @@
 id = "kimi-k3.2-flash"
 model_ref = "moonshotai/kimi-k3-2-flash"
-# Sales access only. Not yet available on the self-service API platform.
 status = "restricted"
 
 [links]
