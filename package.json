@@ -23,6 +23,7 @@
     "ingest:sources": "pnpm --filter @providerlist/pipeline ingest:sources",
     "ingest:source": "pnpm --filter @providerlist/pipeline ingest:source",
     "ingest:feed-discovery": "pnpm --filter @providerlist/pipeline ingest:feed-discovery",
+    "feed:quotes": "pnpm --filter @providerlist/pipeline feed:quotes",
     "ingest:minimax": "pnpm --filter @providerlist/pipeline ingest:minimax",
     "ingest:minimax:merge": "pnpm --filter @providerlist/pipeline ingest:minimax:merge",
     "ingest:zhipu": "pnpm --filter @providerlist/pipeline ingest:zhipu",

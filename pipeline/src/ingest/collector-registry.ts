@@ -2,6 +2,14 @@ import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import type { SnapshotMetadata } from './types.ts';
 import { INGEST_SOURCES } from './registry.ts';
+import { FEED_QUOTE_SOURCES } from './feed-quotes.ts';
+
+function registeredUrlsFor(providerId: string): Set<string> {
+  return new Set([
+    ...INGEST_SOURCES.filter((source) => source.provider_id === providerId).map(({ url }) => url),
+    ...FEED_QUOTE_SOURCES.filter((source) => source.providerId === providerId).map(({ url }) => url),
+  ]);
+}
 
 export interface CollectorSourceRecord {
   readonly url: string;
@@ -26,7 +34,7 @@ export async function pruneUnregisteredCollectorSources(repoRoot: string): Promi
   const providers: Record<string, { readonly sources: readonly CollectorSourceRecord[] }> = {};
   let removed = 0;
   for (const [providerId, entry] of Object.entries(registry.providers)) {
-    const registeredUrls = new Set(INGEST_SOURCES.filter((source) => source.provider_id === providerId).map(({ url }) => url));
+    const registeredUrls = registeredUrlsFor(providerId);
     const sources = entry.sources.filter(({ url }) => registeredUrls.has(url));
     removed += entry.sources.length - sources.length;
     providers[providerId] = { sources };
@@ -51,7 +59,7 @@ export async function validateCollectorRegistry(dataDir: string): Promise<readon
     return [{ severity: 'error', code: 'collector_registry.shape', path: '/collector/providers.json', message: '采集记录须包含 schema_version 1.0.0 和 providers 对象' }];
   }
   for (const [providerId, entry] of Object.entries(root.providers)) {
-    const validSources = new Set(INGEST_SOURCES.filter((source) => source.provider_id === providerId).map(({ url }) => url));
+    const validSources = registeredUrlsFor(providerId);
     const sources = (entry as { sources?: unknown } | null)?.sources;
     if (!Array.isArray(sources)) {
       issues.push({ severity: 'error', code: 'collector_registry.sources', path: `/providers/${providerId}/sources`, message: 'sources 必须是数组' });

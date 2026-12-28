@@ -46,6 +46,7 @@
     "ingest:decision": "node --experimental-strip-types src/ingest/cli.ts decision",
     "ingest:cleanup": "node --experimental-strip-types src/ingest/cli.ts cleanup",
     "ingest:fx": "node src/ingest/fetch-fx.mjs",
+    "feed:quotes": "node --experimental-strip-types src/ingest/feed-quotes-cli.ts",
     "typecheck": "tsc --noEmit",
     "test": "node --test --experimental-strip-types \"src/**/*.test.ts\" && node --test \"tests/**/*.test.mjs\""
   },

@@ -1,0 +1,49 @@
+name: Feed Quote Sync
+
+on:
+  schedule:
+    - cron: '0 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: feed-quote-sync
+  cancel-in-progress: false
+
+jobs:
+  update-quotes:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: pnpm/action-setup@v4
+        with:
+          run_install: false
+      - run: pnpm install --frozen-lockfile
+      - name: Fetch Allowlisted Provider Quote Feeds
+        run: pnpm feed:quotes
+      - name: Validate Updated Data
+        run: |
+          pnpm validate:data
+          pnpm --filter @providerlist/pipeline test
+          pnpm scan:secrets
+      - name: Commit and Push Quote Updates
+        run: |
+          set -euo pipefail
+          if git diff --quiet -- data/providers/martllm/global/offerings data/collector/providers.json; then
+            echo "No quote changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/providers/martllm/global/offerings/*.toml data/collector/providers.json
+          git commit -m "data(quotes): refresh provider feed quotes"
+          git push origin HEAD:main
