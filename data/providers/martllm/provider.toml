@@ -1,0 +1,7 @@
+id = "martllm"
+name = "MartLLM"
+aliases = [ "martllm.com" ]
+kind = "aggregator"
+
+[integrations]
+ai_sdk = false

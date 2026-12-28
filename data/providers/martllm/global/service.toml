@@ -1,0 +1,21 @@
+supply_status = "active"
+account_requirements = [ "Prepaid credit account; a failed request is not billed" ]
+
+[links]
+website = "https://martllm.com/"
+overview = "https://martllm.com/docs"
+api = "https://api.martllm.com/v1/models"
+pricing = "https://martllm.com/llm-api-pricing"
+
+[[endpoints]]
+id = "martllm-openai-compatible"
+base_url = "https://api.martllm.com/v1"
+api_region = "Global"
+documentation = "https://martllm.com/docs"
+
+[[endpoints.routes]]
+protocol = "openai-chat-completions"
+method = "POST"
+path = "/chat/completions"
+callability = "documented_only"
+documentation = "https://martllm.com/docs"
