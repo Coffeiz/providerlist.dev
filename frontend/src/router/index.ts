@@ -10,40 +10,56 @@ import type { ModelType } from '../types';
 
 const routeScrollPositions = new Map<string, number>();
 
+/** Strip the optional `/zh` locale prefix from a route pathname. */
+export function routeBasePath(path: string): string {
+  return path.replace(/^\/zh(?=\/|$)/u, '') || '/';
+}
+
+function withZhAlias(path: string): string {
+  return path === '/' ? '/zh' : `/zh${path}`;
+}
+
 const routes: RouteRecordRaw[] = [
-  { path: '/', redirect: '/providers' },
+  { path: '/', redirect: () => (prefs.lang === 'zh' ? '/zh/providers' : '/providers') },
+  { path: '/zh', redirect: '/zh/providers' },
   {
     path: '/providers',
+    alias: withZhAlias('/providers'),
     name: 'providers',
     component: () => import('../pages/providers/ProvidersPage.vue'),
     meta: { title: 'Provider 目录' },
   },
   {
     path: '/providers/:providerId',
+    alias: withZhAlias('/providers/:providerId'),
     name: 'provider',
     component: () => import('../pages/providers/ProviderDetailPage.vue'),
     meta: { title: 'Provider 详情' },
   },
   {
     path: '/providers/:providerId/capabilities/:kind',
+    alias: withZhAlias('/providers/:providerId/capabilities/:kind'),
     name: 'capability',
     component: () => import('../pages/capabilities/CapabilityDetailPage.vue'),
     meta: { title: '独立能力详情' },
   },
   {
     path: '/models',
+    alias: withZhAlias('/models'),
     name: 'models',
     component: () => import('../pages/models/ModelTypeIndexPage.vue'),
     meta: { title: '模型列表' },
   },
   {
     path: '/models/:developerId/:modelSlug',
+    alias: withZhAlias('/models/:developerId/:modelSlug'),
     name: 'model-detail',
     component: () => import('../pages/models/ModelDetailPage.vue'),
     meta: { title: '模型详情' },
   },
   {
     path: '/models/:modelType',
+    alias: withZhAlias('/models/:modelType'),
     redirect: (to) => ({
       name: 'models',
       query: { ...to.query, type: to.params.modelType === 'chat' ? undefined : to.params.modelType },
@@ -51,18 +67,21 @@ const routes: RouteRecordRaw[] = [
   },
   {
     path: '/types/:modelType',
+    alias: withZhAlias('/types/:modelType'),
     name: 'type-index',
     component: () => import('../pages/models/ModelTypeIndexPage.vue'),
     meta: { title: '模型类型' },
   },
   {
     path: '/capabilities',
+    alias: withZhAlias('/capabilities'),
     name: 'capabilities',
     component: () => import('../pages/capabilities/CapabilitiesPage.vue'),
     meta: { title: '能力索引' },
   },
   {
     path: '/docs/api',
+    alias: withZhAlias('/docs/api'),
     name: 'api-docs',
     component: () => import('../pages/api-docs/ApiDocsPage.vue'),
     meta: { title: '数据 API' },
@@ -75,6 +94,7 @@ const routes: RouteRecordRaw[] = [
     ? [
         {
           path: '/design',
+          alias: withZhAlias('/design'),
           name: 'design',
           component: () => import('../pages/design/DesignPage.vue'),
           meta: { title: '设计系统' },
@@ -90,10 +110,17 @@ const routes: RouteRecordRaw[] = [
 ];
 
 export const router = createRouter({
-  history: createWebHistory(prefs.lang === 'zh' ? '/zh' : '/'),
+  history: createWebHistory('/'),
   routes,
-  scrollBehavior(to, _from, savedPosition) {
+  scrollBehavior(to, from, savedPosition) {
     if (savedPosition) return savedPosition;
+    // Preserve scroll position when only the `/zh` locale prefix changes.
+    if (
+      routeBasePath(to.path) === routeBasePath(from.path) &&
+      to.fullPath.slice(to.path.length) === from.fullPath.slice(from.path.length)
+    ) {
+      return false;
+    }
     if (to.hash) return { el: to.hash, top: 96 };
     const rememberedPosition = routeScrollPositions.get(to.fullPath);
     if (rememberedPosition !== undefined) return { top: rememberedPosition };
@@ -101,8 +128,16 @@ export const router = createRouter({
   },
 });
 
-router.beforeEach((_to, from) => {
+router.beforeEach((to, from) => {
   if (from.fullPath) routeScrollPositions.set(from.fullPath, window.scrollY);
+  if (prefs.lang === 'zh' && to.name !== 'not-found' && !/^\/zh(?:\/|$)/u.test(to.path)) {
+    return {
+      path: withZhAlias(to.path),
+      query: to.query,
+      hash: to.hash,
+      replace: routeBasePath(to.path) === routeBasePath(from.path),
+    };
+  }
 });
 
 router.beforeResolve(async (to) => {
@@ -173,7 +208,8 @@ function setStructuredData(value: unknown): void {
 /** Keep browser metadata aligned with the equivalent static SEO page. */
 export function applyRouteMetadata(route = router.currentRoute.value): void {
   const base = 'https://providerlist.dev' + (prefs.lang === 'zh' ? '/zh' : '');
-  const pathname = route.path === '/' ? '/' : `${route.path.replace(/\/+$/u, '')}/`;
+  const basePath = routeBasePath(route.path);
+  const pathname = basePath === '/' ? '/' : `${basePath.replace(/\/+$/u, '')}/`;
   const canonical = `${base}${pathname}`;
   let title = route.meta.title ? `${String(route.meta.title)} — ProviderList` : 'ProviderList';
   let description = 'Browse current AI Provider supply, model specifications, API access, and pricing.';

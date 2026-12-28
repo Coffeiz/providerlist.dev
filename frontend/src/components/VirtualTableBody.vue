@@ -5,8 +5,9 @@ import { useWindowRows } from '../composables/useWindowRows';
 const props = withDefaults(defineProps<{
   items: readonly T[];
   itemKey: (item: T) => string | number;
+  rowId?: (item: T) => string | undefined;
   estimate?: number;
-}>(), { estimate: 120 });
+}>(), { estimate: 120, rowId: undefined });
 const { root, rows, paddingTop, paddingBottom, measure, enabled } = useWindowRows({
   count: () => props.items.length,
   key: (index) => props.items[index] === undefined ? index : props.itemKey(props.items[index]!),
@@ -30,7 +31,7 @@ onUpdated(syncColumns);
     <tr v-if="paddingTop > 0" aria-hidden="true" class="pl-virtual-spacer">
       <td :colspan="columns" :style="{ height: `${paddingTop}px` }"></td>
     </tr>
-    <tr v-for="row in visible" :key="row.key" :ref="measure" :data-index="row.index" :aria-rowindex="row.index + 2">
+    <tr v-for="row in visible" :id="rowId?.(row.item)" :key="row.key" :ref="measure" :data-index="row.index" :aria-rowindex="row.index + 2">
       <slot :item="row.item" :index="row.index" />
     </tr>
     <tr v-if="paddingBottom > 0" aria-hidden="true" class="pl-virtual-spacer">

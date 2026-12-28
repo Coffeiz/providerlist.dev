@@ -601,7 +601,7 @@ const officialBadge = computed(() => describeOfficial(doc.value?.provider.offici
   gap: var(--pl-space-sm);
   padding: var(--pl-space-sm);
 }
-.provider-detail-scope .detail-model-table tbody tr {
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: var(--pl-space-sm) var(--pl-space-md);
@@ -610,7 +610,7 @@ const officialBadge = computed(() => describeOfficial(doc.value?.provider.offici
   border-radius: var(--pl-radius-md);
   background: var(--pl-bg-surface);
 }
-.provider-detail-scope .detail-model-table tbody td {
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) > td {
   display: flex;
   min-width: 0;
   flex-direction: column;
@@ -619,25 +619,35 @@ const officialBadge = computed(() => describeOfficial(doc.value?.provider.offici
   border: 0;
   white-space: normal !important;
 }
-.provider-detail-scope .detail-model-table tbody td::before {
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) > td::before {
   content: attr(data-label);
   color: var(--pl-text-tertiary);
   font-size: var(--pl-text-xs);
 }
-.provider-detail-scope .detail-model-table tbody td:first-child,
-.provider-detail-scope .detail-model-table tbody td.detail-status-cell {
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) > td:first-child,
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) > td.detail-status-cell {
   grid-column: 1 / -1;
 }
-.provider-detail-scope .detail-model-table tbody td:first-child::before { content: none; }
-.provider-detail-scope .detail-model-table tbody td:first-child {
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) > td:first-child::before { content: none; }
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) > td:first-child {
   gap: calc(var(--pl-space-xs) / 2);
   padding-bottom: var(--pl-space-sm);
   border-bottom: 1px solid var(--pl-border-subtle);
 }
 .provider-detail-scope .detail-model-table .detail-input-modalities { margin-top: 0; }
-.provider-detail-scope .detail-model-table tbody td.detail-price-cell { overflow-wrap: anywhere; }
-.provider-detail-scope .detail-model-table tbody td.detail-status-cell {
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) > td.detail-price-cell { overflow-wrap: anywhere; }
+.provider-detail-scope .detail-model-table tbody tr:not(.pl-virtual-spacer) > td.detail-status-cell {
   display: none;
+}
+.provider-detail-scope .detail-model-table tbody tr.pl-virtual-spacer {
+  display: block;
+  grid-column: 1 / -1;
+}
+.provider-detail-scope .detail-model-table tbody tr.pl-virtual-spacer td {
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
 }
 .provider-detail-scope .detail-mobile-status {
   display: inline-flex;

@@ -173,9 +173,14 @@ async function loadProvider(id: string): Promise<void> {
 /** 页面所需详情有界并发加载；失败显式呈现，不能把未取到的详情当作空目录。 */
 export async function loadPageProviders(ids: readonly string[]): Promise<void> {
   const request = ++pageRequest;
+  const queue = [...new Set(ids)];
+  if (queue.every((id) => Boolean(state.providers[id]))) {
+    state.pageLoading = false;
+    state.pageLoadError = null;
+    return;
+  }
   state.pageLoading = true;
   state.pageLoadError = null;
-  const queue = [...new Set(ids)];
   const failures: unknown[] = [];
   await Promise.all(Array.from({ length: Math.min(4, queue.length) }, async () => {
     while (queue.length) {

@@ -9,9 +9,10 @@ import { getState, loadCatalog } from './composables/catalog';
 import { formatDateTime, formatUtcTimestamp } from './composables/format';
 import { t } from './i18n';
 import { DISPLAY_CURRENCIES, LANGUAGES, applyTheme, prefs, type ThemeMode } from './composables/prefs';
+import { applyRouteMetadata, routeBasePath } from './router';
 const languageBase = computed(() => prefs.lang === 'zh' ? '/zh' : '');
 const markdownPath = computed(() => {
-  const path = route.path.replace(/\/+$/, '');
+  const path = routeBasePath(route.path).replace(/\/+$/, '');
   const market = route.query.service;
   if (typeof market === 'string' && /^[\w-]+$/.test(market)) {
     if (route.name === 'provider') return languageBase.value + path + '/' + market + '.md';
@@ -48,15 +49,19 @@ onBeforeUnmount(() => {
   systemThemeQuery?.removeEventListener('change', onSystemThemeChange);
 });
 
-// 语言一变，浏览器标签页的标题也要跟着变。
+// Sync URL locale prefix and metadata in-place without triggering a full reload.
 watch(
   () => prefs.lang,
   (lang) => {
-    const target = new URL(location.href);
-    target.pathname = (lang === 'zh' ? '/zh' : '') + route.path;
+    const basePath = routeBasePath(route.path);
+    const targetPath = (lang === 'zh' ? '/zh' : '') + (basePath === '/' ? '' : basePath);
+    const query = { ...route.query };
     const market = document.querySelector<HTMLElement>('[data-market]')?.dataset.market;
-    if (market) target.searchParams.set('service',market);
-    location.assign(target);
+    if (market && !query.service) query.service = market;
+    if (targetPath !== route.path || query.service !== route.query.service) {
+      void router.replace({ path: targetPath || '/', query, hash: route.hash });
+    }
+    applyRouteMetadata(route);
   },
 );
 
@@ -140,7 +145,7 @@ const currencyOptions = computed(() =>
             :key="item.to"
             :to="item.to"
             class="app-nav-link"
-            :class="{ 'is-active': route.path.startsWith(item.to) }"
+            :class="{ 'is-active': routeBasePath(route.path).startsWith(item.to) }"
           >
             {{ t(item.label) }}
           </RouterLink>
@@ -212,7 +217,7 @@ const currencyOptions = computed(() =>
             :key="item.to"
             :to="item.to"
             class="app-mobile-menu-link"
-            :class="{ 'is-active': route.path.startsWith(item.to) }"
+            :class="{ 'is-active': routeBasePath(route.path).startsWith(item.to) }"
           >
             {{ t(item.label) }}
           </RouterLink>
