@@ -1,0 +1,26 @@
+id = "minimax/minimax-m4"
+model_ref = "minimax/minimax-m4"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.26"
+list_value = "0.8"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.0075"
+list_value = "3.1"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.01625"

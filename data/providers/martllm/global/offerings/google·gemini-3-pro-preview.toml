@@ -1,0 +1,19 @@
+id = "google/gemini-3-pro-preview"
+model_ref = "google/gemini-3-pro-preview"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.8"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "10.8"

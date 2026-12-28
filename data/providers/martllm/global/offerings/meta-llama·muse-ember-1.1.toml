@@ -1,0 +1,26 @@
+id = "meta-llama/muse-ember-1.1"
+model_ref = "meta/muse-ember-1-1"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.062719"
+list_value = "0.07"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.313593"
+list_value = "0.35"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.001791"

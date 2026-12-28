@@ -1,0 +1,26 @@
+id = "mistralai/mistral-5-nano"
+model_ref = "mistral/mistral-5-nano"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.009988"
+list_value = "0.0473"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.028536"
+list_value = "0.135"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.00119"

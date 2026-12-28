@@ -1,0 +1,26 @@
+id = "z-ai/glm-5.3-flashx-legal"
+model_ref = "zhipu/glm-5-3-flashx-legal"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.30303"
+list_value = "0.37"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.02375"
+list_value = "1.25"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.061425"

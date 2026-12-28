@@ -1,0 +1,26 @@
+id = "qwen/qwen3.7-max"
+model_ref = "alibaba/qwen3-7-max"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "1.6848"
+list_value = "2.7"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "5.0232"
+list_value = "8.05"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.16848"

@@ -1,0 +1,26 @@
+id = "google/gemini-3-6-flash"
+model_ref = "google/gemini-3-6-flash"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.011213"
+list_value = "0.75"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.056062"
+list_value = "3.75"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.001121"

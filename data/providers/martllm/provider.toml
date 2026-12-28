@@ -2,6 +2,7 @@ id = "martllm"
 name = "MartLLM"
 aliases = [ "martllm.com" ]
 kind = "aggregator"
+logo = "/logos/providers/martllm.svg"
 
 [integrations]
 ai_sdk = false

@@ -1,0 +1,26 @@
+id = "openai/gpt-5.5-pro"
+model_ref = "openai/gpt-5-5-pro"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "13.65"
+list_value = "30"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "81.9"
+list_value = "180"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "2.0475"
