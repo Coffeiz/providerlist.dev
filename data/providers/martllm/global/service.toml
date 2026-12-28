@@ -11,7 +11,7 @@ pricing = "https://martllm.com/llm-api-pricing"
 id = "martllm-openai-compatible"
 base_url = "https://api.martllm.com/v1"
 api_region = "Global"
-documentation = "https://api.martllm.com/v1/models"
+documentation = "https://martllm.com/docs"
 
 [[endpoints.routes]]
 protocol = "openai-chat-completions"
