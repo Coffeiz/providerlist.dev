@@ -1,0 +1,24 @@
+id = "glm-5.2"
+model_ref = "zhipu/glm-5-2"
+status = "active"
+
+[links]
+documentation = "https://sidehop.com/pricing/"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.49"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "2.21"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.092"

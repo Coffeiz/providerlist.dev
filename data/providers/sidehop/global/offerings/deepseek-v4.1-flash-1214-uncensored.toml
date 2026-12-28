@@ -1,0 +1,24 @@
+id = "deepseek-v4.1-flash-1214-uncensored"
+model_ref = "unknown"
+status = "active"
+
+[links]
+documentation = "https://sidehop.com/pricing/"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.12"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.51"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.009"
