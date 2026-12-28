@@ -1,0 +1,26 @@
+id = "meta-llama/muse-spark-1.2"
+model_ref = "meta/muse-spark-1-2"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.78"
+list_value = "1.25"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "2.652"
+list_value = "4.25"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.0936"

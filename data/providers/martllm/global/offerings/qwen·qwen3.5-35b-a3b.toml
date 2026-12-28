@@ -1,0 +1,26 @@
+id = "qwen/qwen3.5-35b-a3b"
+model_ref = "alibaba/qwen3-5-35b-a3b"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.093506"
+list_value = "0.25"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.623376"
+list_value = "2"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.031169"

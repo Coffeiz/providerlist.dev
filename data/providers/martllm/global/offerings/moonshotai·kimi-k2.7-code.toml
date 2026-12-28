@@ -1,0 +1,26 @@
+id = "moonshotai/kimi-k2.7-code"
+model_ref = "moonshotai/kimi-k2-7-code"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.125182"
+list_value = "0.95"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.527082"
+list_value = "4"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.025037"

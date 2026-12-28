@@ -1,0 +1,26 @@
+id = "qwen/qwen3.8-omni-flash"
+model_ref = "alibaba/qwen3-8-omni-flash"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.020476"
+list_value = "0.15"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "0.064159"
+list_value = "0.47"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.002184"

@@ -1,0 +1,26 @@
+id = "xiaomi/mimo-v2.6-pro-ultraspeed"
+model_ref = "xiaomi/mimo-v2-6-pro-ultraspeed"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "3.56265"
+list_value = "4.35"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "7.1253"
+list_value = "8.7"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.029484"

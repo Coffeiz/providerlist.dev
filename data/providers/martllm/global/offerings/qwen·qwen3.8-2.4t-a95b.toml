@@ -1,0 +1,26 @@
+id = "qwen/qwen3.8-2.4t-a95b"
+model_ref = "alibaba/qwen3-8-2-4t-a95b"
+status = "active"
+
+[links]
+documentation = "https://martllm.com/llm-api-pricing"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.64974"
+list_value = "2"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "1.94922"
+list_value = "6"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.081218"

@@ -1,11 +1,11 @@
+website = "https://martllm.com/"
 supply_status = "active"
 account_requirements = [ "Prepaid credit account; a failed request is not billed" ]
 
-[links]
-website = "https://martllm.com/"
+[docs]
 overview = "https://martllm.com/docs"
-api = "https://api.martllm.com/v1/models"
 pricing = "https://martllm.com/llm-api-pricing"
+api = "https://api.martllm.com/v1/models"
 
 [[endpoints]]
 id = "martllm-openai-compatible"
