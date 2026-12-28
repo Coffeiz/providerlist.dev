@@ -12,7 +12,7 @@
     }
   ],
   "as_of_date": "2026-12-24",
-  "retrieved_at": "2026-12-27T03:26:34.496Z",
+  "retrieved_at": "2026-12-28T03:55:30.171Z",
   "source": {
     "publisher": "European Central Bank",
     "dataset": "Euro foreign exchange reference rates (USD, CNY against EUR)",
@@ -21,8 +21,8 @@
       "R7",
       "R8"
     ],
-    "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+CNY.EUR.SP00.A?startPeriod=2026-12-17&format=csvdata",
-    "content_hash": "sha256:d9cade40be06e7ce3e529e9237dc84d2bb8efafff602764fa83282aaf21f6839"
+    "url": "https://data-api.ecb.europa.eu/service/data/EXR/D.USD+CNY.EUR.SP00.A?startPeriod=2026-12-18&format=csvdata",
+    "content_hash": "sha256:dbb5e7588c2cfe3a8e01d6f63ccf0145c5efd8925279d253167f31cdf9ff7339"
   },
   "derivation": {
     "formula": "EUR_per_USD = 1 / (EUR/USD); CNY_per_USD = (EUR/CNY) / (EUR/USD)",
