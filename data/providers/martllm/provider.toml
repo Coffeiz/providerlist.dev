@@ -5,4 +5,4 @@ kind = "aggregator"
 logo = "/logos/providers/martllm.svg"
 
 [integrations]
-ai_sdk = false
+ai_sdk = true
