@@ -49,7 +49,9 @@ export function useWindowRows(options: {
   let frame = 0;
   function refreshMargin(): void {
     frame = 0;
-    if (root.value) margin.value = root.value.getBoundingClientRect().top + window.scrollY;
+    if (!root.value) return;
+    const next = root.value.getBoundingClientRect().top + window.scrollY;
+    if (Math.abs(next - margin.value) > 0.5) margin.value = next;
   }
   function scheduleMargin(): void {
     if (!frame) frame = requestAnimationFrame(refreshMargin);
@@ -74,13 +76,13 @@ export function useWindowRows(options: {
     refreshMargin();
     observer = new ResizeObserver(scheduleMargin);
     if (root.value) {
-      observer.observe(root.value);
+      // Do not observe `root` (the virtualized tbody) itself: its own height
+      // changes on every spacer/row update, which would feed back into scrollMargin.
       const page = root.value.closest('.pl-page');
       if (page) observer.observe(page);
       root.value.addEventListener('focusin', onFocus);
       root.value.addEventListener('focusout', onBlur);
     }
-    window.addEventListener('scroll', scheduleMargin, { passive: true });
     window.addEventListener('resize', scheduleMargin, { passive: true });
     window.addEventListener('beforeprint', beforePrint);
     window.addEventListener('keydown', onFind);
@@ -91,7 +93,6 @@ export function useWindowRows(options: {
     if (frame) cancelAnimationFrame(frame);
     root.value?.removeEventListener('focusin', onFocus);
     root.value?.removeEventListener('focusout', onBlur);
-    window.removeEventListener('scroll', scheduleMargin);
     window.removeEventListener('resize', scheduleMargin);
     window.removeEventListener('beforeprint', beforePrint);
     window.removeEventListener('keydown', onFind);

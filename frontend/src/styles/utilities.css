@@ -137,6 +137,9 @@
 }
 
 /* 虚拟行只占位，不参与表格的内边距和分隔线。 */
+.pl-table tbody[data-virtualized] {
+  overflow-anchor: none;
+}
 .pl-table .pl-virtual-spacer td {
   padding: 0;
   border: 0;
