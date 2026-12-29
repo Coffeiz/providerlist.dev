@@ -456,11 +456,11 @@ const currencyOptions = computed(() =>
 .app-icon-btn {
   display: grid;
   place-items: center;
-  width: 33px;
-  height: 33px;
+  width: 35px;
+  height: 35px;
   padding: 0;
   border: 1px solid transparent;
-  border-radius: var(--pl-radius-sm);
+  border-radius: var(--pl-radius-md);
   background: transparent;
   color: var(--pl-text-primary);
   cursor: pointer;
