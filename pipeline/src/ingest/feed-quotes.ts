@@ -8,6 +8,7 @@ export interface FeedQuoteSource {
   readonly serviceId: string;
   readonly url: string;
   readonly currency: string;
+  readonly format?: 'martllm' | 'sidehop';
   readonly maxBytes: number;
   readonly timeoutMs: number;
 }
@@ -18,6 +19,16 @@ export const FEED_QUOTE_SOURCES: readonly FeedQuoteSource[] = [
     serviceId: 'global',
     url: 'https://api.martllm.com/v1/models',
     currency: 'USD',
+    format: 'martllm',
+    maxBytes: 8 * 1024 * 1024,
+    timeoutMs: 15_000,
+  },
+  {
+    providerId: 'sidehop',
+    serviceId: 'global',
+    url: 'https://api.sidehop.com/v1/models',
+    currency: 'USD',
+    format: 'sidehop',
     maxBytes: 8 * 1024 * 1024,
     timeoutMs: 15_000,
   },
@@ -29,11 +40,28 @@ export interface MartllmFeedPricing {
   readonly cache_read_usd?: number | null;
   readonly list_input_usd?: number | null;
   readonly list_output_usd?: number | null;
+  readonly input?: number | null;
+  readonly output?: number | null;
+  readonly cached_input?: number | null;
 }
 
 export interface MartllmFeedItem {
   readonly id?: unknown;
   readonly pricing?: MartllmFeedPricing | null;
+}
+
+function normalizeFeedPricing(
+  pricing: MartllmFeedPricing,
+  format: FeedQuoteSource['format'] = 'martllm',
+): MartllmFeedPricing {
+  if (format === 'sidehop') {
+    return {
+      input_usd: pricing.input,
+      output_usd: pricing.output,
+      cache_read_usd: pricing.cached_input,
+    };
+  }
+  return pricing;
 }
 
 export interface FeedQuoteResult {
@@ -67,7 +95,7 @@ export function formatDecimalPrice(value: unknown): string | null {
 }
 
 /** Parse and validate a MartLLM `/v1/models` JSON payload into a pricing map by offering ID. */
-export function parseMartllmFeed(rawJson: string): Map<string, MartllmFeedPricing> {
+export function parseMartllmFeed(rawJson: string, format: FeedQuoteSource['format'] = 'martllm'): Map<string, MartllmFeedPricing> {
   const parsed: unknown = JSON.parse(rawJson);
   if (typeof parsed !== 'object' || parsed === null || !Array.isArray((parsed as { data?: unknown }).data)) {
     throw new Error('MartLLM feed payload must contain a data[] array.');
@@ -80,7 +108,7 @@ export function parseMartllmFeed(rawJson: string): Map<string, MartllmFeedPricin
   for (const row of rows) {
     if (typeof row?.id !== 'string' || row.id.trim().length === 0) continue;
     if (typeof row.pricing !== 'object' || row.pricing === null) continue;
-    map.set(row.id.trim(), row.pricing);
+    map.set(row.id.trim(), normalizeFeedPricing(row.pricing, format));
   }
   if (map.size === 0) {
     throw new Error('MartLLM feed contained zero priced entries; retaining previous quotes.');
@@ -198,7 +226,7 @@ export async function syncFeedQuotes(options: {
   const rawJson = await (options.fetchFn ?? fetchAllowlistedJson)(source);
   const retrievedAt = (options.now ?? (() => new Date().toISOString()))();
   const contentHash = `sha256:${createHash('sha256').update(rawJson).digest('hex')}`;
-  const feedPricing = parseMartllmFeed(rawJson);
+  const feedPricing = parseMartllmFeed(rawJson, source.format);
 
   const offeringsDir = path.join(repoRoot, 'data', 'providers', source.providerId, source.serviceId, 'offerings');
   const files = (await readdir(offeringsDir)).filter((name) => name.endsWith('.toml')).sort();

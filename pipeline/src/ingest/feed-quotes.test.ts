@@ -116,3 +116,17 @@ test('syncFeedQuotes updates matched offerings, skips absent offerings, and reco
     await rm(root, { recursive: true, force: true });
   }
 });
+
+test('parseMartllmFeed normalizes Sidehop pricing fields (input/output/cached_input)', () => {
+  const map = parseMartllmFeed(
+    JSON.stringify({
+      data: [{ id: 'deepseek-v4.1-flash', pricing: { input: 0.12, cached_input: 0.015, output: 0.51 } }],
+    }),
+    'sidehop',
+  );
+  assert.deepEqual(map.get('deepseek-v4.1-flash'), {
+    input_usd: 0.12,
+    output_usd: 0.51,
+    cache_read_usd: 0.015,
+  });
+});

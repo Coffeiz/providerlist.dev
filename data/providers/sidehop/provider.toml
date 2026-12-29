@@ -2,3 +2,4 @@ id = "sidehop"
 name = "Sidehop"
 aliases = [ "sidehop.com" ]
 kind = "aggregator"
+logo = "/logos/providers/sidehop.svg"
