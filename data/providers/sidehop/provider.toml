@@ -1,0 +1,4 @@
+id = "sidehop"
+name = "Sidehop"
+aliases = [ "sidehop.com" ]
+kind = "aggregator"

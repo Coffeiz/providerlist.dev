@@ -1,0 +1,24 @@
+id = "qwen3.6-plus-uncensored"
+model_ref = "unknown"
+status = "active"
+
+[links]
+documentation = "https://sidehop.com/pricing/"
+
+[[pricing]]
+currency = "USD"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.39"
+
+[[pricing.rates]]
+metric = "output"
+unit = "per_1m_tokens"
+value = "2.3"
+
+[[pricing.rates]]
+metric = "cache_read"
+unit = "per_1m_tokens"
+value = "0.039"
