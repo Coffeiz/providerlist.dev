@@ -456,8 +456,8 @@ const currencyOptions = computed(() =>
 .app-icon-btn {
   display: grid;
   place-items: center;
-  width: 35px;
-  height: 35px;
+  width: 33px;
+  height: 33px;
   padding: 0;
   border: 1px solid transparent;
   border-radius: var(--pl-radius-md);
@@ -471,7 +471,7 @@ const currencyOptions = computed(() =>
 
 @media (hover: hover) and (pointer: fine) and (min-width: 769px) {
   .app-icon-btn:hover {
-  background: transparent;
+  background: var(--pl-bg-subtle);
   border-color: var(--pl-glass-border);
 }
 }
