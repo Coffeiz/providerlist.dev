@@ -329,7 +329,7 @@
       "sources": [
         {
           "url": "https://api.martllm.com/v1/models",
-          "last_collected_at": "2026-12-29T01:31:13.369Z"
+          "last_collected_at": "2026-12-29T14:37:42.092Z"
         }
       ]
     },
@@ -594,6 +594,14 @@
         {
           "url": "https://learn.chatgpt.com/docs/pricing.md?site_locale=en",
           "last_collected_at": "2026-12-29T05:17:28.266Z"
+        }
+      ]
+    },
+    "sidehop": {
+      "sources": [
+        {
+          "url": "https://api.sidehop.com/v1/models",
+          "last_collected_at": "2026-12-29T14:37:42.566Z"
         }
       ]
     },
