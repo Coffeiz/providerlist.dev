@@ -31,7 +31,7 @@
     "provider": "/logos/providers/{provider_id}.svg"
   },
   "counts": {
-    "total": 232,
+    "total": 233,
     "providers": 232,
     "by_layout": {
       "icon": 202,
@@ -251,6 +251,20 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
+      "id": "alibaba",
+      "kind": "provider",
+      "file": "providers/alibaba.svg",
+      "url": "/logos/providers/alibaba.svg",
+      "layout": "wordmark",
+      "viewBox": "0 0 37.5375 19.5688",
+      "aspect_ratio": 1.9914,
+      "bytes": 2173,
+      "sha256": "86a23816c76c97997a48dd094eb71eea938893adf092c174c1d4d496e49b3cd9",
+      "monochrome": true,
+      "source": "models.dev",
+      "source_detail": "models.dev 仓库 logo 目录"
+    },
+    {
       "id": "alibaba-cn",
       "kind": "provider",
       "file": "providers/alibaba-cn.svg",
@@ -260,6 +274,20 @@
       "aspect_ratio": 1.9914,
       "bytes": 2165,
       "sha256": "fe6aa60e50d07df60c418c66e9d0a895b98caa5a93f5b295084d1ef8d0710dde",
+      "monochrome": true,
+      "source": "models.dev",
+      "source_detail": "models.dev 仓库 logo 目录"
+    },
+    {
+      "id": "alibaba-coding-plan",
+      "kind": "provider",
+      "file": "providers/alibaba-coding-plan.svg",
+      "url": "/logos/providers/alibaba-coding-plan.svg",
+      "layout": "wordmark",
+      "viewBox": "0 0 37.5375 19.5688",
+      "aspect_ratio": 1.9914,
+      "bytes": 2173,
+      "sha256": "86a23816c76c97997a48dd094eb71eea938893adf092c174c1d4d496e49b3cd9",
       "monochrome": true,
       "source": "models.dev",
       "source_detail": "models.dev 仓库 logo 目录"
@@ -279,10 +307,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "alibaba-coding-plan",
+      "id": "alibaba-token-plan",
       "kind": "provider",
-      "file": "providers/alibaba-coding-plan.svg",
-      "url": "/logos/providers/alibaba-coding-plan.svg",
+      "file": "providers/alibaba-token-plan.svg",
+      "url": "/logos/providers/alibaba-token-plan.svg",
       "layout": "wordmark",
       "viewBox": "0 0 37.5375 19.5688",
       "aspect_ratio": 1.9914,
@@ -305,34 +333,6 @@
       "monochrome": true,
       "source": "alias",
       "source_detail": "复用 providers/alibaba-token-plan"
-    },
-    {
-      "id": "alibaba-token-plan",
-      "kind": "provider",
-      "file": "providers/alibaba-token-plan.svg",
-      "url": "/logos/providers/alibaba-token-plan.svg",
-      "layout": "wordmark",
-      "viewBox": "0 0 37.5375 19.5688",
-      "aspect_ratio": 1.9914,
-      "bytes": 2173,
-      "sha256": "86a23816c76c97997a48dd094eb71eea938893adf092c174c1d4d496e49b3cd9",
-      "monochrome": true,
-      "source": "models.dev",
-      "source_detail": "models.dev 仓库 logo 目录"
-    },
-    {
-      "id": "alibaba",
-      "kind": "provider",
-      "file": "providers/alibaba.svg",
-      "url": "/logos/providers/alibaba.svg",
-      "layout": "wordmark",
-      "viewBox": "0 0 37.5375 19.5688",
-      "aspect_ratio": 1.9914,
-      "bytes": 2173,
-      "sha256": "86a23816c76c97997a48dd094eb71eea938893adf092c174c1d4d496e49b3cd9",
-      "monochrome": true,
-      "source": "models.dev",
-      "source_detail": "models.dev 仓库 logo 目录"
     },
     {
       "id": "amazon-bedrock",
@@ -447,10 +447,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "azure-cognitive-services",
+      "id": "azure",
       "kind": "provider",
-      "file": "providers/azure-cognitive-services.svg",
-      "url": "/logos/providers/azure-cognitive-services.svg",
+      "file": "providers/azure.svg",
+      "url": "/logos/providers/azure.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.2893,
@@ -461,10 +461,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "azure",
+      "id": "azure-cognitive-services",
       "kind": "provider",
-      "file": "providers/azure.svg",
-      "url": "/logos/providers/azure.svg",
+      "file": "providers/azure-cognitive-services.svg",
+      "url": "/logos/providers/azure-cognitive-services.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.2893,
@@ -1077,18 +1077,18 @@
       "source_detail": "LobeHub 图标库"
     },
     {
-      "id": "google-vertex-anthropic",
+      "id": "google",
       "kind": "provider",
-      "file": "providers/google-vertex-anthropic.svg",
-      "url": "/logos/providers/google-vertex-anthropic.svg",
+      "file": "providers/google.svg",
+      "url": "/logos/providers/google.svg",
       "layout": "icon",
-      "viewBox": "0 0 24 24",
-      "aspect_ratio": 0.8693,
-      "bytes": 11343,
-      "sha256": "d32c68328ddabc7bcac6fd4a5924ca2fbddf19b232af007fd2617c650f355614",
-      "monochrome": true,
-      "source": "models.dev",
-      "source_detail": "models.dev 仓库 logo 目录"
+      "viewBox": "0 0 48 48",
+      "aspect_ratio": 1.0,
+      "bytes": 742,
+      "sha256": "a579adfa4ed22c2d3cdc84be98771a29c0c3b0d8b4600547ebb2249c8044a650",
+      "monochrome": false,
+      "source": "Google",
+      "source_detail": "Full-color Google G mark; brand reference: Google branding guidelines"
     },
     {
       "id": "google-vertex",
@@ -1105,18 +1105,18 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "google",
+      "id": "google-vertex-anthropic",
       "kind": "provider",
-      "file": "providers/google.svg",
-      "url": "/logos/providers/google.svg",
+      "file": "providers/google-vertex-anthropic.svg",
+      "url": "/logos/providers/google-vertex-anthropic.svg",
       "layout": "icon",
-      "viewBox": "0 0 48 48",
-      "aspect_ratio": 1.0,
-      "bytes": 742,
-      "sha256": "a579adfa4ed22c2d3cdc84be98771a29c0c3b0d8b4600547ebb2249c8044a650",
-      "monochrome": false,
-      "source": "Google",
-      "source_detail": "Full-color Google G mark; brand reference: Google branding guidelines"
+      "viewBox": "0 0 24 24",
+      "aspect_ratio": 0.8693,
+      "bytes": 11343,
+      "sha256": "d32c68328ddabc7bcac6fd4a5924ca2fbddf19b232af007fd2617c650f355614",
+      "monochrome": true,
+      "source": "models.dev",
+      "source_detail": "models.dev 仓库 logo 目录"
     },
     {
       "id": "greenpt",
@@ -1511,10 +1511,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "llmgateway-providers",
+      "id": "llmgateway",
       "kind": "provider",
-      "file": "providers/llmgateway-providers.svg",
-      "url": "/logos/providers/llmgateway-providers.svg",
+      "file": "providers/llmgateway.svg",
+      "url": "/logos/providers/llmgateway.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 0.9414,
@@ -1525,10 +1525,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "llmgateway",
+      "id": "llmgateway-providers",
       "kind": "provider",
-      "file": "providers/llmgateway.svg",
-      "url": "/logos/providers/llmgateway.svg",
+      "file": "providers/llmgateway-providers.svg",
+      "url": "/logos/providers/llmgateway-providers.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 0.9414,
@@ -1693,10 +1693,10 @@
       "source_detail": "models.dev logo vector; Meta brand-blue treatment aligned with the official Brand Resource Center primary mark"
     },
     {
-      "id": "minimax-cn-coding-plan",
+      "id": "minimax",
       "kind": "provider",
-      "file": "providers/minimax-cn-coding-plan.svg",
-      "url": "/logos/providers/minimax-cn-coding-plan.svg",
+      "file": "providers/minimax.svg",
+      "url": "/logos/providers/minimax.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.1881,
@@ -1721,10 +1721,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "minimax-coding-plan",
+      "id": "minimax-cn-coding-plan",
       "kind": "provider",
-      "file": "providers/minimax-coding-plan.svg",
-      "url": "/logos/providers/minimax-coding-plan.svg",
+      "file": "providers/minimax-cn-coding-plan.svg",
+      "url": "/logos/providers/minimax-cn-coding-plan.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.1881,
@@ -1735,10 +1735,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "minimax",
+      "id": "minimax-coding-plan",
       "kind": "provider",
-      "file": "providers/minimax.svg",
-      "url": "/logos/providers/minimax.svg",
+      "file": "providers/minimax-coding-plan.svg",
+      "url": "/logos/providers/minimax-coding-plan.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.1881,
@@ -1847,10 +1847,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "moonshotai-cn",
+      "id": "moonshotai",
       "kind": "provider",
-      "file": "providers/moonshotai-cn.svg",
-      "url": "/logos/providers/moonshotai-cn.svg",
+      "file": "providers/moonshotai.svg",
+      "url": "/logos/providers/moonshotai.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.0,
@@ -1861,10 +1861,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "moonshotai",
+      "id": "moonshotai-cn",
       "kind": "provider",
-      "file": "providers/moonshotai.svg",
-      "url": "/logos/providers/moonshotai.svg",
+      "file": "providers/moonshotai-cn.svg",
+      "url": "/logos/providers/moonshotai-cn.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.0,
@@ -2085,10 +2085,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "opencode-go",
+      "id": "opencode",
       "kind": "provider",
-      "file": "providers/opencode-go.svg",
-      "url": "/logos/providers/opencode-go.svg",
+      "file": "providers/opencode.svg",
+      "url": "/logos/providers/opencode.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 0.8021,
@@ -2099,10 +2099,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "opencode",
+      "id": "opencode-go",
       "kind": "provider",
-      "file": "providers/opencode.svg",
-      "url": "/logos/providers/opencode.svg",
+      "file": "providers/opencode-go.svg",
+      "url": "/logos/providers/opencode-go.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 0.8021,
@@ -2211,10 +2211,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "perplexity-agent",
+      "id": "perplexity",
       "kind": "provider",
-      "file": "providers/perplexity-agent.svg",
-      "url": "/logos/providers/perplexity-agent.svg",
+      "file": "providers/perplexity.svg",
+      "url": "/logos/providers/perplexity.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 0.785,
@@ -2225,10 +2225,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "perplexity",
+      "id": "perplexity-agent",
       "kind": "provider",
-      "file": "providers/perplexity.svg",
-      "url": "/logos/providers/perplexity.svg",
+      "file": "providers/perplexity-agent.svg",
+      "url": "/logos/providers/perplexity-agent.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 0.785,
@@ -2547,10 +2547,24 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "siliconflow-cn",
+      "id": "sidehop",
       "kind": "provider",
-      "file": "providers/siliconflow-cn.svg",
-      "url": "/logos/providers/siliconflow-cn.svg",
+      "file": "providers/sidehop.svg",
+      "url": "/logos/providers/sidehop.svg",
+      "layout": "icon",
+      "viewBox": "0 0 32 32",
+      "aspect_ratio": 1,
+      "bytes": 519,
+      "sha256": "88a75d6454e3787e02d90bd60ce9936ab8d5ecb7bbfcbed31f76e689293b244d",
+      "monochrome": false,
+      "source": "sidehop.com",
+      "source_detail": "https://sidehop.com/favicon.svg"
+    },
+    {
+      "id": "siliconflow",
+      "kind": "provider",
+      "file": "providers/siliconflow.svg",
+      "url": "/logos/providers/siliconflow.svg",
       "layout": "wordmark",
       "viewBox": "0 0 32.3375 16.5562",
       "aspect_ratio": 2.0306,
@@ -2561,10 +2575,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "siliconflow",
+      "id": "siliconflow-cn",
       "kind": "provider",
-      "file": "providers/siliconflow.svg",
-      "url": "/logos/providers/siliconflow.svg",
+      "file": "providers/siliconflow-cn.svg",
+      "url": "/logos/providers/siliconflow-cn.svg",
       "layout": "wordmark",
       "viewBox": "0 0 32.3375 16.5562",
       "aspect_ratio": 2.0306,
@@ -2617,10 +2631,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "stepfun-ai-step-plan",
+      "id": "stepfun",
       "kind": "provider",
-      "file": "providers/stepfun-ai-step-plan.svg",
-      "url": "/logos/providers/stepfun-ai-step-plan.svg",
+      "file": "providers/stepfun.svg",
+      "url": "/logos/providers/stepfun.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.0,
@@ -2645,10 +2659,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "stepfun-step-plan",
+      "id": "stepfun-ai-step-plan",
       "kind": "provider",
-      "file": "providers/stepfun-step-plan.svg",
-      "url": "/logos/providers/stepfun-step-plan.svg",
+      "file": "providers/stepfun-ai-step-plan.svg",
+      "url": "/logos/providers/stepfun-ai-step-plan.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.0,
@@ -2659,10 +2673,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "stepfun",
+      "id": "stepfun-step-plan",
       "kind": "provider",
-      "file": "providers/stepfun.svg",
-      "url": "/logos/providers/stepfun.svg",
+      "file": "providers/stepfun-step-plan.svg",
+      "url": "/logos/providers/stepfun-step-plan.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.0,
@@ -2897,10 +2911,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "umans-ai-coding-plan",
+      "id": "umans-ai",
       "kind": "provider",
-      "file": "providers/umans-ai-coding-plan.svg",
-      "url": "/logos/providers/umans-ai-coding-plan.svg",
+      "file": "providers/umans-ai.svg",
+      "url": "/logos/providers/umans-ai.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 0.8101,
@@ -2911,10 +2925,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "umans-ai",
+      "id": "umans-ai-coding-plan",
       "kind": "provider",
-      "file": "providers/umans-ai.svg",
-      "url": "/logos/providers/umans-ai.svg",
+      "file": "providers/umans-ai-coding-plan.svg",
+      "url": "/logos/providers/umans-ai-coding-plan.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 0.8101,
@@ -3023,20 +3037,6 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "volcengine-coding-plan",
-      "kind": "provider",
-      "file": "providers/volcengine-coding-plan.svg",
-      "url": "/logos/providers/volcengine-coding-plan.svg",
-      "layout": "icon",
-      "viewBox": "0 0 24 24",
-      "aspect_ratio": 1.1264,
-      "bytes": 405,
-      "sha256": "39b1f4dc3556510d3d8e648936cb5ee2573448fef077c8777e0993deb5f38290",
-      "monochrome": true,
-      "source": "models.dev",
-      "source_detail": "models.dev 仓库 logo 目录"
-    },
-    {
       "id": "volcengine",
       "kind": "provider",
       "file": "providers/volcengine.svg",
@@ -3049,6 +3049,20 @@
       "monochrome": false,
       "source": "official-site",
       "source_detail": "火山引擎官网首页导航当前使用的 logo-theme-light.svg，提取彩色图形标志（省略字标）：https://lf3-static.bytednsdoc.com/obj/eden-cn/shayvw_lmjsvc/ljhwZthlaukjlkulzlp/logo-theme-light.svg"
+    },
+    {
+      "id": "volcengine-coding-plan",
+      "kind": "provider",
+      "file": "providers/volcengine-coding-plan.svg",
+      "url": "/logos/providers/volcengine-coding-plan.svg",
+      "layout": "icon",
+      "viewBox": "0 0 24 24",
+      "aspect_ratio": 1.1264,
+      "bytes": 405,
+      "sha256": "39b1f4dc3556510d3d8e648936cb5ee2573448fef077c8777e0993deb5f38290",
+      "monochrome": true,
+      "source": "models.dev",
+      "source_detail": "models.dev 仓库 logo 目录"
     },
     {
       "id": "vultr",
@@ -3135,6 +3149,20 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
+      "id": "xiaomi",
+      "kind": "provider",
+      "file": "providers/xiaomi.svg",
+      "url": "/logos/providers/xiaomi.svg",
+      "layout": "icon",
+      "viewBox": "0 0 24 24",
+      "aspect_ratio": 1.0,
+      "bytes": 1839,
+      "sha256": "93a85623def2c24e3749a30d2651a58dad6cdea1764fff848c63b7062e2509be",
+      "monochrome": true,
+      "source": "models.dev",
+      "source_detail": "models.dev 仓库 logo 目录"
+    },
+    {
       "id": "xiaomi-token-plan-ams",
       "kind": "provider",
       "file": "providers/xiaomi-token-plan-ams.svg",
@@ -3177,20 +3205,6 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "xiaomi",
-      "kind": "provider",
-      "file": "providers/xiaomi.svg",
-      "url": "/logos/providers/xiaomi.svg",
-      "layout": "icon",
-      "viewBox": "0 0 24 24",
-      "aspect_ratio": 1.0,
-      "bytes": 1839,
-      "sha256": "93a85623def2c24e3749a30d2651a58dad6cdea1764fff848c63b7062e2509be",
-      "monochrome": true,
-      "source": "models.dev",
-      "source_detail": "models.dev 仓库 logo 目录"
-    },
-    {
       "id": "xpersona",
       "kind": "provider",
       "file": "providers/xpersona.svg",
@@ -3205,10 +3219,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "zai-coding-plan",
+      "id": "zai",
       "kind": "provider",
-      "file": "providers/zai-coding-plan.svg",
-      "url": "/logos/providers/zai-coding-plan.svg",
+      "file": "providers/zai.svg",
+      "url": "/logos/providers/zai.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.2,
@@ -3219,10 +3233,10 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "zai",
+      "id": "zai-coding-plan",
       "kind": "provider",
-      "file": "providers/zai.svg",
-      "url": "/logos/providers/zai.svg",
+      "file": "providers/zai-coding-plan.svg",
+      "url": "/logos/providers/zai-coding-plan.svg",
       "layout": "icon",
       "viewBox": "0 0 24 24",
       "aspect_ratio": 1.2,
@@ -3275,20 +3289,6 @@
       "source_detail": "models.dev 仓库 logo 目录"
     },
     {
-      "id": "zhipuai-coding-plan",
-      "kind": "provider",
-      "file": "providers/zhipuai-coding-plan.svg",
-      "url": "/logos/providers/zhipuai-coding-plan.svg",
-      "layout": "icon",
-      "viewBox": "0 0 24 24",
-      "aspect_ratio": 1.2,
-      "bytes": 384,
-      "sha256": "a74e421c9ad16448db123046aa5a9f6a42ee8551170e8c5f821f6e4ebcd408e6",
-      "monochrome": true,
-      "source": "models.dev",
-      "source_detail": "models.dev 仓库 logo 目录"
-    },
-    {
       "id": "zhipuai",
       "kind": "provider",
       "file": "providers/zhipuai.svg",
@@ -3298,6 +3298,20 @@
       "aspect_ratio": 1.2,
       "bytes": 400,
       "sha256": "df5fbfec3b6397d4266125049e62a0b0b52b0ccf2de582652df98150bc986cd6",
+      "monochrome": true,
+      "source": "models.dev",
+      "source_detail": "models.dev 仓库 logo 目录"
+    },
+    {
+      "id": "zhipuai-coding-plan",
+      "kind": "provider",
+      "file": "providers/zhipuai-coding-plan.svg",
+      "url": "/logos/providers/zhipuai-coding-plan.svg",
+      "layout": "icon",
+      "viewBox": "0 0 24 24",
+      "aspect_ratio": 1.2,
+      "bytes": 384,
+      "sha256": "a74e421c9ad16448db123046aa5a9f6a42ee8551170e8c5f821f6e4ebcd408e6",
       "monochrome": true,
       "source": "models.dev",
       "source_detail": "models.dev 仓库 logo 目录"
