@@ -1206,7 +1206,7 @@ type = "integer"
 required = false
 min = 0
 max = 5000
-description = "Silence duration (ms) before utterance-final event. Range: 0–5000. `0` = fire on any VAD silence boundary."
+description = "Extra silence (ms) to wait before the utterance-final event. The server first detects the pause and waits a fixed 300 ms, so the event always fires later than this value. At the default, send more than 1 second of silence. Range: 0–5000. Ignored when `smart_turn` is set."
 route_mappings = [ "/stt:query.endpointing" ]
 default = 400
 

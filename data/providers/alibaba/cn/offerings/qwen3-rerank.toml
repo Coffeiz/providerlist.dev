@@ -29,4 +29,4 @@ deployment = "国际"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "0.74942"
+value = "0.749"
