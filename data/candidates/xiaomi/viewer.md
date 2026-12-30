@@ -9,7 +9,7 @@
 | Provider | `xiaomi` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | 未分市场 |
-| 观察时间（UTC） | 2026-12-29T05:18:09.990Z |
+| 观察时间（UTC） | 2026-12-30T04:09:27.232Z |
 | 前一候选指纹 | `sha256:45f016eae2cbb1595cef6e3cab778eaa521a71f36644a2ab665376e01a7302e4` |
 | 本次候选指纹 | `sha256:45f016eae2cbb1595cef6e3cab778eaa521a71f36644a2ab665376e01a7302e4` |
 | 来源快照 | 14 份 |
@@ -75,20 +75,20 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| 未分市场 | `xiaomi-api-models` · 小米 MiMo API 模型目录响应 | https://platform.xiaomimimo.com/api/v1/models | 2026-12-29T05:18:09.990Z | 200 | `sha256:eb111affb536fb21ab5c07445aeb8d23a77f88b83ec801ec4ff022c30503fc48` |
-| 未分市场 | `xiaomi-model-list-doc` · 小米 MiMo 官方模型目录说明 | https://mimo.mi.com/docs/zh-CN/api/model/list-models | 2026-12-25T03:52:54.552Z | 200 | `sha256:af20fae3396dd1cf87754586525b9137e22411cdf2992699844fdb22965d0d9c` |
-| 未分市场 | `xiaomi-api-pricing` · 小米 MiMo 官方按量 API 定价（国内与海外） | https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go | 2026-12-25T03:52:54.899Z | 200 | `sha256:620e7eb0bd65a759af2360ed9fd5007e000112f998c8384176d8027ddf0e2737` |
-| 未分市场 | `xiaomi-token-plan` · 小米 MiMo Token Plan 套餐、Credits 与额度规则 | https://mimo.mi.com/docs/zh-CN/price/token-plan | 2026-12-25T03:52:55.527Z | 200 | `sha256:0945cc7cb79866c222944cef55d80ba41769787243d6ed583df21d8ac5fe9176` |
-| 未分市场 | `xiaomi-deep-thinking` · 小米 MiMo 深度思考能力说明 | https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/deep-thinking | 2026-12-25T03:52:55.702Z | 200 | `sha256:1a79498e5549881d1f9516d927d71754a1d26fe0153f53fe83486af2730e835a` |
-| 未分市场 | `xiaomi-structured-output` · 小米 MiMo 结构化输出能力说明 | https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/structured-output | 2026-12-25T03:52:56.255Z | 200 | `sha256:a41446230b4d15c264af02b6f9c278073b44799b7ee23a3f0be5c5e6d428b000` |
-| 未分市场 | `xiaomi-batch-api` · 小米 MiMo Batch API 接口与批量计费 | https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/batch-api | 2026-12-25T03:52:56.434Z | 200 | `sha256:ed887f383489fce8b2714292e85c99250a9d0401ac7ea5cd535427843869a33e` |
-| 未分市场 | `xiaomi-openai-chat` · 小米 MiMo OpenAI Chat Completions API | https://mimo.mi.com/docs/zh-CN/api/chat/openai-api | 2026-12-25T03:52:56.595Z | 200 | `sha256:af20fae3396dd1cf87754586525b9137e22411cdf2992699844fdb22965d0d9c` |
-| 未分市场 | `xiaomi-openai-responses` · 小米 MiMo OpenAI Responses API | https://mimo.mi.com/docs/zh-CN/api/chat/responses | 2026-12-25T03:52:56.917Z | 200 | `sha256:af20fae3396dd1cf87754586525b9137e22411cdf2992699844fdb22965d0d9c` |
-| 未分市场 | `xiaomi-anthropic-messages` · 小米 MiMo Anthropic Messages API | https://mimo.mi.com/docs/zh-CN/api/chat/anthropic-api | 2026-12-25T03:52:57.035Z | 200 | `sha256:af20fae3396dd1cf87754586525b9137e22411cdf2992699844fdb22965d0d9c` |
-| 未分市场 | `xiaomi-web-search` · 小米 MiMo 联网搜索能力说明 | https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/tool-calling/web-search | 2026-12-25T03:52:57.368Z | 200 | `sha256:fdd4bb21e3d4618bcad518cf42eeda282bba33d93de9815e34c0dab000887a8c` |
-| 未分市场 | `xiaomi-asr-api` · 小米 MiMo ASR API | https://mimo.mi.com/docs/zh-CN/api/audio/Speech-Recognition | 2026-12-25T03:52:57.346Z | 200 | `sha256:af20fae3396dd1cf87754586525b9137e22411cdf2992699844fdb22965d0d9c` |
-| 未分市场 | `xiaomi-tts-api` · 小米 MiMo TTS API | https://mimo.mi.com/docs/zh-CN/api/audio/tts | 2026-12-25T03:52:57.699Z | 200 | `sha256:af20fae3396dd1cf87754586525b9137e22411cdf2992699844fdb22965d0d9c` |
-| 未分市场 | `xiaomi-platform-updates` · 小米 MiMo API 平台功能更新 | https://mimo.mi.com/docs/en-US/updates/feature/platform | 2026-12-25T03:52:57.539Z | 200 | `sha256:b74cf2b4746272d0ebb417e2f8277e999003652d6832e482c436840abe73700f` |
+| 未分市场 | `xiaomi-api-models` · 小米 MiMo API 模型目录响应 | https://platform.xiaomimimo.com/api/v1/models | 2026-12-30T04:09:24.341Z | 200 | `sha256:eb111affb536fb21ab5c07445aeb8d23a77f88b83ec801ec4ff022c30503fc48` |
+| 未分市场 | `xiaomi-model-list-doc` · 小米 MiMo 官方模型目录说明 | https://mimo.mi.com/docs/zh-CN/api/model/list-models | 2026-12-30T04:09:24.480Z | 200 | `sha256:bb8fca415b6b36b517448db2c3a3fecbcfb0fbe7ecdfd321a9dec358cceadb4f` |
+| 未分市场 | `xiaomi-api-pricing` · 小米 MiMo 官方按量 API 定价（国内与海外） | https://mimo.mi.com/docs/zh-CN/price/pay-as-you-go | 2026-12-30T04:09:24.903Z | 200 | `sha256:9e751f2b39ec802f5558b311d1875e03c847c6837d5786652a61a84a9dafb5e1` |
+| 未分市场 | `xiaomi-token-plan` · 小米 MiMo Token Plan 套餐、Credits 与额度规则 | https://mimo.mi.com/docs/zh-CN/price/token-plan | 2026-12-30T04:09:25.332Z | 200 | `sha256:6844a3f1f90b297b05fe5627e193dee34cc6595ccded2ff4e91e237245e25c17` |
+| 未分市场 | `xiaomi-deep-thinking` · 小米 MiMo 深度思考能力说明 | https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/deep-thinking | 2026-12-30T04:09:25.750Z | 200 | `sha256:f9ed466f00383656f37cc5f4f56a79a183d8cf2b6ea95829c88a395d3b6b5a44` |
+| 未分市场 | `xiaomi-structured-output` · 小米 MiMo 结构化输出能力说明 | https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/structured-output | 2026-12-30T04:09:25.757Z | 200 | `sha256:990aa23a3768926f458559cbe35a238a25c1d251c02e2f1651bb07cea2f7e8e8` |
+| 未分市场 | `xiaomi-batch-api` · 小米 MiMo Batch API 接口与批量计费 | https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/batch-api | 2026-12-30T04:09:25.974Z | 200 | `sha256:430d86525b58669ac572b77aaf6cead3fee254baf6eeffd5b8d0db27523cf548` |
+| 未分市场 | `xiaomi-openai-chat` · 小米 MiMo OpenAI Chat Completions API | https://mimo.mi.com/docs/zh-CN/api/chat/openai-api | 2026-12-30T04:09:26.133Z | 200 | `sha256:bb8fca415b6b36b517448db2c3a3fecbcfb0fbe7ecdfd321a9dec358cceadb4f` |
+| 未分市场 | `xiaomi-openai-responses` · 小米 MiMo OpenAI Responses API | https://mimo.mi.com/docs/zh-CN/api/chat/responses | 2026-12-30T04:09:26.500Z | 200 | `sha256:bb8fca415b6b36b517448db2c3a3fecbcfb0fbe7ecdfd321a9dec358cceadb4f` |
+| 未分市场 | `xiaomi-anthropic-messages` · 小米 MiMo Anthropic Messages API | https://mimo.mi.com/docs/zh-CN/api/chat/anthropic-api | 2026-12-30T04:09:26.489Z | 200 | `sha256:bb8fca415b6b36b517448db2c3a3fecbcfb0fbe7ecdfd321a9dec358cceadb4f` |
+| 未分市场 | `xiaomi-web-search` · 小米 MiMo 联网搜索能力说明 | https://mimo.mi.com/docs/zh-CN/quick-start/usage-guide/text-generation/tool-calling/web-search | 2026-12-30T04:09:26.714Z | 200 | `sha256:d026fabb920b27b98ecb585d7ac8b992dbcc4550d7c14a2e037158fb1b950d43` |
+| 未分市场 | `xiaomi-asr-api` · 小米 MiMo ASR API | https://mimo.mi.com/docs/zh-CN/api/audio/Speech-Recognition | 2026-12-30T04:09:26.863Z | 200 | `sha256:bb8fca415b6b36b517448db2c3a3fecbcfb0fbe7ecdfd321a9dec358cceadb4f` |
+| 未分市场 | `xiaomi-tts-api` · 小米 MiMo TTS API | https://mimo.mi.com/docs/zh-CN/api/audio/tts | 2026-12-30T04:09:27.232Z | 200 | `sha256:bb8fca415b6b36b517448db2c3a3fecbcfb0fbe7ecdfd321a9dec358cceadb4f` |
+| 未分市场 | `xiaomi-platform-updates` · 小米 MiMo API 平台功能更新 | https://mimo.mi.com/docs/en-US/updates/feature/platform | 2026-12-30T04:09:27.074Z | 200 | `sha256:44cb6e936b14891b8d13ddc38274db4b1422c3a69f3a2075cca9ca1f3a0dcc4a` |
 
 ## xiaomi 专属证据与核对说明
 
