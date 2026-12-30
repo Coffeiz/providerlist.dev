@@ -329,7 +329,7 @@
       "sources": [
         {
           "url": "https://api.martllm.com/v1/models",
-          "last_collected_at": "2026-12-30T05:09:26.302Z"
+          "last_collected_at": "2026-12-30T13:44:38.533Z"
         }
       ]
     },
@@ -601,7 +601,7 @@
       "sources": [
         {
           "url": "https://api.sidehop.com/v1/models",
-          "last_collected_at": "2026-12-30T05:09:26.740Z"
+          "last_collected_at": "2026-12-30T13:44:38.846Z"
         }
       ]
     },
