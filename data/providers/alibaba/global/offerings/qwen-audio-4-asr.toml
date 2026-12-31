@@ -1,0 +1,3 @@
+id = "qwen-audio-4-asr"
+model_ref = "unknown"
+status = "active"
