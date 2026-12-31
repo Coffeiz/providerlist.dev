@@ -11,14 +11,14 @@ currency = "USD"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "0.934129"
+value = "0.841558"
 
 [[pricing.rates]]
 metric = "output"
 unit = "per_1m_tokens"
-value = "3.113765"
+value = "2.805192"
 
 [[pricing.rates]]
 metric = "cache_read"
 unit = "per_1m_tokens"
-value = "0.186826"
+value = "0.168311"
