@@ -7,7 +7,7 @@
 | Provider | `deepseek` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | global / cn |
-| 观察时间（UTC） | 2026-12-30T04:08:41.549Z |
+| 观察时间（UTC） | 2027-01-01T04:37:58.635Z |
 | 前一候选指纹 | `sha256:e96934afd648f5ecfec04a9c4a34098c2fadfb8392aa03d13ff2dc91a5ec6be6` |
 | 本次候选指纹 | `sha256:e96934afd648f5ecfec04a9c4a34098c2fadfb8392aa03d13ff2dc91a5ec6be6` |
 | 来源快照 | 12 份 |
@@ -59,18 +59,18 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| global | `deepseek-pricing` · DeepSeek 模型能力与价格 | https://api-docs.deepseek.com/quick_start/pricing/ | 2026-12-30T04:08:01.832Z | 200 | `sha256:20c38197a8c024bffbe2a4cfde7c6b1109b996226ae3a2c0044debba3aa11d8a` |
-| global | `deepseek-models-api` · DeepSeek 当前模型列表 API | https://api-docs.deepseek.com/api/list-models/ | 2026-12-30T04:08:11.834Z | 200 | `sha256:b8492200602128b10dccf1289ea04621c66323606584ef68107940435abab1ba` |
-| global | `deepseek-chat-api` · DeepSeek Chat Completions API | https://api-docs.deepseek.com/api/create-chat-completion/ | 2026-12-30T04:08:14.490Z | 200 | `sha256:c5ecdc7856dab96306643c6d848a5b461604b4559a834b82fc062c9bc500bf93` |
-| global | `deepseek-responses-api` · DeepSeek Responses API | https://api-docs.deepseek.com/api/create-response/ | 2026-12-30T04:08:17.875Z | 200 | `sha256:198d5e008228c2825e48c61f7bc39c62646751580f93cc0da0a3c8cb43c4229e` |
-| global | `deepseek-anthropic-api` · DeepSeek Anthropic API | https://api-docs.deepseek.com/guides/anthropic_api/ | 2026-12-30T04:08:28.561Z | 200 | `sha256:3576fbc533569e87d76389eef2a1b01423fe7a6020c9183522ddc2b1111968d5` |
-| global | `deepseek-search-pricing` · DeepSeek Search 与 Fetch 价格及接口 | https://api-docs.deepseek.com/guides/search/ | 2026-12-30T04:08:18.689Z | 200 | `sha256:df9031e9db643b82c7f8818e28951595d35351dac27569fe7eda0b8f0791cab6` |
-| cn | `deepseek-cn-pricing` · DeepSeek 国内模型能力与人民币价格 | https://api-docs.deepseek.com/zh-cn/quick_start/pricing/ | 2026-12-30T04:08:39.726Z | 200 | `sha256:8324189b141d1faba155435088b26783d25444486ca672acdbf68ac8edd2b9a5` |
-| cn | `deepseek-cn-models-api` · DeepSeek 国内当前模型列表 API | https://api-docs.deepseek.com/zh-cn/api/list-models/ | 2026-12-30T04:08:39.373Z | 200 | `sha256:aabaa323613dc6f54a82266cfe465f945e0ad3091dd68f85d158b947fe361390` |
-| cn | `deepseek-cn-chat-api` · DeepSeek 国内 Chat Completions API | https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/ | 2026-12-30T04:08:40.699Z | 200 | `sha256:d788f3f4104a9e21bd84ca89ae844f1e83f95a8bd26a436a38889211435c6a68` |
-| cn | `deepseek-cn-responses-api` · DeepSeek 国内 Responses API | https://api-docs.deepseek.com/zh-cn/api/create-response/ | 2026-12-30T04:08:40.554Z | 200 | `sha256:edb41fa30a6071a160357576591ad5521ac3eddb6fb54ba462e7a52b6f9c1813` |
-| cn | `deepseek-cn-anthropic-api` · DeepSeek 国内 Anthropic API | https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/ | 2026-12-30T04:08:41.549Z | 200 | `sha256:112281615361f1469140c99ac2397d3ebdc85af5137a0a0edb9468550d4d5239` |
-| cn | `deepseek-cn-search-guide` · DeepSeek 国内 Search 与 Fetch 接口 | https://api-docs.deepseek.com/zh-cn/guides/search/ | 2026-12-30T04:08:41.479Z | 200 | `sha256:9eadf6a331eb4936dae38f45fcc7b41209b3410bf40e84dfde9a73e47b3e6100` |
+| global | `deepseek-pricing` · DeepSeek 模型能力与价格 | https://api-docs.deepseek.com/quick_start/pricing/ | 2027-01-01T04:37:56.544Z | 200 | `sha256:bf037415fd61bc77116e3760cc4dbb2eafbbee28da3f2e9439ddc2a85770e2b5` |
+| global | `deepseek-models-api` · DeepSeek 当前模型列表 API | https://api-docs.deepseek.com/api/list-models/ | 2027-01-01T04:37:56.544Z | 200 | `sha256:4e6843c91d5933ea31edd6a79f081d880b87d01f987d02c52f6c74cf4d6dda03` |
+| global | `deepseek-chat-api` · DeepSeek Chat Completions API | https://api-docs.deepseek.com/api/create-chat-completion/ | 2027-01-01T04:37:57.214Z | 200 | `sha256:9d6e8330a77597ae9a4c264b343e4a5a3f01b435ebe92a8b57de3e85980d57c0` |
+| global | `deepseek-responses-api` · DeepSeek Responses API | https://api-docs.deepseek.com/api/create-response/ | 2027-01-01T04:37:56.893Z | 200 | `sha256:13a84ae75652b6588f840716dee6b5f98bd39a154a67683e1984b8697ab9bf36` |
+| global | `deepseek-anthropic-api` · DeepSeek Anthropic API | https://api-docs.deepseek.com/guides/anthropic_api/ | 2027-01-01T04:37:57.248Z | 200 | `sha256:c15f98aec9061a8d515c17223cf93ab4562dba55d0c8fc4f062c4740caffb76b` |
+| global | `deepseek-search-pricing` · DeepSeek Search 与 Fetch 价格及接口 | https://api-docs.deepseek.com/guides/search/ | 2027-01-01T04:37:57.251Z | 200 | `sha256:39f4beac637d784a54840d39c86e15a8e954f9d303d73a166d4499212eb430a7` |
+| cn | `deepseek-cn-pricing` · DeepSeek 国内模型能力与人民币价格 | https://api-docs.deepseek.com/zh-cn/quick_start/pricing/ | 2027-01-01T04:37:57.283Z | 200 | `sha256:619e05009e4ad4404f15ed07ffffb9a9d05f6a604aeda86cf4174aee68d637f0` |
+| cn | `deepseek-cn-models-api` · DeepSeek 国内当前模型列表 API | https://api-docs.deepseek.com/zh-cn/api/list-models/ | 2027-01-01T04:37:57.623Z | 200 | `sha256:0b794045bc896cb501aaf37ec375e27af7838125e9a07055e6af522cdc904d94` |
+| cn | `deepseek-cn-chat-api` · DeepSeek 国内 Chat Completions API | https://api-docs.deepseek.com/zh-cn/api/create-chat-completion/ | 2027-01-01T04:37:57.987Z | 200 | `sha256:e2852711a42dbfa83d7f22376bc6a5887b50192dac850c1b5e61cf6dd6e0207f` |
+| cn | `deepseek-cn-responses-api` · DeepSeek 国内 Responses API | https://api-docs.deepseek.com/zh-cn/api/create-response/ | 2027-01-01T04:37:57.980Z | 200 | `sha256:53d996a49118feec6e03b81a4e786c722815bb1dbcd0b65342a50a71bae6c7cd` |
+| cn | `deepseek-cn-anthropic-api` · DeepSeek 国内 Anthropic API | https://api-docs.deepseek.com/zh-cn/guides/anthropic_api/ | 2027-01-01T04:37:58.635Z | 200 | `sha256:0f32e61228ed007211a16466b4165355374cc99b9285ccab8810ad74a8595512` |
+| cn | `deepseek-cn-search-guide` · DeepSeek 国内 Search 与 Fetch 接口 | https://api-docs.deepseek.com/zh-cn/guides/search/ | 2027-01-01T04:37:58.020Z | 200 | `sha256:775f9905e1e789f81cc82efe47d1978f3ca1b157cb8a07b1063c1869c89330a5` |
 
 ## deepseek 专属证据与核对说明
 

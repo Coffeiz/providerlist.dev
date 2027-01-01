@@ -24,3 +24,42 @@ region = "新加坡"
 metric = "input"
 unit = "per_1m_tokens"
 value = "0.069"
+
+[[pricing]]
+currency = "USD"
+region = "华北2（北京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.069"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "德国（法兰克福）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.069"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "美国（弗吉尼亚）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.069"
+
+[[pricing]]
+currency = "USD"
+deployment = "全球"
+region = "日本（东京）"
+
+[[pricing.rates]]
+metric = "input"
+unit = "per_1m_tokens"
+value = "0.069"
