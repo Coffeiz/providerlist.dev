@@ -7,18 +7,27 @@
 | Provider | `bailing` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | cn |
-| 观察时间（UTC） | 2026-12-26T11:17:40.482Z |
+| 观察时间（UTC） | 2026-12-30T04:08:21.469Z |
 | 前一候选指纹 | `sha256:d0e3df76cd1101d5af41f49bf23f180fb6300f6d608adc8d56da697540400709` |
-| 本次候选指纹 | `sha256:d0e3df76cd1101d5af41f49bf23f180fb6300f6d608adc8d56da697540400709` |
+| 本次候选指纹 | `sha256:408a3bd23a646a495e7f426d46da8523c524b73128b6917cb267a93b1fbb518c` |
 | 来源快照 | 12 份 |
 
 ## 变更摘要
 
 与上一份成功观察的候选事实逐路径比较；来源列表缺席只标记待核实，不构成退役结论。
 
-变更统计：新增 8 项，更新 0 项，缺席待核实 0 项。
+变更统计：新增 8 项，更新 2 项，缺席待核实 0 项。
 
 ## 字段变化
+
+### 文档观察
+
+#### 来源 / bailing-pricing
+
+| 字段 | 变化 | 原值 | 新值 |
+|---|---|---|---|
+| excerpt | 更新 | 差异片段（删除；相同内容已省略）：活动期内，OpenRouter 与 ZenMux 上的同款模型同步优惠中，具体折扣以各平台官方价格为准，活动结束后恢复原价。<br>以下价格均以人民币（RMB）计价。<br>模型 定位 输入价格 单位 输出价格 单位 缓存读取 单位 | 差异片段（新增；相同内容已省略）：蚂蚁数科大模型服务平台（国内站）<br>Computrix（蚂蚁数科国际站）<br>活动期内，蚂蚁数科大模型服务平台（国内站 / 国际站 Computrix）、OpenRouter 与 ZenMux 等第三方平台上的相关模型同步优惠中，具体折扣及活动结束时间以各平台官方价格为准，活动结束后恢复原价。 |
+| plan or price mentions | 更新 | 差异项（删除；相同内容已省略）：无 | 差异项（新增；相同内容已省略）：Ling-3.3-flash ¥2.20 ¥8.80 ¥0.22<br>Ling-3.2-flash ¥2.00 ¥6.00 ¥0.40<br>Ling-3.2-air ¥0.50 ¥0.14 ¥1.50 ¥0.42 ¥0.10 ¥0.028<br>Ling-3.1-flash ¥2.00 ¥0.50 ¥6.00 ¥1.50 ¥0.40 ¥0.10 |
 
 ### 市场 / cn
 
@@ -57,18 +66,18 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| cn | `bailing-models` · 蚂蚁百灵 模型家族与选型目录 | https://developer.ant-ling.com/zh-CN/docs/models/ | 2026-12-26T11:17:33.297Z | 200 | `sha256:367215ddb10585ddc85fbca29be398dc0a1eeac8e79d55fb93bbb2d2add18756` |
-| cn | `bailing-api-overview` · 蚂蚁百灵 API 概述与 API 模型说明 | https://developer.ant-ling.com/zh-CN/docs/api-reference/ | 2026-12-26T11:17:31.867Z | 200 | `sha256:859049d01010d7467a86da7623f7162cf4edccb9abc620c180ae81b2a76fad2a` |
-| cn | `bailing-api-openai` · 蚂蚁百灵 OpenAI 兼容接口与 Chat Completions Route | https://developer.ant-ling.com/zh-CN/docs/api-reference/chat/openai | 2026-12-26T11:17:34.701Z | 200 | `sha256:2bfb0aa98378290c51583f9ed7f6feacec9142419b1b35e9a04ae0211fcdf42e` |
-| cn | `bailing-api-anthropic` · 蚂蚁百灵 Anthropic 兼容接口与 Messages Route | https://developer.ant-ling.com/zh-CN/docs/api-reference/chat/anthropic/ | 2026-12-26T11:17:33.721Z | 200 | `sha256:5bdb7c0c9273d514579d410cb08ab78e8ea2f832d8efde3d4261080a029caaba` |
-| cn | `bailing-api-asr` · 蚂蚁百灵 语音识别 API Route | https://developer.ant-ling.com/zh-CN/docs/api-reference/audio/asr | 2026-12-26T11:17:36.140Z | 200 | `sha256:a9f4d112c66451539c00195d7a6dd52153e3aaf5fec8f1adbb42ae07ba4ac800` |
-| cn | `bailing-api-tts` · 蚂蚁百灵 语音合成 API Route | https://developer.ant-ling.com/zh-CN/docs/api-reference/audio/tts/ | 2026-12-26T11:17:35.942Z | 200 | `sha256:4a63ed31a2fb754efeae7ca0f9735f17d994a679e13f5e4d42c3611f3c8f124f` |
-| cn | `bailing-current-models` · 蚂蚁百灵 当前可用模型与下架说明 | https://developer.ant-ling.com/zh-CN/docs/models/deprecation/ | 2026-12-26T11:17:37.668Z | 200 | `sha256:c404180b0371f2c427b99aa1e6cd069855721741cca37a648aa7a7d3ac1531d7` |
-| cn | `bailing-pricing` · 蚂蚁百灵 官方按量定价 | https://developer.ant-ling.com/zh-CN/docs/models/price/ | 2026-12-26T11:17:37.313Z | 200 | `sha256:9a861ab6ceef825147ffaed64faf930c5b2f151b1496ddc1eeeb9984777dc5f4` |
-| cn | `bailing-faq` · 蚂蚁百灵 API 支持模型与计费 FAQ | https://developer.ant-ling.com/zh-CN/docs/faq/ | 2026-12-26T11:17:38.901Z | 200 | `sha256:3791a3b475cd546fca994d416f7bc39c09de6ba10bd859744e5bf6c36f3a66dd` |
-| cn | `bailing-structured-output` · 蚂蚁百灵 结构化输出 API 能力 | https://developer.ant-ling.com/zh-CN/docs/tutorials/structured-outputs/ | 2026-12-26T11:17:39.035Z | 200 | `sha256:baeb537cbc4e30380c1ca826d6f09ba2cb5fee2a807a1a1fdf57a3dfa163d7fb` |
-| cn | `bailing-multimodal-api` · 蚂蚁百灵 多模态 API 接入能力 | https://developer.ant-ling.com/zh-CN/docs/tutorials/multimodal-understanding/ | 2026-12-26T11:17:40.482Z | 200 | `sha256:8653acef721fab089c6b1ac6f16476ec88666666a78dc80c9bd67cab9e8ea4df` |
-| cn | `bailing-billing-upgrade` · 蚂蚁百灵 计量计费服务升级与额度说明 | https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/ | 2026-12-26T11:17:39.441Z | 200 | `sha256:7431a0f1541273aac954249fedff95fafaf560d751ec5f4f10d66a66b9f06856` |
+| cn | `bailing-models` · 蚂蚁百灵 模型家族与选型目录 | https://developer.ant-ling.com/zh-CN/docs/models/ | 2026-12-30T04:08:13.358Z | 200 | `sha256:ae70f425f731f7c62f03ca0664263a2e22f9cd75acd1cc0df166a058ceab53e6` |
+| cn | `bailing-api-overview` · 蚂蚁百灵 API 概述与 API 模型说明 | https://developer.ant-ling.com/zh-CN/docs/api-reference/ | 2026-12-30T04:08:13.349Z | 200 | `sha256:cc25b5c235df2b1e358a6ee7a20ccee8efc9121e99e5d209abc4534522e2d8ba` |
+| cn | `bailing-api-openai` · 蚂蚁百灵 OpenAI 兼容接口与 Chat Completions Route | https://developer.ant-ling.com/zh-CN/docs/api-reference/chat/openai | 2026-12-30T04:08:15.108Z | 200 | `sha256:375806b93cb7c053f836900411b266f3fc355e68448ef0773e1feaf2525dac7c` |
+| cn | `bailing-api-anthropic` · 蚂蚁百灵 Anthropic 兼容接口与 Messages Route | https://developer.ant-ling.com/zh-CN/docs/api-reference/chat/anthropic/ | 2026-12-30T04:08:15.015Z | 200 | `sha256:6fba36266c2d1d7eaacb59c41e326c29bb92ad750dcbbee8bc9e97e6de712808` |
+| cn | `bailing-api-asr` · 蚂蚁百灵 语音识别 API Route | https://developer.ant-ling.com/zh-CN/docs/api-reference/audio/asr | 2026-12-30T04:08:16.757Z | 200 | `sha256:8d266ccc8644e6de715d49ce4b41d37d830e1ab8aa407452334394e081397e20` |
+| cn | `bailing-api-tts` · 蚂蚁百灵 语音合成 API Route | https://developer.ant-ling.com/zh-CN/docs/api-reference/audio/tts/ | 2026-12-30T04:08:16.731Z | 200 | `sha256:9bde84035dccaeae3874cdf6c1b265f4980bee15eda1c7302fc3412b83f5d551` |
+| cn | `bailing-current-models` · 蚂蚁百灵 当前可用模型与下架说明 | https://developer.ant-ling.com/zh-CN/docs/models/deprecation/ | 2026-12-30T04:08:18.084Z | 200 | `sha256:6508bd89db1faa615ddd14d2b11f8c5ec9b071029fd4521baef636285b92ca62` |
+| cn | `bailing-pricing` · 蚂蚁百灵 官方按量定价 | https://developer.ant-ling.com/zh-CN/docs/models/price/ | 2026-12-30T04:08:18.006Z | 200 | `sha256:e4f637fa0b35a798009b6c87337876926d3fcb37cd4aac9cafdbfe17503d3aec` |
+| cn | `bailing-faq` · 蚂蚁百灵 API 支持模型与计费 FAQ | https://developer.ant-ling.com/zh-CN/docs/faq/ | 2026-12-30T04:08:19.680Z | 200 | `sha256:ab0d42f1a4a18255623c67f4babd85cfbc03d586eb233c1c80a4a845c2fe2449` |
+| cn | `bailing-structured-output` · 蚂蚁百灵 结构化输出 API 能力 | https://developer.ant-ling.com/zh-CN/docs/tutorials/structured-outputs/ | 2026-12-30T04:08:19.872Z | 200 | `sha256:be1cd8a3398718b3cbdca078baf9c01252aa4a9e02f31c2cd1a23697faa1d38a` |
+| cn | `bailing-multimodal-api` · 蚂蚁百灵 多模态 API 接入能力 | https://developer.ant-ling.com/zh-CN/docs/tutorials/multimodal-understanding/ | 2026-12-30T04:08:21.099Z | 200 | `sha256:8ba163792253e6f73e04f95a128f51bad04664a0653e369dac4491b97d138796` |
+| cn | `bailing-billing-upgrade` · 蚂蚁百灵 计量计费服务升级与额度说明 | https://developer.ant-ling.com/zh-CN/docs/getting-started/changelog/billing-upgrade/ | 2026-12-30T04:08:21.469Z | 200 | `sha256:a80cf4b5e88c165fc79426a4337dc365b32117bf47bee8199836b2472c7ae071` |
 
 ## bailing 专属证据与核对说明
 

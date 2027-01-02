@@ -1,0 +1,4 @@
+id = "qwen-audio-4-live"
+model_ref = "unknown"
+status = "active"
+pricing = []
