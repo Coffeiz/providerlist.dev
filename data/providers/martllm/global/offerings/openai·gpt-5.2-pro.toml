@@ -11,9 +11,9 @@ currency = "USD"
 [[pricing.rates]]
 metric = "input"
 unit = "per_1m_tokens"
-value = "17.0625"
+value = "18.9"
 
 [[pricing.rates]]
 metric = "output"
 unit = "per_1m_tokens"
-value = "136.5"
+value = "151.2"
