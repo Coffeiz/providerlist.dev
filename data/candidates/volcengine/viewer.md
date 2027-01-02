@@ -7,7 +7,7 @@
 | Provider | `volcengine` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | cn |
-| 观察时间（UTC） | 2027-01-01T04:38:43.064Z |
+| 观察时间（UTC） | 2027-01-02T04:02:55.152Z |
 | 前一候选指纹 | `sha256:8a41865a428ce5309c7b94e515b6491f772ffcd5ba89c757b83b4fd565890076` |
 | 本次候选指纹 | `sha256:8a41865a428ce5309c7b94e515b6491f772ffcd5ba89c757b83b4fd565890076` |
 | 来源快照 | 13 份 |
@@ -34,7 +34,7 @@
 | cn | `volcengine-messages-api` · 火山方舟 Messages API | https://ark.volcengine.com/region:cn-beijing/docs/messages-api.md | 2027-01-01T04:38:39.144Z | 200 | `sha256:190ee9251a7864ce3c9f86397971aaf6d008d07af317127a62eb6798b1944627` |
 | cn | `volcengine-web-search` · 火山方舟 联网搜索工具 | https://ark.volcengine.com/region:cn-beijing/docs/web-search.md | 2027-01-01T04:38:40.066Z | 200 | `sha256:64fe4435af9bc859b4da61416be1c0f857ba6822c5ff55df733cdd4de1c49846` |
 | cn | `volcengine-responses-api-migration` · 火山方舟 Responses API 支持范围与兼容说明 | https://ark.volcengine.com/region:cn-beijing/docs/responses-api-migration.md | 2027-01-01T04:38:40.054Z | 200 | `sha256:139ee94446499a1976bb880782f2d54ad71384c1c5544c95e74925f099adf9b1` |
-| cn | `volcengine-integrate-third-party-tools` · 火山方舟 OpenAI / Anthropic 兼容接入 | https://docs.volcengine.com/docs/ark/ai-tools-other-tools?lang=zh | 2027-01-01T04:38:41.707Z | 200 | `sha256:977770508e65350b78ea5f71a2b8c7a76715b4d9971aa88ac902c25dff7d0de7` |
+| cn | `volcengine-integrate-third-party-tools` · 火山方舟 OpenAI / Anthropic 兼容接入 | https://docs.volcengine.com/docs/ark/ai-tools-other-tools?lang=zh | 2027-01-02T04:02:55.152Z | 200 | `sha256:977770508e65350b78ea5f71a2b8c7a76715b4d9971aa88ac902c25dff7d0de7` |
 | cn | `volcengine-coding-plan-overview` · 火山方舟 Coding Plan 个人版套餐概览 | https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-plan-overview.md | 2027-01-01T04:38:40.923Z | 200 | `sha256:e7fd266945cc150c3e3c6abf03eea2095959df28897f8e746579d48b456c6a84` |
 | cn | `volcengine-coding-plan-faq` · 火山方舟 Coding Plan 个人版常见问题 | https://ark.volcengine.com/region:cn-beijing/docs/coding-plan-personal-faq.md | 2027-01-01T04:38:42.710Z | 200 | `sha256:5d26635a12ad69a08ea089c901cde18ffa310da4cbc7184ccf20572bb3c47bfb` |
 | cn | `volcengine-agent-plan-overview` · 火山方舟 Agent Plan 个人版套餐概览 | https://ark.volcengine.com/region:cn-beijing/docs/agent-plan-personal-plan-overview.md | 2027-01-01T04:38:42.041Z | 200 | `sha256:8d317da1f2ca108395e26f5482f84ec18b1c109bea02dba6f7d9694590639c5c` |

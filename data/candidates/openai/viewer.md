@@ -7,7 +7,7 @@
 | Provider | `openai` |
 | 候选类型 | `provider-collection-ir-v1` |
 | 市场 | global |
-| 观察时间（UTC） | 2027-01-01T04:38:24.017Z |
+| 观察时间（UTC） | 2027-01-02T04:02:05.346Z |
 | 前一候选指纹 | `sha256:31a5acbd33d86d0045183b96ce79675d9afbf634818e7c8359ab4d4a5c691ddb` |
 | 本次候选指纹 | `sha256:31a5acbd33d86d0045183b96ce79675d9afbf634818e7c8359ab4d4a5c691ddb` |
 | 来源快照 | 11 份 |
@@ -274,8 +274,8 @@
 
 | 市场 | 来源 ID / 名称 | 官方页面 | 取回时间（UTC） | HTTP | 内容 SHA-256 |
 |---|---|---|---:|---:|---|
-| global | `openai-models` · OpenAI API 模型指南（含产品范围说明） | https://developers.openai.com/api/docs/models.md | 2027-01-01T04:38:23.628Z | 200 | `sha256:4e9e8bba22b758fd2dcea5983ecebf7592f79319e822d722c96904619fd175e1` |
-| global | `openai-models-all` · OpenAI 通用完整模型目录与状态标签 | https://developers.openai.com/api/docs/models/all | 2027-01-01T04:38:23.739Z | 200 | `sha256:7f33a8d4a7c9564f0da6303ecac070ed4cadc2eaa6c966e8538c1644243ba878` |
+| global | `openai-models` · OpenAI API 模型指南（含产品范围说明） | https://developers.openai.com/api/docs/models.md | 2027-01-02T04:02:04.943Z | 200 | `sha256:4e9e8bba22b758fd2dcea5983ecebf7592f79319e822d722c96904619fd175e1` |
+| global | `openai-models-all` · OpenAI 通用完整模型目录与状态标签 | https://developers.openai.com/api/docs/models/all | 2027-01-02T04:02:04.990Z | 200 | `sha256:7f33a8d4a7c9564f0da6303ecac070ed4cadc2eaa6c966e8538c1644243ba878` |
 | global | `openai-pricing` · OpenAI API 模型与功能定价 | https://developers.openai.com/api/docs/pricing.md | 2026-12-22T04:51:34.011Z | 200 | `sha256:6afeb283f6b6c552a91a5157be8b1c81dc9090d0f189e1f7ad8988fbf4917030` |
 | global | `openai-models-list-api` · OpenAI Models API 清单端点说明（调用需账号 API Key） | https://developers.openai.com/api/reference/resources/models/methods/list | 2026-12-24T04:06:10.835Z | 200 | `sha256:2cccbd11d4989f17f95f6be35152abcc9882c198e9691af2edd4c659be5f460b` |
 | global | `openai-responses-api` · OpenAI Responses API 通用端点文档 | https://developers.openai.com/api/docs/guides/text | 2026-12-30T04:08:48.715Z | 200 | `sha256:6dae433bbc3be3e7e0c0d3d3d015daeb60bef24bd2f899de2c4de3229887b926` |
@@ -284,7 +284,7 @@
 | global | `openai-code-interpreter` · OpenAI Responses API Code Interpreter 输入与输出 | https://developers.openai.com/api/docs/guides/tools-code-interpreter | 2026-12-30T04:08:48.768Z | 200 | `sha256:4bca5753251c4257b099c2b0f6b6f66a1bfe65a1bf8670165a16970d6eb14bd4` |
 | global | `openai-image-generation` · OpenAI Responses API Image Generation 工具文档 | https://developers.openai.com/api/docs/guides/image-generation.md?generate-images-api=responses | 2026-12-30T04:08:48.788Z | 200 | `sha256:e273d6e544070c55080ead4d95f02de120eec446da395680040311506cc80af5` |
 | global | `openai-audio-api` · OpenAI Audio API 通用能力与端点文档 | https://developers.openai.com/api/docs/guides/audio | 2026-12-12T12:58:25.849Z | 200 | `sha256:a68b0806cfc1a975f23177f47dffef2e3dd25a2a2a044dd058452facb9ce23ce` |
-| global | `openai-chatgpt-pricing` · OpenAI ChatGPT 与 Codex 套餐定价 | https://learn.chatgpt.com/docs/pricing.md?site_locale=en | 2027-01-01T04:38:24.017Z | 200 | `sha256:1ed4caa2f76d9563b1d4b8f42f01bb621cbddbacfa4b44b69653100224d823f3` |
+| global | `openai-chatgpt-pricing` · OpenAI ChatGPT 与 Codex 套餐定价 | https://learn.chatgpt.com/docs/pricing.md?site_locale=en | 2027-01-02T04:02:05.346Z | 200 | `sha256:1ed4caa2f76d9563b1d4b8f42f01bb621cbddbacfa4b44b69653100224d823f3` |
 
 ## openai 专属证据与核对说明
 
